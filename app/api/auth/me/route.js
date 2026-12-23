@@ -1,5 +1,5 @@
-import { handleAuthMe } from "@hams-fam/sso-client/web";
+import { sessionResponse } from "@/lib/session-user";
 
 export async function GET(request) {
-  return handleAuthMe(request);
+  return sessionResponse(request);
 }

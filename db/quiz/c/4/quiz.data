@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "c",
+  "stage": 4,
+  "questions": [
+    {
+      "id": "c-s04-q001",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 스트림의 현재 위치를 읽는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "선형 탐색"
+        },
+        {
+          "id": "b",
+          "text": "중간값 추적"
+        },
+        {
+          "id": "c",
+          "text": "ftell"
+        },
+        {
+          "id": "d",
+          "text": "연결 리스트"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다."
+    },
+    {
+      "id": "c-s04-q002",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 프로그램 시작 시 문자열 배열로 전달된다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스택"
+        },
+        {
+          "id": "b",
+          "text": "왼쪽 시프트"
+        },
+        {
+          "id": "c",
+          "text": "명령행 인자"
+        },
+        {
+          "id": "d",
+          "text": "원형 큐"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다."
+    },
+    {
+      "id": "c-s04-q003",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 오래된 오류 값과 새 오류를 구별한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "errno 초기화"
+        },
+        {
+          "id": "b",
+          "text": "원형 큐"
+        },
+        {
+          "id": "c",
+          "text": "assert"
+        },
+        {
+          "id": "d",
+          "text": "선형 탐색"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다."
+    },
+    {
+      "id": "c-s04-q004",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "선형 탐색"
+        },
+        {
+          "id": "b",
+          "text": "ftell"
+        },
+        {
+          "id": "c",
+          "text": "왼쪽 시프트"
+        },
+        {
+          "id": "d",
+          "text": "errno 초기화"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다."
+    },
+    {
+      "id": "c-s04-q005",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 노드가 다음 노드의 주소를 저장한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "선형 탐색"
+        },
+        {
+          "id": "b",
+          "text": "연결 리스트"
+        },
+        {
+          "id": "c",
+          "text": "명령행 인자"
+        },
+        {
+          "id": "d",
+          "text": "errno 초기화"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다."
+    },
+    {
+      "id": "c-s04-q006",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 가장 나중에 넣은 값을 먼저 꺼낸다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스택"
+        },
+        {
+          "id": "b",
+          "text": "왼쪽 시프트"
+        },
+        {
+          "id": "c",
+          "text": "errno 초기화"
+        },
+        {
+          "id": "d",
+          "text": "명령행 인자"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다."
+    },
+    {
+      "id": "c-s04-q007",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 앞에서부터 한 원소씩 비교한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "선형 탐색"
+        },
+        {
+          "id": "b",
+          "text": "연결 리스트"
+        },
+        {
+          "id": "c",
+          "text": "중간값 추적"
+        },
+        {
+          "id": "d",
+          "text": "스택"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다."
+    },
+    {
+      "id": "c-s04-q008",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 계산 단계마다 변수 값을 관찰한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "연결 리스트"
+        },
+        {
+          "id": "b",
+          "text": "명령행 인자"
+        },
+        {
+          "id": "c",
+          "text": "중간값 추적"
+        },
+        {
+          "id": "d",
+          "text": "errno 초기화"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다."
+    },
+    {
+      "id": "c-s04-q009",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 조건을 만족하지 않으면 디버그 실행을 중단한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "왼쪽 시프트"
+        },
+        {
+          "id": "b",
+          "text": "assert"
+        },
+        {
+          "id": "c",
+          "text": "명령행 인자"
+        },
+        {
+          "id": "d",
+          "text": "errno 초기화"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다."
+    },
+    {
+      "id": "c-s04-q010",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 끝에서 처음으로 인덱스를 순환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "선형 탐색"
+        },
+        {
+          "id": "b",
+          "text": "스택"
+        },
+        {
+          "id": "c",
+          "text": "중간값 추적"
+        },
+        {
+          "id": "d",
+          "text": "원형 큐"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다."
+    },
+    {
+      "id": "c-s04-q011",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "C에서 ‘ftell’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "계산 단계마다 변수 값을 관찰한다"
+        },
+        {
+          "id": "b",
+          "text": "스트림의 현재 위치를 읽는다"
+        },
+        {
+          "id": "c",
+          "text": "가장 나중에 넣은 값을 먼저 꺼낸다"
+        },
+        {
+          "id": "d",
+          "text": "끝에서 처음으로 인덱스를 순환한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다."
+    },
+    {
+      "id": "c-s04-q012",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "C에서 ‘명령행 인자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "계산 단계마다 변수 값을 관찰한다"
+        },
+        {
+          "id": "b",
+          "text": "프로그램 시작 시 문자열 배열로 전달된다"
+        },
+        {
+          "id": "c",
+          "text": "오래된 오류 값과 새 오류를 구별한다"
+        },
+        {
+          "id": "d",
+          "text": "스트림의 현재 위치를 읽는다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다."
+    },
+    {
+      "id": "c-s04-q013",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "C에서 ‘errno 초기화’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건을 만족하지 않으면 디버그 실행을 중단한다"
+        },
+        {
+          "id": "b",
+          "text": "가장 나중에 넣은 값을 먼저 꺼낸다"
+        },
+        {
+          "id": "c",
+          "text": "오래된 오류 값과 새 오류를 구별한다"
+        },
+        {
+          "id": "d",
+          "text": "프로그램 시작 시 문자열 배열로 전달된다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다."
+    },
+    {
+      "id": "c-s04-q014",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "C에서 ‘왼쪽 시프트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스트림의 현재 위치를 읽는다"
+        },
+        {
+          "id": "b",
+          "text": "가장 나중에 넣은 값을 먼저 꺼낸다"
+        },
+        {
+          "id": "c",
+          "text": "조건을 만족하지 않으면 디버그 실행을 중단한다"
+        },
+        {
+          "id": "d",
+          "text": "안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다."
+    },
+    {
+      "id": "c-s04-q015",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "C에서 ‘연결 리스트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스트림의 현재 위치를 읽는다"
+        },
+        {
+          "id": "b",
+          "text": "오래된 오류 값과 새 오류를 구별한다"
+        },
+        {
+          "id": "c",
+          "text": "안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다"
+        },
+        {
+          "id": "d",
+          "text": "노드가 다음 노드의 주소를 저장한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다."
+    },
+    {
+      "id": "c-s04-q016",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "C에서 ‘스택’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건을 만족하지 않으면 디버그 실행을 중단한다"
+        },
+        {
+          "id": "b",
+          "text": "프로그램 시작 시 문자열 배열로 전달된다"
+        },
+        {
+          "id": "c",
+          "text": "가장 나중에 넣은 값을 먼저 꺼낸다"
+        },
+        {
+          "id": "d",
+          "text": "끝에서 처음으로 인덱스를 순환한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다."
+    },
+    {
+      "id": "c-s04-q017",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "C에서 ‘선형 탐색’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건을 만족하지 않으면 디버그 실행을 중단한다"
+        },
+        {
+          "id": "b",
+          "text": "앞에서부터 한 원소씩 비교한다"
+        },
+        {
+          "id": "c",
+          "text": "끝에서 처음으로 인덱스를 순환한다"
+        },
+        {
+          "id": "d",
+          "text": "오래된 오류 값과 새 오류를 구별한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다."
+    },
+    {
+      "id": "c-s04-q018",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "C에서 ‘중간값 추적’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건을 만족하지 않으면 디버그 실행을 중단한다"
+        },
+        {
+          "id": "b",
+          "text": "끝에서 처음으로 인덱스를 순환한다"
+        },
+        {
+          "id": "c",
+          "text": "오래된 오류 값과 새 오류를 구별한다"
+        },
+        {
+          "id": "d",
+          "text": "계산 단계마다 변수 값을 관찰한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다."
+    },
+    {
+      "id": "c-s04-q019",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "C에서 ‘assert’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건을 만족하지 않으면 디버그 실행을 중단한다"
+        },
+        {
+          "id": "b",
+          "text": "프로그램 시작 시 문자열 배열로 전달된다"
+        },
+        {
+          "id": "c",
+          "text": "안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다"
+        },
+        {
+          "id": "d",
+          "text": "끝에서 처음으로 인덱스를 순환한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다."
+    },
+    {
+      "id": "c-s04-q020",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "C에서 ‘원형 큐’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "노드가 다음 노드의 주소를 저장한다"
+        },
+        {
+          "id": "b",
+          "text": "끝에서 처음으로 인덱스를 순환한다"
+        },
+        {
+          "id": "c",
+          "text": "오래된 오류 값과 새 오류를 구별한다"
+        },
+        {
+          "id": "d",
+          "text": "스트림의 현재 위치를 읽는다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다."
+    },
+    {
+      "id": "c-s04-q021",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 4 → 4, 7 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q022",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 11일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 11 → 14, 14 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q023",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 18 → 18, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q024",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 10 → 40, 13 → 52 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q025",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q026",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "29"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 9 → 27, 12 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q027",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q028",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 8 → 15, 11 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q029",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 15 → 20, 18 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q030",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 7 → 8, 10 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q031",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 17 → 17, 20 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q032",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 9 → 12, 12 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q033",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 16 → 16, 19 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q034",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "결과가 32일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 8 → 32, 11 → 44 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q035",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 15 → 18, 18 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q036",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "결과가 21일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 7 → 21, 10 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q037",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q038",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "결과가 11일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 6 → 11, 9 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q039",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 13 → 18, 16 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q040",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "결과가 6일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 5 → 6, 8 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q041",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "16 → 20"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "17 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 17 → 17, 18 → 18, 15 → 15, 16 → 16이다."
+    },
+    {
+      "id": "c-s04-q042",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 13"
+        },
+        {
+          "id": "b",
+          "text": "7 → 13"
+        },
+        {
+          "id": "c",
+          "text": "8 → 13"
+        },
+        {
+          "id": "d",
+          "text": "9 → 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 7 → 10, 10 → 13 (입력 n → 결과). 올바른 대응은 10 → 13, 8 → 11, 7 → 10, 9 → 12이다."
+    },
+    {
+      "id": "c-s04-q043",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 15"
+        },
+        {
+          "id": "b",
+          "text": "14 → 16"
+        },
+        {
+          "id": "c",
+          "text": "17 → 21"
+        },
+        {
+          "id": "d",
+          "text": "16 → 19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 14 → 14, 17 → 17 (입력 n → 결과). 올바른 대응은 15 → 15, 14 → 14, 16 → 16, 17 → 17이다."
+    },
+    {
+      "id": "c-s04-q044",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 36"
+        },
+        {
+          "id": "b",
+          "text": "9 → 38"
+        },
+        {
+          "id": "c",
+          "text": "6 → 24"
+        },
+        {
+          "id": "d",
+          "text": "7 → 31"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 6 → 24, 9 → 36 (입력 n → 결과). 올바른 대응은 6 → 24, 9 → 36, 7 → 28, 8 → 32이다."
+    },
+    {
+      "id": "c-s04-q045",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 22"
+        },
+        {
+          "id": "b",
+          "text": "16 → 19"
+        },
+        {
+          "id": "c",
+          "text": "14 → 20"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 13 → 16, 16 → 19 (입력 n → 결과). 올바른 대응은 16 → 19, 13 → 16, 14 → 17, 15 → 18이다."
+    },
+    {
+      "id": "c-s04-q046",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 18"
+        },
+        {
+          "id": "b",
+          "text": "6 → 20"
+        },
+        {
+          "id": "c",
+          "text": "7 → 25"
+        },
+        {
+          "id": "d",
+          "text": "8 → 24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 5 → 15, 8 → 24 (입력 n → 결과). 올바른 대응은 8 → 24, 6 → 18, 5 → 15, 7 → 21이다."
+    },
+    {
+      "id": "c-s04-q047",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 18"
+        },
+        {
+          "id": "b",
+          "text": "13 → 19"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "15 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 15 → 17, 14 → 16, 12 → 14, 13 → 15이다."
+    },
+    {
+      "id": "c-s04-q048",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 14"
+        },
+        {
+          "id": "b",
+          "text": "5 → 11"
+        },
+        {
+          "id": "c",
+          "text": "7 → 13"
+        },
+        {
+          "id": "d",
+          "text": "4 → 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 4 → 7, 7 → 13 (입력 n → 결과). 올바른 대응은 7 → 13, 5 → 9, 6 → 11, 4 → 7이다."
+    },
+    {
+      "id": "c-s04-q049",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 20"
+        },
+        {
+          "id": "b",
+          "text": "14 → 19"
+        },
+        {
+          "id": "c",
+          "text": "11 → 18"
+        },
+        {
+          "id": "d",
+          "text": "13 → 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 11 → 16, 14 → 19 (입력 n → 결과). 올바른 대응은 14 → 19, 11 → 16, 12 → 17, 13 → 18이다."
+    },
+    {
+      "id": "c-s04-q050",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 26"
+        },
+        {
+          "id": "b",
+          "text": "19 → 22"
+        },
+        {
+          "id": "c",
+          "text": "18 → 19"
+        },
+        {
+          "id": "d",
+          "text": "20 → 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 18 → 19, 21 → 22 (입력 n → 결과). 올바른 대응은 18 → 19, 19 → 20, 20 → 21, 21 → 22이다."
+    },
+    {
+      "id": "c-s04-q051",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 15"
+        },
+        {
+          "id": "b",
+          "text": "13 → 13"
+        },
+        {
+          "id": "c",
+          "text": "16 → 17"
+        },
+        {
+          "id": "d",
+          "text": "14 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 13 → 13, 16 → 16 (입력 n → 결과). 올바른 대응은 16 → 16, 14 → 14, 15 → 15, 13 → 13이다."
+    },
+    {
+      "id": "c-s04-q052",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 11"
+        },
+        {
+          "id": "b",
+          "text": "5 → 9"
+        },
+        {
+          "id": "c",
+          "text": "6 → 9"
+        },
+        {
+          "id": "d",
+          "text": "7 → 10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 5 → 8, 8 → 11 (입력 n → 결과). 올바른 대응은 5 → 8, 7 → 10, 6 → 9, 8 → 11이다."
+    },
+    {
+      "id": "c-s04-q053",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 12"
+        },
+        {
+          "id": "b",
+          "text": "13 → 13"
+        },
+        {
+          "id": "c",
+          "text": "15 → 15"
+        },
+        {
+          "id": "d",
+          "text": "14 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 12 → 12, 15 → 15 (입력 n → 결과). 올바른 대응은 14 → 14, 13 → 13, 12 → 12, 15 → 15이다."
+    },
+    {
+      "id": "c-s04-q054",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 21"
+        },
+        {
+          "id": "b",
+          "text": "4 → 16"
+        },
+        {
+          "id": "c",
+          "text": "6 → 24"
+        },
+        {
+          "id": "d",
+          "text": "7 → 28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 5 → 20, 4 → 16, 6 → 24, 7 → 28이다."
+    },
+    {
+      "id": "c-s04-q055",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 17"
+        },
+        {
+          "id": "b",
+          "text": "11 → 14"
+        },
+        {
+          "id": "c",
+          "text": "12 → 15"
+        },
+        {
+          "id": "d",
+          "text": "14 → 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 11 → 14, 14 → 17 (입력 n → 결과). 올바른 대응은 13 → 16, 11 → 14, 14 → 17, 12 → 15이다."
+    },
+    {
+      "id": "c-s04-q056",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 63"
+        },
+        {
+          "id": "b",
+          "text": "18 → 54"
+        },
+        {
+          "id": "c",
+          "text": "19 → 58"
+        },
+        {
+          "id": "d",
+          "text": "20 → 60"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 18 → 54, 21 → 63 (입력 n → 결과). 올바른 대응은 19 → 57, 21 → 63, 20 → 60, 18 → 54이다."
+    },
+    {
+      "id": "c-s04-q057",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "11 → 14"
+        },
+        {
+          "id": "c",
+          "text": "10 → 12"
+        },
+        {
+          "id": "d",
+          "text": "13 → 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 10 → 12, 13 → 15 (입력 n → 결과). 올바른 대응은 11 → 13, 12 → 14, 13 → 15, 10 → 12이다."
+    },
+    {
+      "id": "c-s04-q058",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 38"
+        },
+        {
+          "id": "b",
+          "text": "20 → 39"
+        },
+        {
+          "id": "c",
+          "text": "17 → 33"
+        },
+        {
+          "id": "d",
+          "text": "18 → 35"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 17 → 33, 20 → 39 (입력 n → 결과). 올바른 대응은 19 → 37, 17 → 33, 18 → 35, 20 → 39이다."
+    },
+    {
+      "id": "c-s04-q059",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 15"
+        },
+        {
+          "id": "b",
+          "text": "11 → 16"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "9 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 9 → 14, 12 → 17 (입력 n → 결과). 올바른 대응은 9 → 14, 12 → 17, 11 → 16, 10 → 15이다."
+    },
+    {
+      "id": "c-s04-q060",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 18"
+        },
+        {
+          "id": "b",
+          "text": "19 → 20"
+        },
+        {
+          "id": "c",
+          "text": "18 → 19"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 16 → 17, 19 → 20 (입력 n → 결과). 올바른 대응은 16 → 17, 17 → 18, 18 → 19, 19 → 20이다."
+    },
+    {
+      "id": "c-s04-q061",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 14"
+        },
+        {
+          "id": "b",
+          "text": "10, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 13"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 11 → 11, 14 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q062",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22, 24"
+        },
+        {
+          "id": "b",
+          "text": "20, 25"
+        },
+        {
+          "id": "c",
+          "text": "21, 24"
+        },
+        {
+          "id": "d",
+          "text": "21, 23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 18 → 21, 21 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q063",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 14"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "10, 13"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 10 → 10, 13 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q064",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "68, 79"
+        },
+        {
+          "id": "b",
+          "text": "68, 80"
+        },
+        {
+          "id": "c",
+          "text": "69, 80"
+        },
+        {
+          "id": "d",
+          "text": "67, 81"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 17 → 68, 20 → 80 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q065",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 15"
+        },
+        {
+          "id": "b",
+          "text": "12, 14"
+        },
+        {
+          "id": "c",
+          "text": "11, 16"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 9 → 12, 12 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q066",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48, 57"
+        },
+        {
+          "id": "b",
+          "text": "47, 58"
+        },
+        {
+          "id": "c",
+          "text": "48, 56"
+        },
+        {
+          "id": "d",
+          "text": "49, 57"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 16 → 48, 19 → 57 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q067",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 13"
+        },
+        {
+          "id": "b",
+          "text": "11, 13"
+        },
+        {
+          "id": "c",
+          "text": "10, 12"
+        },
+        {
+          "id": "d",
+          "text": "9, 14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 8 → 10, 11 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q068",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29, 35"
+        },
+        {
+          "id": "b",
+          "text": "28, 36"
+        },
+        {
+          "id": "c",
+          "text": "30, 35"
+        },
+        {
+          "id": "d",
+          "text": "29, 34"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 15 → 29, 18 → 35 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q069",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 16"
+        },
+        {
+          "id": "b",
+          "text": "12, 14"
+        },
+        {
+          "id": "c",
+          "text": "12, 15"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 7 → 12, 10 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q070",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "14, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 18"
+        },
+        {
+          "id": "d",
+          "text": "15, 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 14 → 15, 17 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s04-q071",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 9 → 9, 12 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "c-s04-q072",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 16 → 19, 19 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "c-s04-q073",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 8 → 8, 11 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "c-s04-q074",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 15 → 60, 18 → 72 (입력 n → 결과). 72 − 60 = 12."
+    },
+    {
+      "id": "c-s04-q075",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 7 → 10, 10 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "c-s04-q076",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 14 → 42, 17 → 51 (입력 n → 결과). 51 − 42 = 9."
+    },
+    {
+      "id": "c-s04-q077",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 6 → 8, 9 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "c-s04-q078",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 13 → 25, 16 → 31 (입력 n → 결과). 31 − 25 = 6."
+    },
+    {
+      "id": "c-s04-q079",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 5 → 10, 8 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "c-s04-q080",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 12 → 13, 15 → 16 (입력 n → 결과). 16 − 13 = 3."
+    },
+    {
+      "id": "c-s04-q081",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 7일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 7 → 7, 10 → 10 (입력 n → 결과). 7 − (6) = 1."
+    },
+    {
+      "id": "c-s04-q082",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 14일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 14 → 17, 17 → 20 (입력 n → 결과). 17 − (19) = -2."
+    },
+    {
+      "id": "c-s04-q083",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 6일 때 결과를 3로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 6 → 6, 9 → 9 (입력 n → 결과). 6 − (3) = 3."
+    },
+    {
+      "id": "c-s04-q084",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 13일 때 결과를 56로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 13 → 52, 16 → 64 (입력 n → 결과). 52 − (56) = -4."
+    },
+    {
+      "id": "c-s04-q085",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 5일 때 결과를 3로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 5 → 8, 8 → 11 (입력 n → 결과). 8 − (3) = 5."
+    },
+    {
+      "id": "c-s04-q086",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 12일 때 결과를 37로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 12 → 36, 15 → 45 (입력 n → 결과). 36 − (37) = -1."
+    },
+    {
+      "id": "c-s04-q087",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 4일 때 결과를 4로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 4 → 6, 7 → 9 (입력 n → 결과). 6 − (4) = 2."
+    },
+    {
+      "id": "c-s04-q088",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 11일 때 결과를 24로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 11 → 21, 14 → 27 (입력 n → 결과). 21 − (24) = -3."
+    },
+    {
+      "id": "c-s04-q089",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 18일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 18 → 23, 21 → 26 (입력 n → 결과). 23 − (19) = 4."
+    },
+    {
+      "id": "c-s04-q090",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 10일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 10 → 11, 13 → 14 (입력 n → 결과). 11 − (16) = -5."
+    },
+    {
+      "id": "c-s04-q091",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nFILE *f=tmpfile(); for(int i=0;i<n;i++)fputc(65,f); printf(\"%d\", (int)ftell(f)); fclose(f);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ftell — 스트림의 현재 위치를 읽는다. 5 → 5, 8 → 8 (입력 n → 결과). 5 + 8 = 13."
+    },
+    {
+      "id": "c-s04-q092",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 12일 때와 15일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n// argv[1]이 \"3\"인 경우\nprintf(\"%d\", atoi(argv[1])+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "명령행 인자 — 프로그램 시작 시 문자열 배열로 전달된다. 12 → 15, 15 → 18 (입력 n → 결과). 15 + 18 = 33."
+    },
+    {
+      "id": "c-s04-q093",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nerrno=0; printf(\"%d\", errno+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "errno 초기화 — 오래된 오류 값과 새 오류를 구별한다. 4 → 4, 7 → 7 (입력 n → 결과). 4 + 7 = 11."
+    },
+    {
+      "id": "c-s04-q094",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nprintf(\"%d\", n<<2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "105"
+        },
+        {
+          "id": "b",
+          "text": "99"
+        },
+        {
+          "id": "c",
+          "text": "100"
+        },
+        {
+          "id": "d",
+          "text": "103"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "왼쪽 시프트 — 안전한 양의 정수 범위에서 한 비트 이동마다 두 배가 된다. 11 → 44, 14 → 56 (입력 n → 결과). 44 + 56 = 100."
+    },
+    {
+      "id": "c-s04-q095",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct N{int x;struct N *next;}; struct N b={n,NULL},a={3,&b}; printf(\"%d\", a.next->x+a.x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연결 리스트 — 노드가 다음 노드의 주소를 저장한다. 18 → 21, 21 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "c-s04-q096",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={n,3},top=2; int v=a[--top]; printf(\"%d\", v*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "74"
+        },
+        {
+          "id": "b",
+          "text": "71"
+        },
+        {
+          "id": "c",
+          "text": "68"
+        },
+        {
+          "id": "d",
+          "text": "69"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스택 — 가장 나중에 넣은 값을 먼저 꺼낸다. 10 → 30, 13 → 39 (입력 n → 결과). 30 + 39 = 69."
+    },
+    {
+      "id": "c-s04-q097",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[]={1,2,n},i=0; while(a[i]!=n)i++; printf(\"%d\", i+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "44"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "선형 탐색 — 앞에서부터 한 원소씩 비교한다. 17 → 19, 20 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "c-s04-q098",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint x=n*2; x--; printf(\"%d\", x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "39"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중간값 추적 — 계산 단계마다 변수 값을 관찰한다. 9 → 17, 12 → 23 (입력 n → 결과). 17 + 23 = 40."
+    },
+    {
+      "id": "c-s04-q099",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nassert(n>0); printf(\"%d\", n+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "assert — 조건을 만족하지 않으면 디버그 실행을 중단한다. 16 → 21, 19 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "c-s04-q100",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint head=n-1; printf(\"%d\", (head+2)%n+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "원형 큐 — 끝에서 처음으로 인덱스를 순환한다. 8 → 9, 11 → 12 (입력 n → 결과). 9 + 12 = 21."
+    }
+  ]
+}

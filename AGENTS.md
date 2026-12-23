@@ -68,3 +68,19 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - 런타임 변경은 해당 언어의 정상 실행, 표준 입력, 오류, 타임아웃/초기화를 수동 점검한다.
 - 사용자에게 영향을 주는 변경은 같은 작업에서 `HISTORY.md`의 최신 날짜 아래에 간결하게 추가한다. 기존 이력을 덮어쓰지 않는다.
 - README의 기능·과정 수·실행 지원 범위가 구현과 달라지면 함께 갱신한다.
+
+## 퀴즈 데이터 규칙
+
+- Python 퀴즈 원본은 `db/quiz/python/{1..6}/quiz.data`의 UTF-8 JSON이다. 단계별 200문항과 전체 학습 일차 연결을 유지한다.
+- 출제와 채점은 서버 Route Handler에서 처리한다. 출제 응답에는 문제와 보기만 제공하고, 5·6단계 인증을 두 API에서 확인한다.
+- 퀴즈 변경 후 `node scripts/validate-quiz.mjs`, `pnpm lint`, `pnpm build`를 실행하고 작업 기록을 `docs/work`와 `WORK_HISTORY.md`에 추가한다.
+
+## GPT 주제별 퀴즈
+
+각 과정의 카드형 퀴즈에서 AI 생성은 로그인 사용자별로 서버에서만 수행한다. lib/ai-quiz-store.ts는 사용자 하위 세트와 회차를 분리한다. 출제 시 정답을 제외하고 완료된 본인 회차만 검토하도록 유지한다. 변경 시 node scripts/validate-ai-quiz.mjs로 대역 검증을 실행하고 실제 과금 호출은 분리한다.
+
+AI 호출 실패와 문항 검증 실패를 구분하고 원격 오류 원문이나 입력을 로그에 남기지 않는다. 모델 목록에 표시되는 것만으로 실제 생성 성공을 판단하지 않는다.
+
+신규 출제는 HAMS의 GPT 계정만 허용한다. 서버에서 SSO 세션의 모델과 서비스 접근 토큰으로 /api/sso/ai/generate를 호출한다. 직접 회원 키를 조회하거나 브라우저와 DB에 토큰을 전달하지 않는다. 기존 세트 조회와 채점에는 GPT 설정을 요구하지 않는다.
+
+Python 외 7개 과정은 `scripts/quiz` 원본과 `node scripts/generate-quiz.mjs`로 단계별 100개씩 관리한다. Python 200개씩은 재생성 대상에서 제외한다. 출제·채점·학습 링크와 GPT 저장 세트 및 검토 회차의 과정 분리를 확인한다.

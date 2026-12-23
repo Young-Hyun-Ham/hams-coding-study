@@ -1,0 +1,2807 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "react",
+  "stage": 6,
+  "questions": [
+    {
+      "id": "react-s06-q001",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 학습 관리 반응형 웹앱] React 모듈을 테스트한다. n이 16일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q002",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 학습 관리 관리 대시보드] React 모듈을 테스트한다. 결과가 22일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 11 → 22, 14 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q003",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 학습 관리 실시간 워크스페이스] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 22"
+        },
+        {
+          "id": "b",
+          "text": "9 → 30"
+        },
+        {
+          "id": "c",
+          "text": "8 → 26"
+        },
+        {
+          "id": "d",
+          "text": "7 → 21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 6 → 18, 9 → 27 (입력 n → 결과). 올바른 대응은 7 → 21, 8 → 24, 9 → 27, 6 → 18이다."
+    },
+    {
+      "id": "react-s06-q004",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 학습 관리 모바일 우선 PWA] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 18"
+        },
+        {
+          "id": "b",
+          "text": "18 → 20"
+        },
+        {
+          "id": "c",
+          "text": "19 → 21"
+        },
+        {
+          "id": "d",
+          "text": "17 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 16 → 18, 19 → 21 (입력 n → 결과). 올바른 대응은 17 → 19, 16 → 18, 18 → 20, 19 → 21이다."
+    },
+    {
+      "id": "react-s06-q005",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 학습 관리 운영자 포털] React 모듈을 테스트한다. n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "15, 18"
+        },
+        {
+          "id": "c",
+          "text": "16, 18"
+        },
+        {
+          "id": "d",
+          "text": "14, 19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 11 → 15, 14 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q006",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 칸반 협업 반응형 웹앱] React 모듈을 테스트한다. n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 6 → 6, 9 → 9 (입력 n → 결과). 9 − 6 = 3."
+    },
+    {
+      "id": "react-s06-q007",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 칸반 협업 관리 대시보드] React 모듈을 테스트한다. n이 16일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 16 → 23, 19 → 26 (입력 n → 결과). 23 − (21) = 2."
+    },
+    {
+      "id": "react-s06-q008",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 칸반 협업 실시간 워크스페이스] React 모듈을 테스트한다. n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "103"
+        },
+        {
+          "id": "c",
+          "text": "99"
+        },
+        {
+          "id": "d",
+          "text": "105"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 11 → 44, 14 → 56 (입력 n → 결과). 44 + 56 = 100."
+    },
+    {
+      "id": "react-s06-q009",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 칸반 협업 모바일 우선 PWA] React 모듈을 테스트한다. n이 12일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 12 → 17, 15 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q010",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 칸반 협업 운영자 포털] React 모듈을 테스트한다. 결과가 10일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 7 → 10, 10 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q011",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 전자상거래 반응형 웹앱] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 21"
+        },
+        {
+          "id": "b",
+          "text": "20 → 25"
+        },
+        {
+          "id": "c",
+          "text": "19 → 25"
+        },
+        {
+          "id": "d",
+          "text": "18 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 17 → 19, 20 → 22 (입력 n → 결과). 올바른 대응은 18 → 20, 17 → 19, 20 → 22, 19 → 21이다."
+    },
+    {
+      "id": "react-s06-q012",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 전자상거래 관리 대시보드] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 16"
+        },
+        {
+          "id": "b",
+          "text": "12 → 15"
+        },
+        {
+          "id": "c",
+          "text": "14 → 18"
+        },
+        {
+          "id": "d",
+          "text": "15 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 12 → 15, 15 → 18 (입력 n → 결과). 올바른 대응은 14 → 17, 15 → 18, 12 → 15, 13 → 16이다."
+    },
+    {
+      "id": "react-s06-q013",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 전자상거래 실시간 워크스페이스] React 모듈을 테스트한다. n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 20"
+        },
+        {
+          "id": "b",
+          "text": "13, 21"
+        },
+        {
+          "id": "c",
+          "text": "15, 20"
+        },
+        {
+          "id": "d",
+          "text": "14, 19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q014",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 전자상거래 모바일 우선 PWA] React 모듈을 테스트한다. n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 17 → 68, 20 → 80 (입력 n → 결과). 80 − 68 = 12."
+    },
+    {
+      "id": "react-s06-q015",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 전자상거래 운영자 포털] React 모듈을 테스트한다. n이 12일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 12 → 16, 15 → 19 (입력 n → 결과). 16 − (11) = 5."
+    },
+    {
+      "id": "react-s06-q016",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 예약 서비스 반응형 웹앱] React 모듈을 테스트한다. n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 7 → 13, 10 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "react-s06-q017",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 예약 서비스 관리 대시보드] React 모듈을 테스트한다. n이 8일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 8 → 15, 11 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q018",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 예약 서비스 실시간 워크스페이스] React 모듈을 테스트한다. 결과가 18일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 18 → 18, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q019",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 예약 서비스 모바일 우선 PWA] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 48"
+        },
+        {
+          "id": "b",
+          "text": "15 → 47"
+        },
+        {
+          "id": "c",
+          "text": "13 → 43"
+        },
+        {
+          "id": "d",
+          "text": "14 → 45"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 13 → 39, 16 → 48 (입력 n → 결과). 올바른 대응은 16 → 48, 15 → 45, 14 → 42, 13 → 39이다."
+    },
+    {
+      "id": "react-s06-q020",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 예약 서비스 운영자 포털] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 10"
+        },
+        {
+          "id": "b",
+          "text": "11 → 12"
+        },
+        {
+          "id": "c",
+          "text": "10 → 11"
+        },
+        {
+          "id": "d",
+          "text": "9 → 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 8 → 9, 11 → 12 (입력 n → 결과). 올바른 대응은 8 → 9, 11 → 12, 9 → 10, 10 → 11이다."
+    },
+    {
+      "id": "react-s06-q021",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 고객 지원 반응형 웹앱] React 모듈을 테스트한다. n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 22"
+        },
+        {
+          "id": "b",
+          "text": "18, 23"
+        },
+        {
+          "id": "c",
+          "text": "20, 22"
+        },
+        {
+          "id": "d",
+          "text": "19, 21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q022",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 고객 지원 관리 대시보드] React 모듈을 테스트한다. n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 13 → 39, 16 → 48 (입력 n → 결과). 48 − 39 = 9."
+    },
+    {
+      "id": "react-s06-q023",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 고객 지원 실시간 워크스페이스] React 모듈을 테스트한다. n이 8일 때 결과를 9로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 8 → 12, 11 → 15 (입력 n → 결과). 12 − (9) = 3."
+    },
+    {
+      "id": "react-s06-q024",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 고객 지원 모바일 우선 PWA] React 모듈을 테스트한다. n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "80"
+        },
+        {
+          "id": "b",
+          "text": "81"
+        },
+        {
+          "id": "c",
+          "text": "77"
+        },
+        {
+          "id": "d",
+          "text": "78"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 18 → 36, 21 → 42 (입력 n → 결과). 36 + 42 = 78."
+    },
+    {
+      "id": "react-s06-q025",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 고객 지원 운영자 포털] React 모듈을 테스트한다. n이 4일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 4 → 6, 7 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q026",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 반응형 웹앱] React 모듈을 테스트한다. 결과가 19일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 14 → 19, 17 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q027",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 관리 대시보드] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 18"
+        },
+        {
+          "id": "b",
+          "text": "12 → 22"
+        },
+        {
+          "id": "c",
+          "text": "10 → 21"
+        },
+        {
+          "id": "d",
+          "text": "9 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 9 → 16, 12 → 19 (입력 n → 결과). 올바른 대응은 11 → 18, 9 → 16, 12 → 19, 10 → 17이다."
+    },
+    {
+      "id": "react-s06-q028",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 실시간 워크스페이스] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 16"
+        },
+        {
+          "id": "b",
+          "text": "5 → 20"
+        },
+        {
+          "id": "c",
+          "text": "6 → 24"
+        },
+        {
+          "id": "d",
+          "text": "7 → 29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 7 → 28, 5 → 20, 4 → 16, 6 → 24이다."
+    },
+    {
+      "id": "react-s06-q029",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 모바일 우선 PWA] React 모듈을 테스트한다. n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21, 23"
+        },
+        {
+          "id": "b",
+          "text": "20, 23"
+        },
+        {
+          "id": "c",
+          "text": "20, 22"
+        },
+        {
+          "id": "d",
+          "text": "19, 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 14 → 20, 17 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q030",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 운영자 포털] React 모듈을 테스트한다. n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 9 → 9, 12 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "react-s06-q031",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 반응형 웹앱] React 모듈을 테스트한다. n이 4일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// id는 n을 문자열로 표현한 경로 매개변수\nreturn <b>{Number(useParams().id)+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useParams — 경로 패턴에서 동적 세그먼트 값을 읽는다. 4 → 6, 7 → 9 (입력 n → 결과). 6 − (5) = 1."
+    },
+    {
+      "id": "react-s06-q032",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 관리 대시보드] React 모듈을 테스트한다. n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 부모의 Outlet에 매칭된 자식의 반환값\nreturn <b>{n*2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "62"
+        },
+        {
+          "id": "b",
+          "text": "64"
+        },
+        {
+          "id": "c",
+          "text": "67"
+        },
+        {
+          "id": "d",
+          "text": "65"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Outlet — 중첩된 경로의 자식 화면이 들어갈 자리를 표시한다. 14 → 28, 17 → 34 (입력 n → 결과). 28 + 34 = 62."
+    },
+    {
+      "id": "react-s06-q033",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 실시간 워크스페이스] React 모듈을 테스트한다. n이 15일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams(\"page=\"+n);return <b>{+p.get(\"page\")+1}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "URLSearchParams — 쿼리 문자열에서 이름으로 값을 조회한다. 15 → 16, 18 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q034",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 모바일 우선 PWA] React 모듈을 테스트한다. 결과가 16일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst signedIn=true;return signedIn?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "인증 화면 분기 — 로그인 상태에 따라 표시할 화면을 고른다. 10 → 16, 13 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q035",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 운영자 포털] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"progressbar\" aria-valuenow={n*3}/> // 현재 수치",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 24"
+        },
+        {
+          "id": "b",
+          "text": "5 → 19"
+        },
+        {
+          "id": "c",
+          "text": "6 → 18"
+        },
+        {
+          "id": "d",
+          "text": "8 → 26"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "aria-valuenow — 접근성 트리에 범위 위젯의 현재 수치를 전달한다. 5 → 15, 8 → 24 (입력 n → 결과). 올바른 대응은 6 → 18, 8 → 24, 7 → 21, 5 → 15이다."
+    },
+    {
+      "id": "react-s06-q036",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 커뮤니티 반응형 웹앱] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst queryKey=[\"page\",n+3];return <b>{queryKey[1]}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 20"
+        },
+        {
+          "id": "b",
+          "text": "15 → 18"
+        },
+        {
+          "id": "c",
+          "text": "18 → 22"
+        },
+        {
+          "id": "d",
+          "text": "16 → 19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "queryKey — 서버 데이터의 캐시 항목을 식별한다. 15 → 18, 18 → 21 (입력 n → 결과). 올바른 대응은 18 → 21, 15 → 18, 17 → 20, 16 → 19이다."
+    },
+    {
+      "id": "react-s06-q037",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 커뮤니티 관리 대시보드] React 모듈을 테스트한다. n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst options={staleTime:n*5}; // 신선도 유지 시간(ms)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50, 64"
+        },
+        {
+          "id": "b",
+          "text": "51, 65"
+        },
+        {
+          "id": "c",
+          "text": "50, 65"
+        },
+        {
+          "id": "d",
+          "text": "49, 66"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "staleTime — 쿼리 데이터가 신선하다고 간주되는 시간을 정한다. 10 → 50, 13 → 65 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q038",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 커뮤니티 실시간 워크스페이스] React 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 기존 수치는 n, 갱신 직후 값\nclient.setQueryData([\"count\"],x=>x+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "setQueryData — 캐시에 저장된 데이터를 직접 갱신한다. 5 → 9, 8 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "react-s06-q039",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 커뮤니티 모바일 우선 PWA] React 모듈을 테스트한다. n이 15일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 이전 값 n, 요청 실패 시 아래 실행 후 캐시 값\nclient.setQueryData([\"x\"],n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "낙관적 업데이트 — 서버 응답 전에 성공을 가정하고 UI에 반영한다. 15 → 15, 18 → 18 (입력 n → 결과). 15 − (11) = 4."
+    },
+    {
+      "id": "react-s06-q040",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 커뮤니티 운영자 포털] React 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pageSize=4;return <b>{n*pageSize}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "91"
+        },
+        {
+          "id": "b",
+          "text": "92"
+        },
+        {
+          "id": "c",
+          "text": "93"
+        },
+        {
+          "id": "d",
+          "text": "97"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "페이지네이션 — 한 번에 표시할 목록을 페이지 단위로 나눈다. 10 → 40, 13 → 52 (입력 n → 결과). 40 + 52 = 92."
+    },
+    {
+      "id": "react-s06-q041",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "[프로젝트: 재고 관리 반응형 웹앱] React 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 11 → 15, 14 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q042",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "[프로젝트: 재고 관리 관리 대시보드] React 모듈을 테스트한다. 결과가 7일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 6 → 7, 9 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q043",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "[프로젝트: 재고 관리 실시간 워크스페이스] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 36"
+        },
+        {
+          "id": "b",
+          "text": "16 → 36"
+        },
+        {
+          "id": "c",
+          "text": "19 → 41"
+        },
+        {
+          "id": "d",
+          "text": "17 → 36"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 16 → 32, 19 → 38 (입력 n → 결과). 올바른 대응은 18 → 36, 17 → 34, 19 → 38, 16 → 32이다."
+    },
+    {
+      "id": "react-s06-q044",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "[프로젝트: 재고 관리 모바일 우선 PWA] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 22"
+        },
+        {
+          "id": "b",
+          "text": "12 → 24"
+        },
+        {
+          "id": "c",
+          "text": "14 → 29"
+        },
+        {
+          "id": "d",
+          "text": "13 → 26"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 14 → 28, 12 → 24, 11 → 22, 13 → 26이다."
+    },
+    {
+      "id": "react-s06-q045",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "[프로젝트: 재고 관리 운영자 포털] React 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 16"
+        },
+        {
+          "id": "b",
+          "text": "12, 17"
+        },
+        {
+          "id": "c",
+          "text": "13, 16"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 6 → 13, 9 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q046",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "[프로젝트: 개인 재무 반응형 웹앱] React 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 16 → 16, 19 → 19 (입력 n → 결과). 19 − 16 = 3."
+    },
+    {
+      "id": "react-s06-q047",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "[프로젝트: 개인 재무 관리 대시보드] React 모듈을 테스트한다. n이 11일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 11 → 13, 14 → 16 (입력 n → 결과). 13 − (11) = 2."
+    },
+    {
+      "id": "react-s06-q048",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "[프로젝트: 개인 재무 실시간 워크스페이스] React 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 6 → 18, 9 → 27 (입력 n → 결과). 18 + 27 = 45."
+    },
+    {
+      "id": "react-s06-q049",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "[프로젝트: 개인 재무 모바일 우선 PWA] React 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 7 → 15, 10 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q050",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "[프로젝트: 개인 재무 운영자 포털] React 모듈을 테스트한다. 결과가 22일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 17 → 22, 20 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q051",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "[프로젝트: 운동 기록 반응형 웹앱] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 63"
+        },
+        {
+          "id": "b",
+          "text": "13 → 56"
+        },
+        {
+          "id": "c",
+          "text": "14 → 56"
+        },
+        {
+          "id": "d",
+          "text": "12 → 50"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 12 → 48, 15 → 60 (입력 n → 결과). 올바른 대응은 14 → 56, 12 → 48, 15 → 60, 13 → 52이다."
+    },
+    {
+      "id": "react-s06-q052",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "[프로젝트: 운동 기록 관리 대시보드] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 17"
+        },
+        {
+          "id": "b",
+          "text": "9 → 18"
+        },
+        {
+          "id": "c",
+          "text": "7 → 17"
+        },
+        {
+          "id": "d",
+          "text": "10 → 19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 7 → 16, 10 → 19 (입력 n → 결과). 올바른 대응은 7 → 16, 9 → 18, 10 → 19, 8 → 17이다."
+    },
+    {
+      "id": "react-s06-q053",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "[프로젝트: 운동 기록 실시간 워크스페이스] React 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 5 → 6, 8 → 9 (입력 n → 결과). 9 − 6 = 3."
+    },
+    {
+      "id": "react-s06-q054",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "[프로젝트: 운동 기록 모바일 우선 PWA] React 모듈을 테스트한다. n이 15일 때 결과를 32로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 15 → 30, 18 → 36 (입력 n → 결과). 30 − (32) = -2."
+    },
+    {
+      "id": "react-s06-q055",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "[프로젝트: 운동 기록 운영자 포털] React 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "72"
+        },
+        {
+          "id": "b",
+          "text": "69"
+        },
+        {
+          "id": "c",
+          "text": "74"
+        },
+        {
+          "id": "d",
+          "text": "70"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 10 → 30, 13 → 39 (입력 n → 결과). 30 + 39 = 69."
+    },
+    {
+      "id": "react-s06-q056",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "[프로젝트: 관리자 포털 반응형 웹앱] React 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 11 → 13, 14 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q057",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "[프로젝트: 관리자 포털 관리 대시보드] React 모듈을 테스트한다. 결과가 6일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 6 → 6, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q058",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "[프로젝트: 관리자 포털 실시간 워크스페이스] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 21"
+        },
+        {
+          "id": "b",
+          "text": "16 → 16"
+        },
+        {
+          "id": "c",
+          "text": "17 → 21"
+        },
+        {
+          "id": "d",
+          "text": "19 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 16 → 16, 19 → 19 (입력 n → 결과). 올바른 대응은 16 → 16, 19 → 19, 18 → 18, 17 → 17이다."
+    },
+    {
+      "id": "react-s06-q059",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "[프로젝트: 관리자 포털 모바일 우선 PWA] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 21"
+        },
+        {
+          "id": "b",
+          "text": "11 → 18"
+        },
+        {
+          "id": "c",
+          "text": "12 → 19"
+        },
+        {
+          "id": "d",
+          "text": "14 → 21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 11 → 18, 14 → 21 (입력 n → 결과). 올바른 대응은 13 → 20, 14 → 21, 11 → 18, 12 → 19이다."
+    },
+    {
+      "id": "react-s06-q060",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "[프로젝트: 관리자 포털 운영자 포털] React 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25, 36"
+        },
+        {
+          "id": "b",
+          "text": "24, 36"
+        },
+        {
+          "id": "c",
+          "text": "24, 35"
+        },
+        {
+          "id": "d",
+          "text": "23, 37"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 6 → 24, 9 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q061",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 학습 관리 반응형 웹앱] React 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 16 → 21, 19 → 24 (입력 n → 결과). 24 − 21 = 3."
+    },
+    {
+      "id": "react-s06-q062",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 학습 관리 관리 대시보드] React 모듈을 테스트한다. n이 11일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 11 → 14, 14 → 17 (입력 n → 결과). 14 − (19) = -5."
+    },
+    {
+      "id": "react-s06-q063",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 학습 관리 실시간 워크스페이스] React 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 6 → 8, 9 → 11 (입력 n → 결과). 8 + 11 = 19."
+    },
+    {
+      "id": "react-s06-q064",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 학습 관리 모바일 우선 PWA] React 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 7 → 10, 10 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q065",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 학습 관리 운영자 포털] React 모듈을 테스트한다. 결과가 34일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q066",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 칸반 협업 반응형 웹앱] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 62"
+        },
+        {
+          "id": "b",
+          "text": "14 → 60"
+        },
+        {
+          "id": "c",
+          "text": "12 → 48"
+        },
+        {
+          "id": "d",
+          "text": "13 → 55"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 12 → 48, 15 → 60 (입력 n → 결과). 올바른 대응은 12 → 48, 15 → 60, 13 → 52, 14 → 56이다."
+    },
+    {
+      "id": "react-s06-q067",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 칸반 협업 관리 대시보드] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 14"
+        },
+        {
+          "id": "b",
+          "text": "7 → 12"
+        },
+        {
+          "id": "c",
+          "text": "8 → 12"
+        },
+        {
+          "id": "d",
+          "text": "9 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 7 → 11, 10 → 14 (입력 n → 결과). 올바른 대응은 7 → 11, 10 → 14, 9 → 13, 8 → 12이다."
+    },
+    {
+      "id": "react-s06-q068",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 칸반 협업 실시간 워크스페이스] React 모듈을 테스트한다. n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22, 27"
+        },
+        {
+          "id": "b",
+          "text": "23, 25"
+        },
+        {
+          "id": "c",
+          "text": "24, 26"
+        },
+        {
+          "id": "d",
+          "text": "23, 26"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 17 → 23, 20 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q069",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 칸반 협업 모바일 우선 PWA] React 모듈을 테스트한다. n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 12 → 19, 15 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "react-s06-q070",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 칸반 협업 운영자 포털] React 모듈을 테스트한다. n이 7일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 7 → 7, 10 → 10 (입력 n → 결과). 7 − (10) = -3."
+    },
+    {
+      "id": "react-s06-q071",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 전자상거래 반응형 웹앱] React 모듈을 테스트한다. n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "110"
+        },
+        {
+          "id": "b",
+          "text": "111"
+        },
+        {
+          "id": "c",
+          "text": "112"
+        },
+        {
+          "id": "d",
+          "text": "116"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 17 → 51, 20 → 60 (입력 n → 결과). 51 + 60 = 111."
+    },
+    {
+      "id": "react-s06-q072",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 전자상거래 관리 대시보드] React 모듈을 테스트한다. n이 18일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q073",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 전자상거래 실시간 워크스페이스] React 모듈을 테스트한다. 결과가 14일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 13 → 14, 16 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q074",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 전자상거래 모바일 우선 PWA] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 31"
+        },
+        {
+          "id": "b",
+          "text": "10 → 32"
+        },
+        {
+          "id": "c",
+          "text": "11 → 33"
+        },
+        {
+          "id": "d",
+          "text": "8 → 27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 8 → 24, 11 → 33 (입력 n → 결과). 올바른 대응은 11 → 33, 10 → 30, 8 → 24, 9 → 27이다."
+    },
+    {
+      "id": "react-s06-q075",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 전자상거래 운영자 포털] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 23"
+        },
+        {
+          "id": "b",
+          "text": "21 → 25"
+        },
+        {
+          "id": "c",
+          "text": "19 → 23"
+        },
+        {
+          "id": "d",
+          "text": "20 → 24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 18 → 22, 21 → 25 (입력 n → 결과). 올바른 대응은 18 → 22, 21 → 25, 19 → 23, 20 → 24이다."
+    },
+    {
+      "id": "react-s06-q076",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 예약 서비스 반응형 웹앱] React 모듈을 테스트한다. n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27, 32"
+        },
+        {
+          "id": "b",
+          "text": "26, 31"
+        },
+        {
+          "id": "c",
+          "text": "25, 33"
+        },
+        {
+          "id": "d",
+          "text": "26, 32"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 13 → 26, 16 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q077",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 예약 서비스 관리 대시보드] React 모듈을 테스트한다. n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 8 → 10, 11 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "react-s06-q078",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 예약 서비스 실시간 워크스페이스] React 모듈을 테스트한다. n이 18일 때 결과를 24로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 18 → 23, 21 → 26 (입력 n → 결과). 23 − (24) = -1."
+    },
+    {
+      "id": "react-s06-q079",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 예약 서비스 모바일 우선 PWA] React 모듈을 테스트한다. n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 13 → 20, 16 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "react-s06-q080",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 예약 서비스 운영자 포털] React 모듈을 테스트한다. n이 14일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "57"
+        },
+        {
+          "id": "b",
+          "text": "59"
+        },
+        {
+          "id": "c",
+          "text": "55"
+        },
+        {
+          "id": "d",
+          "text": "56"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 14 → 56, 17 → 68 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q081",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 고객 지원 반응형 웹앱] React 모듈을 테스트한다. 결과가 15일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 9 → 15, 12 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q082",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 고객 지원 관리 대시보드] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 9"
+        },
+        {
+          "id": "b",
+          "text": "6 → 8"
+        },
+        {
+          "id": "c",
+          "text": "4 → 4"
+        },
+        {
+          "id": "d",
+          "text": "7 → 10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 4 → 4, 7 → 7 (입력 n → 결과). 올바른 대응은 4 → 4, 6 → 6, 7 → 7, 5 → 5이다."
+    },
+    {
+      "id": "react-s06-q083",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 고객 지원 실시간 워크스페이스] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// id는 n을 문자열로 표현한 경로 매개변수\nreturn <b>{Number(useParams().id)+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "17 → 19"
+        },
+        {
+          "id": "c",
+          "text": "16 → 18"
+        },
+        {
+          "id": "d",
+          "text": "14 → 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useParams — 경로 패턴에서 동적 세그먼트 값을 읽는다. 14 → 16, 17 → 19 (입력 n → 결과). 올바른 대응은 15 → 17, 14 → 16, 17 → 19, 16 → 18이다."
+    },
+    {
+      "id": "react-s06-q084",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 고객 지원 모바일 우선 PWA] React 모듈을 테스트한다. n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 부모의 Outlet에 매칭된 자식의 반환값\nreturn <b>{n*2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 25"
+        },
+        {
+          "id": "b",
+          "text": "19, 24"
+        },
+        {
+          "id": "c",
+          "text": "18, 24"
+        },
+        {
+          "id": "d",
+          "text": "18, 23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Outlet — 중첩된 경로의 자식 화면이 들어갈 자리를 표시한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q085",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 고객 지원 운영자 포털] React 모듈을 테스트한다. n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams(\"page=\"+n);return <b>{+p.get(\"page\")+1}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "URLSearchParams — 쿼리 문자열에서 이름으로 값을 조회한다. 4 → 5, 7 → 8 (입력 n → 결과). 8 − 5 = 3."
+    },
+    {
+      "id": "react-s06-q086",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 반응형 웹앱] React 모듈을 테스트한다. n이 14일 때 결과를 24로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst signedIn=true;return signedIn?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인증 화면 분기 — 로그인 상태에 따라 표시할 화면을 고른다. 14 → 20, 17 → 23 (입력 n → 결과). 20 − (24) = -4."
+    },
+    {
+      "id": "react-s06-q087",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 관리 대시보드] React 모듈을 테스트한다. n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"progressbar\" aria-valuenow={n*3}/> // 현재 수치",
+      "choices": [
+        {
+          "id": "a",
+          "text": "62"
+        },
+        {
+          "id": "b",
+          "text": "65"
+        },
+        {
+          "id": "c",
+          "text": "63"
+        },
+        {
+          "id": "d",
+          "text": "68"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "aria-valuenow — 접근성 트리에 범위 위젯의 현재 수치를 전달한다. 9 → 27, 12 → 36 (입력 n → 결과). 27 + 36 = 63."
+    },
+    {
+      "id": "react-s06-q088",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 실시간 워크스페이스] React 모듈을 테스트한다. n이 10일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst queryKey=[\"page\",n+3];return <b>{queryKey[1]}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "queryKey — 서버 데이터의 캐시 항목을 식별한다. 10 → 13, 13 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q089",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 모바일 우선 PWA] React 모듈을 테스트한다. 결과가 25일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst options={staleTime:n*5}; // 신선도 유지 시간(ms)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "staleTime — 쿼리 데이터가 신선하다고 간주되는 시간을 정한다. 5 → 25, 8 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q090",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 데이터 시각화 운영자 포털] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 기존 수치는 n, 갱신 직후 값\nclient.setQueryData([\"count\"],x=>x+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 24"
+        },
+        {
+          "id": "b",
+          "text": "16 → 24"
+        },
+        {
+          "id": "c",
+          "text": "17 → 24"
+        },
+        {
+          "id": "d",
+          "text": "15 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "setQueryData — 캐시에 저장된 데이터를 직접 갱신한다. 15 → 19, 18 → 22 (입력 n → 결과). 올바른 대응은 15 → 19, 18 → 22, 17 → 21, 16 → 20이다."
+    },
+    {
+      "id": "react-s06-q091",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 반응형 웹앱] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 이전 값 n, 요청 실패 시 아래 실행 후 캐시 값\nclient.setQueryData([\"x\"],n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 10"
+        },
+        {
+          "id": "b",
+          "text": "12 → 12"
+        },
+        {
+          "id": "c",
+          "text": "11 → 11"
+        },
+        {
+          "id": "d",
+          "text": "13 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "낙관적 업데이트 — 서버 응답 전에 성공을 가정하고 UI에 반영한다. 10 → 10, 13 → 13 (입력 n → 결과). 올바른 대응은 13 → 13, 12 → 12, 11 → 11, 10 → 10이다."
+    },
+    {
+      "id": "react-s06-q092",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 관리 대시보드] React 모듈을 테스트한다. n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pageSize=4;return <b>{n*pageSize}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 33"
+        },
+        {
+          "id": "b",
+          "text": "20, 32"
+        },
+        {
+          "id": "c",
+          "text": "21, 32"
+        },
+        {
+          "id": "d",
+          "text": "20, 31"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "페이지네이션 — 한 번에 표시할 목록을 페이지 단위로 나눈다. 5 → 20, 8 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q093",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 실시간 워크스페이스] React 모듈을 테스트한다. n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 15 → 19, 18 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "react-s06-q094",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 모바일 우선 PWA] React 모듈을 테스트한다. n이 10일 때 결과를 13로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 10 → 11, 13 → 14 (입력 n → 결과). 11 − (13) = -2."
+    },
+    {
+      "id": "react-s06-q095",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 콘텐츠 편집 운영자 포털] React 모듈을 테스트한다. n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 5 → 10, 8 → 16 (입력 n → 결과). 10 + 16 = 26."
+    },
+    {
+      "id": "react-s06-q096",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 커뮤니티 반응형 웹앱] React 모듈을 테스트한다. n이 6일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q097",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 커뮤니티 관리 대시보드] React 모듈을 테스트한다. 결과가 23일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 16 → 23, 19 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s06-q098",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 커뮤니티 실시간 워크스페이스] React 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 15"
+        },
+        {
+          "id": "b",
+          "text": "12 → 12"
+        },
+        {
+          "id": "c",
+          "text": "11 → 14"
+        },
+        {
+          "id": "d",
+          "text": "14 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 11 → 11, 14 → 14 (입력 n → 결과). 올바른 대응은 12 → 12, 13 → 13, 11 → 11, 14 → 14이다."
+    },
+    {
+      "id": "react-s06-q099",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 커뮤니티 모바일 우선 PWA] React 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 9"
+        },
+        {
+          "id": "b",
+          "text": "6 → 8"
+        },
+        {
+          "id": "c",
+          "text": "9 → 12"
+        },
+        {
+          "id": "d",
+          "text": "8 → 10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 6 → 8, 9 → 11 (입력 n → 결과). 올바른 대응은 9 → 11, 8 → 10, 7 → 9, 6 → 8이다."
+    },
+    {
+      "id": "react-s06-q100",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 커뮤니티 운영자 포털] React 모듈을 테스트한다. n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49, 57"
+        },
+        {
+          "id": "b",
+          "text": "48, 56"
+        },
+        {
+          "id": "c",
+          "text": "48, 57"
+        },
+        {
+          "id": "d",
+          "text": "47, 58"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 16 → 48, 19 → 57 (입력 n → 결과)."
+    }
+  ]
+}

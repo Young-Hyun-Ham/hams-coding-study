@@ -1,0 +1,5467 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python",
+  "stage": 6,
+  "questions": [
+    {
+      "id": "python-s06-q001",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "Day 101 · 프로젝트: 학습 진도 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 1\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q002",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "Day 102 · 프로젝트: 학습 진도 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 3)]이다.",
+      "code": "n = 2\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q003",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "Day 103 · 프로젝트: 학습 진도 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 3\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q004",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "Day 104 · 프로젝트: 학습 진도 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "b",
+          "text": "4\n2\n0"
+        },
+        {
+          "id": "c",
+          "text": "0\n2"
+        },
+        {
+          "id": "d",
+          "text": "2\n0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 4\n2\n0이다.",
+      "code": "n = 4\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q005",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "Day 105 · 프로젝트: 학습 진도 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 4), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 5), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 2), ('b', 1)]이다.",
+      "code": "n = 0\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q006",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "Day 106 · 프로젝트: 가계부 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "['B']"
+        },
+        {
+          "id": "c",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 1\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q007",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "Day 107 · 프로젝트: 가계부 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 2\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q008",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "Day 108 · 프로젝트: 가계부 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 4)]이다.",
+      "code": "n = 3\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q009",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "Day 109 · 프로젝트: 가계부 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 4\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q010",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "Day 110 · 프로젝트: 가계부 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0\n2"
+        },
+        {
+          "id": "b",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "c",
+          "text": "2\n0"
+        },
+        {
+          "id": "d",
+          "text": "3\n2\n0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 0\n2이다.",
+      "code": "n = 0\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q011",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "Day 111 · 프로젝트: 로그 모니터링 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 5), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 4), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 3), ('b', 1)]이다.",
+      "code": "n = 1\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q012",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "Day 112 · 프로젝트: 로그 모니터링 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['B']"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 2\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q013",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "Day 113 · 프로젝트: 로그 모니터링 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 3\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q014",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "Day 114 · 프로젝트: 로그 모니터링 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 5)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 5)]이다.",
+      "code": "n = 4\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q015",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "Day 115 · 프로젝트: 로그 모니터링 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [2, 1]이다.",
+      "code": "n = 0\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q016",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "Day 116 · 프로젝트: 파일 정리 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "b",
+          "text": "2\n0"
+        },
+        {
+          "id": "c",
+          "text": "0\n2"
+        },
+        {
+          "id": "d",
+          "text": "3\n2\n0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 1\n2\n0이다.",
+      "code": "n = 1\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q017",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "Day 117 · 프로젝트: 파일 정리 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 4), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 5), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 4), ('b', 1)]이다.",
+      "code": "n = 2\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q018",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "Day 118 · 프로젝트: 파일 정리 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "['B']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 3\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q019",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "Day 119 · 프로젝트: 파일 정리 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "None"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 4\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q020",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "Day 120 · 프로젝트: 파일 정리 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 1)]이다.",
+      "code": "n = 0\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q021",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "Day 121 · 프로젝트: 재고 관리 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [2, 1]이다.",
+      "code": "n = 1\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q022",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "Day 122 · 프로젝트: 재고 관리 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "b",
+          "text": "3\n2\n0"
+        },
+        {
+          "id": "c",
+          "text": "0\n2"
+        },
+        {
+          "id": "d",
+          "text": "2\n0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 2\n0이다.",
+      "code": "n = 2\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q023",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "Day 123 · 프로젝트: 재고 관리 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 5), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 4), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 5), ('b', 1)]이다.",
+      "code": "n = 3\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q024",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "Day 124 · 프로젝트: 재고 관리 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "['B']"
+        },
+        {
+          "id": "c",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['B']이다.",
+      "code": "n = 4\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q025",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "Day 125 · 프로젝트: 재고 관리 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 0\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q026",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "Day 126 · 프로젝트: 설문 분석 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 2)]이다.",
+      "code": "n = 1\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q027",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "Day 127 · 프로젝트: 설문 분석 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [2, 1]이다.",
+      "code": "n = 2\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q028",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "Day 128 · 프로젝트: 설문 분석 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "b",
+          "text": "0\n2"
+        },
+        {
+          "id": "c",
+          "text": "3\n2\n0"
+        },
+        {
+          "id": "d",
+          "text": "2\n0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 3\n2\n0이다.",
+      "code": "n = 3\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q029",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "Day 129 · 프로젝트: 설문 분석 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 4), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 6), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 6), ('b', 1)]이다.",
+      "code": "n = 4\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q030",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "Day 130 · 프로젝트: 설문 분석 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['B']"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 0\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q031",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "Day 131 · 프로젝트: 뉴스 수집 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 1\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q032",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "Day 132 · 프로젝트: 뉴스 수집 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 3)]이다.",
+      "code": "n = 2\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q033",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "Day 133 · 프로젝트: 뉴스 수집 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 3\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q034",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "Day 134 · 프로젝트: 뉴스 수집 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2\n0"
+        },
+        {
+          "id": "b",
+          "text": "0\n2"
+        },
+        {
+          "id": "c",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "d",
+          "text": "4\n2\n0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 4\n2\n0이다.",
+      "code": "n = 4\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q035",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "Day 135 · 프로젝트: 뉴스 수집 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 5), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 4), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 2), ('b', 1)]이다.",
+      "code": "n = 0\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q036",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "Day 136 · 프로젝트: 일정 관리 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "c",
+          "text": "['B']"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 1\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q037",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "Day 137 · 프로젝트: 일정 관리 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "None"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 2\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q038",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "Day 138 · 프로젝트: 일정 관리 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 4)]이다.",
+      "code": "n = 3\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q039",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "Day 139 · 프로젝트: 일정 관리 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 4\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q040",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "Day 140 · 프로젝트: 일정 관리 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0\n2"
+        },
+        {
+          "id": "b",
+          "text": "2\n0"
+        },
+        {
+          "id": "c",
+          "text": "3\n2\n0"
+        },
+        {
+          "id": "d",
+          "text": "1\n2\n0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 0\n2이다.",
+      "code": "n = 0\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q041",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "Day 141 · 프로젝트: 이미지 메타데이터 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 5), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 4), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 3), ('b', 1)]이다.",
+      "code": "n = 1\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q042",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "Day 142 · 프로젝트: 이미지 메타데이터 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['B']"
+        },
+        {
+          "id": "b",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 2\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q043",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "Day 143 · 프로젝트: 이미지 메타데이터 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 3\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q044",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "Day 144 · 프로젝트: 이미지 메타데이터 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 5)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 5)]이다.",
+      "code": "n = 4\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q045",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "Day 145 · 프로젝트: 이미지 메타데이터 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [2, 1]이다.",
+      "code": "n = 0\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q046",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "Day 146 · 프로젝트: API 상태 점검 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0\n2"
+        },
+        {
+          "id": "b",
+          "text": "3\n2\n0"
+        },
+        {
+          "id": "c",
+          "text": "2\n0"
+        },
+        {
+          "id": "d",
+          "text": "1\n2\n0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 1\n2\n0이다.",
+      "code": "n = 1\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q047",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "Day 147 · 프로젝트: API 상태 점검 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 5), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 4), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 4), ('b', 1)]이다.",
+      "code": "n = 2\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q048",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "Day 148 · 프로젝트: API 상태 점검 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "['B']"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "['A', 'B']"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 3\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q049",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "Day 149 · 프로젝트: API 상태 점검 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 4\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q050",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "Day 150 · 프로젝트: API 상태 점검 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 1)]이다.",
+      "code": "n = 0\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q051",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "Day 151 · 프로젝트: 문서 검색 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [2, 1]이다.",
+      "code": "n = 1\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q052",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "Day 152 · 프로젝트: 문서 검색 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "b",
+          "text": "3\n2\n0"
+        },
+        {
+          "id": "c",
+          "text": "0\n2"
+        },
+        {
+          "id": "d",
+          "text": "2\n0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 2\n0이다.",
+      "code": "n = 2\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q053",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "Day 153 · 프로젝트: 문서 검색 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 4), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 5), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 5), ('b', 1)]이다.",
+      "code": "n = 3\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q054",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "Day 154 · 프로젝트: 문서 검색 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "b",
+          "text": "['B']"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['B']이다.",
+      "code": "n = 4\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q055",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "Day 155 · 프로젝트: 문서 검색 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "None"
+        },
+        {
+          "id": "b",
+          "text": "{'a': 2, 'b': 3}"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "동일 ID를 키로 저장하면 마지막 값이 앞선 값을 덮어쓴다. 이 입력에서 출력은 {'a': 2, 'b': 3}이다.",
+      "code": "n = 0\nrows = [('a', n), ('b', 3), ('a', 2)]\nprint(dict(rows))"
+    },
+    {
+      "id": "python-s06-q056",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "Day 156 · 프로젝트: 배치 작업 대시보드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('ERROR', 1), ('OK', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('ERROR', 1), ('OK', 4)]"
+        },
+        {
+          "id": "c",
+          "text": "[('ERROR', 1), ('OK', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('ERROR', 1), ('OK', 2)]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "상태별 개수를 집계한 뒤 상태 이름으로 정렬한다. 이 입력에서 출력은 [('ERROR', 1), ('OK', 2)]이다.",
+      "code": "n = 1\nfrom collections import Counter\nprint(sorted(Counter(['OK'] * n + ['ERROR', 'OK']).items()))"
+    },
+    {
+      "id": "python-s06-q057",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "Day 157 · 프로젝트: 배치 작업 자동화 도구. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 1]"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "우선순위 내림차순이며 같은 키에서는 입력 순서가 유지된다. 이 입력에서 출력은 [2, 1]이다.",
+      "code": "n = 2\nitems = [{'id': 1, 'priority': n}, {'id': 2, 'priority': 3}]\nprint([x['id'] for x in sorted(items, key=lambda x: -x['priority'])])"
+    },
+    {
+      "id": "python-s06-q058",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "Day 158 · 프로젝트: 배치 작업 API 서비스. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1\n2\n0"
+        },
+        {
+          "id": "b",
+          "text": "0\n2"
+        },
+        {
+          "id": "c",
+          "text": "2\n0"
+        },
+        {
+          "id": "d",
+          "text": "3\n2\n0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "한 회차 안에서 같은 식별자는 최초 한 번만 처리한다. 이 입력에서 출력은 3\n2\n0이다.",
+      "code": "n = 3\nprocessed = set()\nfor event in [n, 2, n, 0]:\n    if event not in processed:\n        print(event)\n        processed.add(event)"
+    },
+    {
+      "id": "python-s06-q059",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "Day 159 · 프로젝트: 배치 작업 분석 리포트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 6), ('b', 1)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2), ('b', 1)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3), ('b', 1)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 4), ('b', 1)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "새 집계 키의 기본값은 0이고 기존 키에는 누적된다. 이 입력에서 출력은 [('a', 6), ('b', 1)]이다.",
+      "code": "n = 4\nfrom collections import defaultdict\ngroups = defaultdict(int)\nfor key, value in [('a', n), ('b', 1), ('a', 2)]:\n    groups[key] += value\nprint(sorted(groups.items()))"
+    },
+    {
+      "id": "python-s06-q060",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "Day 160 · 프로젝트: 배치 작업 운영 콘솔. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['B']"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "['A', 'B']"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "남은 값이 3 이하인 작업만 입력 순서대로 선택한다. 이 입력에서 출력은 ['A', 'B']이다.",
+      "code": "n = 0\njobs = [(n, 'A'), (2, 'B'), (5, 'C')]\nprint([label for remaining, label in jobs if remaining <= 3])"
+    },
+    {
+      "id": "python-s06-q061",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "프로젝트: 학습 진도 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q062",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "프로젝트: 학습 진도 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q063",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "프로젝트: 학습 진도 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q064",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "프로젝트: 학습 진도 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q065",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "프로젝트: 학습 진도 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q066",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "프로젝트: 가계부 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q067",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "프로젝트: 가계부 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q068",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "프로젝트: 가계부 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q069",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "프로젝트: 가계부 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q070",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "프로젝트: 가계부 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q071",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "프로젝트: 로그 모니터링 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q072",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "프로젝트: 로그 모니터링 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q073",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "프로젝트: 로그 모니터링 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q074",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "프로젝트: 로그 모니터링 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q075",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "프로젝트: 로그 모니터링 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q076",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "프로젝트: 파일 정리 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q077",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "프로젝트: 파일 정리 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q078",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "프로젝트: 파일 정리 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q079",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "프로젝트: 파일 정리 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q080",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "프로젝트: 파일 정리 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q081",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "프로젝트: 재고 관리 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q082",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "프로젝트: 재고 관리 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q083",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "프로젝트: 재고 관리 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q084",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "프로젝트: 재고 관리 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q085",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "프로젝트: 재고 관리 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q086",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "프로젝트: 설문 분석 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q087",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "프로젝트: 설문 분석 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q088",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "프로젝트: 설문 분석 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q089",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "프로젝트: 설문 분석 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q090",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "프로젝트: 설문 분석 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q091",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "프로젝트: 뉴스 수집 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q092",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "프로젝트: 뉴스 수집 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q093",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "프로젝트: 뉴스 수집 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q094",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "프로젝트: 뉴스 수집 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q095",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "프로젝트: 뉴스 수집 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q096",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "프로젝트: 일정 관리 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q097",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "프로젝트: 일정 관리 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q098",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "프로젝트: 일정 관리 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q099",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "프로젝트: 일정 관리 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q100",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "프로젝트: 일정 관리 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q101",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q102",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q103",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q104",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q105",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q106",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "프로젝트: API 상태 점검 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q107",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "프로젝트: API 상태 점검 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q108",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "프로젝트: API 상태 점검 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q109",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "프로젝트: API 상태 점검 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q110",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "프로젝트: API 상태 점검 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q111",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "프로젝트: 문서 검색 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q112",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "프로젝트: 문서 검색 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q113",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "프로젝트: 문서 검색 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q114",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "프로젝트: 문서 검색 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q115",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "프로젝트: 문서 검색 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "현재 실행 환경의 이름만"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q116",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "프로젝트: 배치 작업 대시보드에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q117",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "프로젝트: 배치 작업 자동화 도구에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q118",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "프로젝트: 배치 작업 API 서비스에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "d",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q119",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "프로젝트: 배치 작업 분석 리포트에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "b",
+          "text": "이미 통과한 정상 입력만"
+        },
+        {
+          "id": "c",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "d",
+          "text": "항상 가장 큰 값 하나만"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q120",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "프로젝트: 배치 작업 운영 콘솔에서 결과를 검증합니다. 어떤 경계값을 먼저 테스트해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기가 바뀌는 기준값과 바로 인접한 값"
+        },
+        {
+          "id": "b",
+          "text": "현재 실행 환경의 이름만"
+        },
+        {
+          "id": "c",
+          "text": "항상 가장 큰 값 하나만"
+        },
+        {
+          "id": "d",
+          "text": "이미 통과한 정상 입력만"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분기 누락과 비교 연산의 경계 오류를 함께 확인할 수 있다."
+    },
+    {
+      "id": "python-s06-q121",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "프로젝트: 학습 진도 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q122",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "프로젝트: 학습 진도 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q123",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "프로젝트: 학습 진도 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q124",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "프로젝트: 학습 진도 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q125",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "프로젝트: 학습 진도 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q126",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "프로젝트: 가계부 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q127",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "프로젝트: 가계부 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q128",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "프로젝트: 가계부 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q129",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "프로젝트: 가계부 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q130",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "프로젝트: 가계부 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q131",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "프로젝트: 로그 모니터링 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q132",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "프로젝트: 로그 모니터링 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q133",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "프로젝트: 로그 모니터링 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q134",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "프로젝트: 로그 모니터링 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q135",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "프로젝트: 로그 모니터링 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q136",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "프로젝트: 파일 정리 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q137",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "프로젝트: 파일 정리 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q138",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "프로젝트: 파일 정리 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q139",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "프로젝트: 파일 정리 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q140",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "프로젝트: 파일 정리 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q141",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "프로젝트: 재고 관리 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q142",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "프로젝트: 재고 관리 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q143",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "프로젝트: 재고 관리 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q144",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "프로젝트: 재고 관리 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q145",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "프로젝트: 재고 관리 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q146",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "프로젝트: 설문 분석 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q147",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "프로젝트: 설문 분석 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q148",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "프로젝트: 설문 분석 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q149",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "프로젝트: 설문 분석 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q150",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "프로젝트: 설문 분석 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q151",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "프로젝트: 뉴스 수집 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q152",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "프로젝트: 뉴스 수집 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q153",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "프로젝트: 뉴스 수집 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q154",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "프로젝트: 뉴스 수집 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q155",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "프로젝트: 뉴스 수집 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q156",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "프로젝트: 일정 관리 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q157",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "프로젝트: 일정 관리 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q158",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "프로젝트: 일정 관리 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q159",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "프로젝트: 일정 관리 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q160",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "프로젝트: 일정 관리 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q161",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q162",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q163",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q164",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q165",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "프로젝트: 이미지 메타데이터 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q166",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "프로젝트: API 상태 점검 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q167",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "프로젝트: API 상태 점검 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q168",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "프로젝트: API 상태 점검 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q169",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "프로젝트: API 상태 점검 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q170",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "프로젝트: API 상태 점검 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q171",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "프로젝트: 문서 검색 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q172",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "프로젝트: 문서 검색 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q173",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "프로젝트: 문서 검색 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "재시도마다 별개의 키로 집계한다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q174",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "프로젝트: 문서 검색 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q175",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "프로젝트: 문서 검색 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q176",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "프로젝트: 배치 작업 대시보드에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q177",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "프로젝트: 배치 작업 자동화 도구에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q178",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "프로젝트: 배치 작업 API 서비스에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "b",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "c",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q179",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "프로젝트: 배치 작업 분석 리포트에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q180",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "프로젝트: 배치 작업 운영 콘솔에서 결과를 검증합니다. 집계 작업을 재시도할 때 중복 결과를 막는 설계는 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력의 고유 키를 기준으로 이미 반영한 항목을 확인한다."
+        },
+        {
+          "id": "b",
+          "text": "재시도마다 별개의 키로 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "반복 전에 모든 입력 키를 버린다."
+        },
+        {
+          "id": "d",
+          "text": "행 개수만 같으면 동일한 입력으로 본다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "고유 키 기반 확인은 같은 입력을 다시 반영하는 상황을 막는다."
+    },
+    {
+      "id": "python-s06-q181",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "프로젝트: 학습 진도 대시보드에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q182",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "프로젝트: 학습 진도 자동화 도구에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q183",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "프로젝트: 학습 진도 API 서비스에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q184",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "프로젝트: 학습 진도 분석 리포트에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "b",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q185",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "프로젝트: 학습 진도 운영 콘솔에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "c",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q186",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "프로젝트: 가계부 대시보드에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q187",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "프로젝트: 가계부 자동화 도구에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q188",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "프로젝트: 가계부 API 서비스에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "b",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q189",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "프로젝트: 가계부 분석 리포트에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "b",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q190",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "프로젝트: 가계부 운영 콘솔에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "d",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q191",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "프로젝트: 로그 모니터링 대시보드에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "b",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q192",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "프로젝트: 로그 모니터링 자동화 도구에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q193",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "프로젝트: 로그 모니터링 API 서비스에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q194",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "프로젝트: 로그 모니터링 분석 리포트에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "c",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "d",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q195",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "프로젝트: 로그 모니터링 운영 콘솔에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "b",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "d",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q196",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "프로젝트: 파일 정리 대시보드에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "b",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "c",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "d",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q197",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "프로젝트: 파일 정리 자동화 도구에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        },
+        {
+          "id": "b",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q198",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "프로젝트: 파일 정리 API 서비스에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "c",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q199",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "프로젝트: 파일 정리 분석 리포트에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "b",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    },
+    {
+      "id": "python-s06-q200",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "프로젝트: 파일 정리 운영 콘솔에서 결과를 검증합니다. 입력의 잘못된 행을 조사할 수 있게 하면서 나머지 정상 행을 처리하려면 어떻게 해야 하나요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "행별로 검증하고 거부된 행의 위치와 사유를 남긴다."
+        },
+        {
+          "id": "b",
+          "text": "모든 검증 오류를 무시하고 계속 집계한다."
+        },
+        {
+          "id": "c",
+          "text": "모든 행을 정상 처리했다고 기록한다."
+        },
+        {
+          "id": "d",
+          "text": "첫 오류 뒤에는 정상 행도 오류로 표시한다."
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정상 결과는 보존하면서 잘못된 입력을 재현하고 수정할 수 있다."
+    }
+  ]
+}

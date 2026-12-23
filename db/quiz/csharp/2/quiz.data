@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "csharp",
+  "stage": 2,
+  "questions": [
+    {
+      "id": "csharp-s02-q001",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 다른 메서드 안에 호출 가능한 함수를 선언한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "지역 함수"
+        },
+        {
+          "id": "b",
+          "text": "ref"
+        },
+        {
+          "id": "c",
+          "text": "catch"
+        },
+        {
+          "id": "d",
+          "text": "값 튜플"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다."
+    },
+    {
+      "id": "csharp-s02-q002",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 호출자의 변수를 참조로 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Dictionary"
+        },
+        {
+          "id": "b",
+          "text": "ref"
+        },
+        {
+          "id": "c",
+          "text": "값 튜플"
+        },
+        {
+          "id": "d",
+          "text": "Where"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다."
+    },
+    {
+      "id": "csharp-s02-q003",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 배열의 전체 원소 수를 나타낸다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ref"
+        },
+        {
+          "id": "b",
+          "text": "Sum"
+        },
+        {
+          "id": "c",
+          "text": "Dictionary"
+        },
+        {
+          "id": "d",
+          "text": "Length"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다."
+    },
+    {
+      "id": "csharp-s02-q004",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 가변 목록 끝에 항목을 추가한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Length"
+        },
+        {
+          "id": "b",
+          "text": "값 튜플"
+        },
+        {
+          "id": "c",
+          "text": "List.Add"
+        },
+        {
+          "id": "d",
+          "text": "ref"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다."
+    },
+    {
+      "id": "csharp-s02-q005",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 키로 값을 조회하는 자료구조다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "값 튜플"
+        },
+        {
+          "id": "b",
+          "text": "Where"
+        },
+        {
+          "id": "c",
+          "text": "ref"
+        },
+        {
+          "id": "d",
+          "text": "Dictionary"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다."
+    },
+    {
+      "id": "csharp-s02-q006",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 조건을 만족하는 원소만 통과시킨다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "널 병합 연산자"
+        },
+        {
+          "id": "b",
+          "text": "List.Add"
+        },
+        {
+          "id": "c",
+          "text": "값 튜플"
+        },
+        {
+          "id": "d",
+          "text": "Where"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다."
+    },
+    {
+      "id": "csharp-s02-q007",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 예외 타입에 따라 복구 코드를 실행한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Length"
+        },
+        {
+          "id": "b",
+          "text": "Where"
+        },
+        {
+          "id": "c",
+          "text": "Dictionary"
+        },
+        {
+          "id": "d",
+          "text": "catch"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다."
+    },
+    {
+      "id": "csharp-s02-q008",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 왼쪽 값이 null일 때 대체값을 사용한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "널 병합 연산자"
+        },
+        {
+          "id": "b",
+          "text": "지역 함수"
+        },
+        {
+          "id": "c",
+          "text": "List.Add"
+        },
+        {
+          "id": "d",
+          "text": "Dictionary"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다."
+    },
+    {
+      "id": "csharp-s02-q009",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 여러 값을 이름 있는 요소로 묶을 수 있다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Where"
+        },
+        {
+          "id": "b",
+          "text": "값 튜플"
+        },
+        {
+          "id": "c",
+          "text": "List.Add"
+        },
+        {
+          "id": "d",
+          "text": "ref"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다."
+    },
+    {
+      "id": "csharp-s02-q010",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 숫자 시퀀스의 합계를 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "널 병합 연산자"
+        },
+        {
+          "id": "b",
+          "text": "Sum"
+        },
+        {
+          "id": "c",
+          "text": "ref"
+        },
+        {
+          "id": "d",
+          "text": "catch"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다."
+    },
+    {
+      "id": "csharp-s02-q011",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "C#에서 ‘지역 함수’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 메서드 안에 호출 가능한 함수를 선언한다"
+        },
+        {
+          "id": "b",
+          "text": "예외 타입에 따라 복구 코드를 실행한다"
+        },
+        {
+          "id": "c",
+          "text": "조건을 만족하는 원소만 통과시킨다"
+        },
+        {
+          "id": "d",
+          "text": "호출자의 변수를 참조로 전달한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다."
+    },
+    {
+      "id": "csharp-s02-q012",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "C#에서 ‘ref’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "숫자 시퀀스의 합계를 반환한다"
+        },
+        {
+          "id": "b",
+          "text": "예외 타입에 따라 복구 코드를 실행한다"
+        },
+        {
+          "id": "c",
+          "text": "키로 값을 조회하는 자료구조다"
+        },
+        {
+          "id": "d",
+          "text": "호출자의 변수를 참조로 전달한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다."
+    },
+    {
+      "id": "csharp-s02-q013",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "C#에서 ‘Length’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "조건을 만족하는 원소만 통과시킨다"
+        },
+        {
+          "id": "c",
+          "text": "예외 타입에 따라 복구 코드를 실행한다"
+        },
+        {
+          "id": "d",
+          "text": "배열의 전체 원소 수를 나타낸다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다."
+    },
+    {
+      "id": "csharp-s02-q014",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "C#에서 ‘List.Add’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "가변 목록 끝에 항목을 추가한다"
+        },
+        {
+          "id": "b",
+          "text": "키로 값을 조회하는 자료구조다"
+        },
+        {
+          "id": "c",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "조건을 만족하는 원소만 통과시킨다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다."
+    },
+    {
+      "id": "csharp-s02-q015",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "C#에서 ‘Dictionary’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "호출자의 변수를 참조로 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "키로 값을 조회하는 자료구조다"
+        },
+        {
+          "id": "c",
+          "text": "가변 목록 끝에 항목을 추가한다"
+        },
+        {
+          "id": "d",
+          "text": "숫자 시퀀스의 합계를 반환한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다."
+    },
+    {
+      "id": "csharp-s02-q016",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "C#에서 ‘Where’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "다른 메서드 안에 호출 가능한 함수를 선언한다"
+        },
+        {
+          "id": "c",
+          "text": "배열의 전체 원소 수를 나타낸다"
+        },
+        {
+          "id": "d",
+          "text": "조건을 만족하는 원소만 통과시킨다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다."
+    },
+    {
+      "id": "csharp-s02-q017",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "C#에서 ‘catch’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외 타입에 따라 복구 코드를 실행한다"
+        },
+        {
+          "id": "b",
+          "text": "숫자 시퀀스의 합계를 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "조건을 만족하는 원소만 통과시킨다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다."
+    },
+    {
+      "id": "csharp-s02-q018",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "C#에서 ‘널 병합 연산자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "호출자의 변수를 참조로 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "왼쪽 값이 null일 때 대체값을 사용한다"
+        },
+        {
+          "id": "c",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "예외 타입에 따라 복구 코드를 실행한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다."
+    },
+    {
+      "id": "csharp-s02-q019",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "C#에서 ‘값 튜플’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 메서드 안에 호출 가능한 함수를 선언한다"
+        },
+        {
+          "id": "b",
+          "text": "키로 값을 조회하는 자료구조다"
+        },
+        {
+          "id": "c",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "숫자 시퀀스의 합계를 반환한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다."
+    },
+    {
+      "id": "csharp-s02-q020",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "C#에서 ‘Sum’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "왼쪽 값이 null일 때 대체값을 사용한다"
+        },
+        {
+          "id": "b",
+          "text": "숫자 시퀀스의 합계를 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "여러 값을 이름 있는 요소로 묶을 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "호출자의 변수를 참조로 전달한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다."
+    },
+    {
+      "id": "csharp-s02-q021",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "54"
+        },
+        {
+          "id": "c",
+          "text": "51"
+        },
+        {
+          "id": "d",
+          "text": "56"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 17 → 51, 20 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q022",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 9 → 10, 12 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q023",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q024",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q025",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 15 → 20, 18 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q026",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 7 → 3, 10 → 5 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q027",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q028",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 6 → 9, 9 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q029",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 13 → 39, 16 → 48 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q030",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 5 → 9, 8 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q031",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "결과가 45일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 15 → 45, 18 → 54 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q032",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "결과가 8일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 7 → 8, 10 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q033",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q034",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q035",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 13 → 18, 16 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q036",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "결과가 2일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 5 → 2, 8 → 4 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q037",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 12 → 14, 15 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q038",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "결과가 7일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 4 → 7, 7 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q039",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "결과가 33일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 11 → 33, 14 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q040",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "결과가 22일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 18 → 22, 21 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q041",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 42"
+        },
+        {
+          "id": "b",
+          "text": "13 → 42"
+        },
+        {
+          "id": "c",
+          "text": "16 → 50"
+        },
+        {
+          "id": "d",
+          "text": "15 → 49"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 13 → 39, 16 → 48 (입력 n → 결과). 올바른 대응은 14 → 42, 16 → 48, 13 → 39, 15 → 45이다."
+    },
+    {
+      "id": "csharp-s02-q042",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 11"
+        },
+        {
+          "id": "b",
+          "text": "7 → 10"
+        },
+        {
+          "id": "c",
+          "text": "8 → 9"
+        },
+        {
+          "id": "d",
+          "text": "5 → 9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 5 → 6, 8 → 9 (입력 n → 결과). 올바른 대응은 8 → 9, 7 → 8, 5 → 6, 6 → 7이다."
+    },
+    {
+      "id": "csharp-s02-q043",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 16"
+        },
+        {
+          "id": "c",
+          "text": "13 → 19"
+        },
+        {
+          "id": "d",
+          "text": "15 → 19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 14 → 16, 15 → 17, 12 → 14, 13 → 15이다."
+    },
+    {
+      "id": "csharp-s02-q044",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 14"
+        },
+        {
+          "id": "b",
+          "text": "5 → 13"
+        },
+        {
+          "id": "c",
+          "text": "7 → 14"
+        },
+        {
+          "id": "d",
+          "text": "4 → 12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 7 → 14, 6 → 12, 5 → 10, 4 → 8이다."
+    },
+    {
+      "id": "csharp-s02-q045",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 20"
+        },
+        {
+          "id": "b",
+          "text": "14 → 23"
+        },
+        {
+          "id": "c",
+          "text": "11 → 16"
+        },
+        {
+          "id": "d",
+          "text": "13 → 20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 11 → 16, 14 → 19 (입력 n → 결과). 올바른 대응은 11 → 16, 13 → 18, 12 → 17, 14 → 19이다."
+    },
+    {
+      "id": "csharp-s02-q046",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 12"
+        },
+        {
+          "id": "b",
+          "text": "18 → 9"
+        },
+        {
+          "id": "c",
+          "text": "19 → 13"
+        },
+        {
+          "id": "d",
+          "text": "21 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 18 → 9, 21 → 10 (입력 n → 결과). 올바른 대응은 18 → 9, 20 → 10, 21 → 10, 19 → 9이다."
+    },
+    {
+      "id": "csharp-s02-q047",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 15"
+        },
+        {
+          "id": "b",
+          "text": "13 → 15"
+        },
+        {
+          "id": "c",
+          "text": "10 → 16"
+        },
+        {
+          "id": "d",
+          "text": "12 → 17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 10 → 12, 13 → 15 (입력 n → 결과). 올바른 대응은 13 → 15, 11 → 13, 12 → 14, 10 → 12이다."
+    },
+    {
+      "id": "csharp-s02-q048",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 23"
+        },
+        {
+          "id": "b",
+          "text": "20 → 27"
+        },
+        {
+          "id": "c",
+          "text": "17 → 20"
+        },
+        {
+          "id": "d",
+          "text": "19 → 25"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 17 → 20, 20 → 23 (입력 n → 결과). 올바른 대응은 17 → 20, 18 → 21, 19 → 22, 20 → 23이다."
+    },
+    {
+      "id": "csharp-s02-q049",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 36"
+        },
+        {
+          "id": "b",
+          "text": "9 → 29"
+        },
+        {
+          "id": "c",
+          "text": "10 → 34"
+        },
+        {
+          "id": "d",
+          "text": "11 → 36"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 9 → 27, 12 → 36 (입력 n → 결과). 올바른 대응은 12 → 36, 9 → 27, 11 → 33, 10 → 30이다."
+    },
+    {
+      "id": "csharp-s02-q050",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 24"
+        },
+        {
+          "id": "b",
+          "text": "17 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 24"
+        },
+        {
+          "id": "d",
+          "text": "19 → 26"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 16 → 20, 19 → 23 (입력 n → 결과). 올바른 대응은 17 → 21, 18 → 22, 19 → 23, 16 → 20이다."
+    },
+    {
+      "id": "csharp-s02-q051",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 39"
+        },
+        {
+          "id": "b",
+          "text": "12 → 36"
+        },
+        {
+          "id": "c",
+          "text": "11 → 34"
+        },
+        {
+          "id": "d",
+          "text": "14 → 42"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 11 → 33, 14 → 42 (입력 n → 결과). 올바른 대응은 11 → 33, 12 → 36, 13 → 39, 14 → 42이다."
+    },
+    {
+      "id": "csharp-s02-q052",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 22"
+        },
+        {
+          "id": "b",
+          "text": "20 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "19 → 20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 18 → 19, 21 → 22 (입력 n → 결과). 올바른 대응은 18 → 19, 19 → 20, 20 → 21, 21 → 22이다."
+    },
+    {
+      "id": "csharp-s02-q053",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 12"
+        },
+        {
+          "id": "b",
+          "text": "13 → 15"
+        },
+        {
+          "id": "c",
+          "text": "11 → 14"
+        },
+        {
+          "id": "d",
+          "text": "12 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 10 → 12, 13 → 15 (입력 n → 결과). 올바른 대응은 11 → 13, 12 → 14, 10 → 12, 13 → 15이다."
+    },
+    {
+      "id": "csharp-s02-q054",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 35"
+        },
+        {
+          "id": "b",
+          "text": "18 → 36"
+        },
+        {
+          "id": "c",
+          "text": "20 → 40"
+        },
+        {
+          "id": "d",
+          "text": "19 → 38"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 17 → 34, 20 → 40 (입력 n → 결과). 올바른 대응은 17 → 34, 19 → 38, 18 → 36, 20 → 40이다."
+    },
+    {
+      "id": "csharp-s02-q055",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 14"
+        },
+        {
+          "id": "b",
+          "text": "10 → 16"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "11 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 9 → 14, 12 → 17 (입력 n → 결과). 올바른 대응은 10 → 15, 9 → 14, 11 → 16, 12 → 17이다."
+    },
+    {
+      "id": "csharp-s02-q056",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 9"
+        },
+        {
+          "id": "b",
+          "text": "19 → 9"
+        },
+        {
+          "id": "c",
+          "text": "17 → 8"
+        },
+        {
+          "id": "d",
+          "text": "18 → 9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 16 → 8, 19 → 9 (입력 n → 결과). 올바른 대응은 16 → 8, 19 → 9, 18 → 9, 17 → 8이다."
+    },
+    {
+      "id": "csharp-s02-q057",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 12"
+        },
+        {
+          "id": "b",
+          "text": "8 → 10"
+        },
+        {
+          "id": "c",
+          "text": "11 → 14"
+        },
+        {
+          "id": "d",
+          "text": "9 → 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 8 → 10, 11 → 13 (입력 n → 결과). 올바른 대응은 11 → 13, 9 → 11, 8 → 10, 10 → 12이다."
+    },
+    {
+      "id": "csharp-s02-q058",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 20"
+        },
+        {
+          "id": "b",
+          "text": "17 → 20"
+        },
+        {
+          "id": "c",
+          "text": "15 → 18"
+        },
+        {
+          "id": "d",
+          "text": "18 → 21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 15 → 18, 18 → 21 (입력 n → 결과). 올바른 대응은 16 → 19, 18 → 21, 17 → 20, 15 → 18이다."
+    },
+    {
+      "id": "csharp-s02-q059",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 30"
+        },
+        {
+          "id": "b",
+          "text": "8 → 24"
+        },
+        {
+          "id": "c",
+          "text": "7 → 22"
+        },
+        {
+          "id": "d",
+          "text": "9 → 27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 7 → 21, 10 → 30 (입력 n → 결과). 올바른 대응은 7 → 21, 8 → 24, 9 → 27, 10 → 30이다."
+    },
+    {
+      "id": "csharp-s02-q060",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 21"
+        },
+        {
+          "id": "b",
+          "text": "14 → 18"
+        },
+        {
+          "id": "c",
+          "text": "16 → 20"
+        },
+        {
+          "id": "d",
+          "text": "15 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 14 → 18, 17 → 21 (입력 n → 결과). 올바른 대응은 15 → 19, 16 → 20, 17 → 21, 14 → 18이다."
+    },
+    {
+      "id": "csharp-s02-q061",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27, 35"
+        },
+        {
+          "id": "b",
+          "text": "26, 37"
+        },
+        {
+          "id": "c",
+          "text": "27, 36"
+        },
+        {
+          "id": "d",
+          "text": "28, 36"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 9 → 27, 12 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q062",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 21"
+        },
+        {
+          "id": "b",
+          "text": "17, 20"
+        },
+        {
+          "id": "c",
+          "text": "17, 19"
+        },
+        {
+          "id": "d",
+          "text": "18, 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q063",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "9, 14"
+        },
+        {
+          "id": "c",
+          "text": "10, 12"
+        },
+        {
+          "id": "d",
+          "text": "10, 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 8 → 10, 11 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q064",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30, 35"
+        },
+        {
+          "id": "b",
+          "text": "30, 36"
+        },
+        {
+          "id": "c",
+          "text": "31, 36"
+        },
+        {
+          "id": "d",
+          "text": "29, 37"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q065",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 15"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "12, 14"
+        },
+        {
+          "id": "d",
+          "text": "11, 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 7 → 12, 10 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q066",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 7"
+        },
+        {
+          "id": "b",
+          "text": "8, 8"
+        },
+        {
+          "id": "c",
+          "text": "7, 8"
+        },
+        {
+          "id": "d",
+          "text": "6, 9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 14 → 7, 17 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q067",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 12"
+        },
+        {
+          "id": "b",
+          "text": "9, 11"
+        },
+        {
+          "id": "c",
+          "text": "8, 10"
+        },
+        {
+          "id": "d",
+          "text": "8, 11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 6 → 8, 9 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q068",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 19"
+        },
+        {
+          "id": "b",
+          "text": "15, 20"
+        },
+        {
+          "id": "c",
+          "text": "16, 19"
+        },
+        {
+          "id": "d",
+          "text": "16, 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 13 → 16, 16 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q069",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 25"
+        },
+        {
+          "id": "b",
+          "text": "15, 23"
+        },
+        {
+          "id": "c",
+          "text": "16, 24"
+        },
+        {
+          "id": "d",
+          "text": "15, 24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 5 → 15, 8 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q070",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 20"
+        },
+        {
+          "id": "b",
+          "text": "16, 18"
+        },
+        {
+          "id": "c",
+          "text": "16, 19"
+        },
+        {
+          "id": "d",
+          "text": "17, 19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 12 → 16, 15 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s02-q071",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 7 → 21, 10 → 30 (입력 n → 결과). 30 − 21 = 9."
+    },
+    {
+      "id": "csharp-s02-q072",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 14 → 15, 17 → 18 (입력 n → 결과). 18 − 15 = 3."
+    },
+    {
+      "id": "csharp-s02-q073",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 6 → 8, 9 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "csharp-s02-q074",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "csharp-s02-q075",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 5 → 10, 8 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "csharp-s02-q076",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 12 → 6, 15 → 7 (입력 n → 결과). 7 − 6 = 1."
+    },
+    {
+      "id": "csharp-s02-q077",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 4 → 6, 7 → 9 (입력 n → 결과). 9 − 6 = 3."
+    },
+    {
+      "id": "csharp-s02-q078",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 11 → 14, 14 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "csharp-s02-q079",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 18 → 54, 21 → 63 (입력 n → 결과). 63 − 54 = 9."
+    },
+    {
+      "id": "csharp-s02-q080",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 10 → 14, 13 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "csharp-s02-q081",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 5일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 5 → 15, 8 → 24 (입력 n → 결과). 15 − (14) = 1."
+    },
+    {
+      "id": "csharp-s02-q082",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 12일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 12 → 13, 15 → 16 (입력 n → 결과). 13 − (15) = -2."
+    },
+    {
+      "id": "csharp-s02-q083",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 4일 때 결과를 3로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 4 → 6, 7 → 9 (입력 n → 결과). 6 − (3) = 3."
+    },
+    {
+      "id": "csharp-s02-q084",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 11일 때 결과를 26로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 11 → 22, 14 → 28 (입력 n → 결과). 22 − (26) = -4."
+    },
+    {
+      "id": "csharp-s02-q085",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 18일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 18 → 23, 21 → 26 (입력 n → 결과). 23 − (18) = 5."
+    },
+    {
+      "id": "csharp-s02-q086",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 10일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 10 → 5, 13 → 6 (입력 n → 결과). 5 − (6) = -1."
+    },
+    {
+      "id": "csharp-s02-q087",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 17일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 17 → 19, 20 → 22 (입력 n → 결과). 19 − (17) = 2."
+    },
+    {
+      "id": "csharp-s02-q088",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 9일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 9 → 12, 12 → 15 (입력 n → 결과). 12 − (15) = -3."
+    },
+    {
+      "id": "csharp-s02-q089",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 16일 때 결과를 44로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 16 → 48, 19 → 57 (입력 n → 결과). 48 − (44) = 4."
+    },
+    {
+      "id": "csharp-s02-q090",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 8일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 8 → 12, 11 → 15 (입력 n → 결과). 12 − (17) = -5."
+    },
+    {
+      "id": "csharp-s02-q091",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "120"
+        },
+        {
+          "id": "b",
+          "text": "117"
+        },
+        {
+          "id": "c",
+          "text": "122"
+        },
+        {
+          "id": "d",
+          "text": "116"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 18 → 54, 21 → 63 (입력 n → 결과). 54 + 63 = 117."
+    },
+    {
+      "id": "csharp-s02-q092",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 10 → 11, 13 → 14 (입력 n → 결과). 11 + 14 = 25."
+    },
+    {
+      "id": "csharp-s02-q093",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 17 → 19, 20 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "csharp-s02-q094",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "47"
+        },
+        {
+          "id": "c",
+          "text": "43"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "csharp-s02-q095",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "47"
+        },
+        {
+          "id": "d",
+          "text": "50"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 16 → 21, 19 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "csharp-s02-q096",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 8 → 4, 11 → 5 (입력 n → 결과). 4 + 5 = 9."
+    },
+    {
+      "id": "csharp-s02-q097",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "37"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 15 → 17, 18 → 20 (입력 n → 결과). 17 + 20 = 37."
+    },
+    {
+      "id": "csharp-s02-q098",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 7 → 10, 10 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "csharp-s02-q099",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "94"
+        },
+        {
+          "id": "b",
+          "text": "98"
+        },
+        {
+          "id": "c",
+          "text": "96"
+        },
+        {
+          "id": "d",
+          "text": "93"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 14 → 42, 17 → 51 (입력 n → 결과). 42 + 51 = 93."
+    },
+    {
+      "id": "csharp-s02-q100",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 6 → 10, 9 → 13 (입력 n → 결과). 10 + 13 = 23."
+    }
+  ]
+}

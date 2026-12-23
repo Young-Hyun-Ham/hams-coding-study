@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "java",
+  "stage": 1,
+  "questions": [
+    {
+      "id": "java-s01-q001",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 값을 출력하고 줄을 바꾼다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Math.max"
+        },
+        {
+          "id": "b",
+          "text": "int"
+        },
+        {
+          "id": "c",
+          "text": "println"
+        },
+        {
+          "id": "d",
+          "text": "정수 나눗셈"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다."
+    },
+    {
+      "id": "java-s01-q002",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 32비트 부호 있는 정수를 저장한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "명시적 캐스팅"
+        },
+        {
+          "id": "b",
+          "text": "배열 length"
+        },
+        {
+          "id": "c",
+          "text": "println"
+        },
+        {
+          "id": "d",
+          "text": "int"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다."
+    },
+    {
+      "id": "java-s01-q003",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 정수끼리 나누면 소수 부분을 버린다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "정수 나눗셈"
+        },
+        {
+          "id": "b",
+          "text": "for 초기화"
+        },
+        {
+          "id": "c",
+          "text": "Scanner.nextInt"
+        },
+        {
+          "id": "d",
+          "text": "배열 length"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다."
+    },
+    {
+      "id": "java-s01-q004",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 입력 토큰을 정수로 읽는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "println"
+        },
+        {
+          "id": "b",
+          "text": "Scanner.nextInt"
+        },
+        {
+          "id": "c",
+          "text": "for 초기화"
+        },
+        {
+          "id": "d",
+          "text": "while"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다."
+    },
+    {
+      "id": "java-s01-q005",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 실수를 int로 바꾸면 0 방향으로 자른다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "삼항 연산자"
+        },
+        {
+          "id": "b",
+          "text": "Math.max"
+        },
+        {
+          "id": "c",
+          "text": "명시적 캐스팅"
+        },
+        {
+          "id": "d",
+          "text": "println"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다."
+    },
+    {
+      "id": "java-s01-q006",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 조건에 따라 두 식 중 하나만 평가한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int"
+        },
+        {
+          "id": "b",
+          "text": "명시적 캐스팅"
+        },
+        {
+          "id": "c",
+          "text": "삼항 연산자"
+        },
+        {
+          "id": "d",
+          "text": "Math.max"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다."
+    },
+    {
+      "id": "java-s01-q007",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 반복을 시작할 때 한 번 실행된다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "명시적 캐스팅"
+        },
+        {
+          "id": "b",
+          "text": "int"
+        },
+        {
+          "id": "c",
+          "text": "Scanner.nextInt"
+        },
+        {
+          "id": "d",
+          "text": "for 초기화"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다."
+    },
+    {
+      "id": "java-s01-q008",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 본문 실행 전에 조건을 검사한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "정수 나눗셈"
+        },
+        {
+          "id": "b",
+          "text": "while"
+        },
+        {
+          "id": "c",
+          "text": "println"
+        },
+        {
+          "id": "d",
+          "text": "for 초기화"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다."
+    },
+    {
+      "id": "java-s01-q009",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 생성한 배열의 칸 수를 나타낸다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int"
+        },
+        {
+          "id": "b",
+          "text": "배열 length"
+        },
+        {
+          "id": "c",
+          "text": "println"
+        },
+        {
+          "id": "d",
+          "text": "while"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다."
+    },
+    {
+      "id": "java-s01-q010",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 두 값 중 더 큰 값을 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "println"
+        },
+        {
+          "id": "b",
+          "text": "Math.max"
+        },
+        {
+          "id": "c",
+          "text": "정수 나눗셈"
+        },
+        {
+          "id": "d",
+          "text": "for 초기화"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다."
+    },
+    {
+      "id": "java-s01-q011",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Java에서 ‘println’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32비트 부호 있는 정수를 저장한다"
+        },
+        {
+          "id": "b",
+          "text": "값을 출력하고 줄을 바꾼다"
+        },
+        {
+          "id": "c",
+          "text": "정수끼리 나누면 소수 부분을 버린다"
+        },
+        {
+          "id": "d",
+          "text": "실수를 int로 바꾸면 0 방향으로 자른다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다."
+    },
+    {
+      "id": "java-s01-q012",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Java에서 ‘int’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "값을 출력하고 줄을 바꾼다"
+        },
+        {
+          "id": "b",
+          "text": "실수를 int로 바꾸면 0 방향으로 자른다"
+        },
+        {
+          "id": "c",
+          "text": "32비트 부호 있는 정수를 저장한다"
+        },
+        {
+          "id": "d",
+          "text": "반복을 시작할 때 한 번 실행된다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다."
+    },
+    {
+      "id": "java-s01-q013",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Java에서 ‘정수 나눗셈’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "본문 실행 전에 조건을 검사한다"
+        },
+        {
+          "id": "b",
+          "text": "정수끼리 나누면 소수 부분을 버린다"
+        },
+        {
+          "id": "c",
+          "text": "반복을 시작할 때 한 번 실행된다"
+        },
+        {
+          "id": "d",
+          "text": "32비트 부호 있는 정수를 저장한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다."
+    },
+    {
+      "id": "java-s01-q014",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Java에서 ‘Scanner.nextInt’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "본문 실행 전에 조건을 검사한다"
+        },
+        {
+          "id": "b",
+          "text": "입력 토큰을 정수로 읽는다"
+        },
+        {
+          "id": "c",
+          "text": "값을 출력하고 줄을 바꾼다"
+        },
+        {
+          "id": "d",
+          "text": "반복을 시작할 때 한 번 실행된다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다."
+    },
+    {
+      "id": "java-s01-q015",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Java에서 ‘명시적 캐스팅’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건에 따라 두 식 중 하나만 평가한다"
+        },
+        {
+          "id": "b",
+          "text": "두 값 중 더 큰 값을 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "실수를 int로 바꾸면 0 방향으로 자른다"
+        },
+        {
+          "id": "d",
+          "text": "32비트 부호 있는 정수를 저장한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다."
+    },
+    {
+      "id": "java-s01-q016",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Java에서 ‘삼항 연산자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "두 값 중 더 큰 값을 반환한다"
+        },
+        {
+          "id": "b",
+          "text": "본문 실행 전에 조건을 검사한다"
+        },
+        {
+          "id": "c",
+          "text": "값을 출력하고 줄을 바꾼다"
+        },
+        {
+          "id": "d",
+          "text": "조건에 따라 두 식 중 하나만 평가한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다."
+    },
+    {
+      "id": "java-s01-q017",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Java에서 ‘for 초기화’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복을 시작할 때 한 번 실행된다"
+        },
+        {
+          "id": "b",
+          "text": "값을 출력하고 줄을 바꾼다"
+        },
+        {
+          "id": "c",
+          "text": "정수끼리 나누면 소수 부분을 버린다"
+        },
+        {
+          "id": "d",
+          "text": "생성한 배열의 칸 수를 나타낸다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다."
+    },
+    {
+      "id": "java-s01-q018",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Java에서 ‘while’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "실수를 int로 바꾸면 0 방향으로 자른다"
+        },
+        {
+          "id": "b",
+          "text": "본문 실행 전에 조건을 검사한다"
+        },
+        {
+          "id": "c",
+          "text": "생성한 배열의 칸 수를 나타낸다"
+        },
+        {
+          "id": "d",
+          "text": "32비트 부호 있는 정수를 저장한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다."
+    },
+    {
+      "id": "java-s01-q019",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Java에서 ‘배열 length’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "생성한 배열의 칸 수를 나타낸다"
+        },
+        {
+          "id": "b",
+          "text": "반복을 시작할 때 한 번 실행된다"
+        },
+        {
+          "id": "c",
+          "text": "값을 출력하고 줄을 바꾼다"
+        },
+        {
+          "id": "d",
+          "text": "입력 토큰을 정수로 읽는다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다."
+    },
+    {
+      "id": "java-s01-q020",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Java에서 ‘Math.max’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "반복을 시작할 때 한 번 실행된다"
+        },
+        {
+          "id": "b",
+          "text": "생성한 배열의 칸 수를 나타낸다"
+        },
+        {
+          "id": "c",
+          "text": "두 값 중 더 큰 값을 반환한다"
+        },
+        {
+          "id": "d",
+          "text": "값을 출력하고 줄을 바꾼다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다."
+    },
+    {
+      "id": "java-s01-q021",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q022",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 8 → 12, 11 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q023",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 15 → 7, 18 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q024",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 7 → 21, 10 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q025",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 14 → 15, 17 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q026",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 6 → 6, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q027",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "93"
+        },
+        {
+          "id": "b",
+          "text": "96"
+        },
+        {
+          "id": "c",
+          "text": "90"
+        },
+        {
+          "id": "d",
+          "text": "91"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 13 → 91, 16 → 136 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q028",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 5 → 2, 8 → 2 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q029",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 12일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 12 → 15, 15 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q030",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 4 → 5, 7 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q031",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 14 → 15, 17 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q032",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q033",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "결과가 6일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 13 → 6, 16 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q034",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 5 → 15, 8 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q035",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "결과가 13일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 12 → 13, 15 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q036",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "결과가 4일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 4 → 4, 7 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q037",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "결과가 66일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 11 → 66, 14 → 105 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q038",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "결과가 0일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 18 → 0, 21 → 0 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q039",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "결과가 13일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 10 → 13, 13 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q040",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "결과가 31일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 17 → 31, 20 → 37 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q041",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "12 → 13"
+        },
+        {
+          "id": "c",
+          "text": "14 → 18"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 12 → 13, 15 → 16 (입력 n → 결과). 올바른 대응은 12 → 13, 15 → 16, 14 → 15, 13 → 14이다."
+    },
+    {
+      "id": "java-s01-q042",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 10"
+        },
+        {
+          "id": "b",
+          "text": "7 → 13"
+        },
+        {
+          "id": "c",
+          "text": "4 → 12"
+        },
+        {
+          "id": "d",
+          "text": "5 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 4 → 8, 7 → 11 (입력 n → 결과). 올바른 대응은 6 → 10, 7 → 11, 5 → 9, 4 → 8이다."
+    },
+    {
+      "id": "java-s01-q043",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 10"
+        },
+        {
+          "id": "b",
+          "text": "11 → 8"
+        },
+        {
+          "id": "c",
+          "text": "13 → 6"
+        },
+        {
+          "id": "d",
+          "text": "14 → 9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 11 → 5, 14 → 7 (입력 n → 결과). 올바른 대응은 13 → 6, 14 → 7, 11 → 5, 12 → 6이다."
+    },
+    {
+      "id": "java-s01-q044",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 63"
+        },
+        {
+          "id": "b",
+          "text": "18 → 58"
+        },
+        {
+          "id": "c",
+          "text": "19 → 59"
+        },
+        {
+          "id": "d",
+          "text": "21 → 63"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 18 → 54, 21 → 63 (입력 n → 결과). 올바른 대응은 21 → 63, 19 → 57, 20 → 60, 18 → 54이다."
+    },
+    {
+      "id": "java-s01-q045",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 12"
+        },
+        {
+          "id": "b",
+          "text": "10 → 13"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "13 → 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 10 → 11, 13 → 14 (입력 n → 결과). 올바른 대응은 11 → 12, 10 → 11, 13 → 14, 12 → 13이다."
+    },
+    {
+      "id": "java-s01-q046",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 38"
+        },
+        {
+          "id": "b",
+          "text": "19 → 38"
+        },
+        {
+          "id": "c",
+          "text": "20 → 22"
+        },
+        {
+          "id": "d",
+          "text": "18 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 17 → 34, 20 → 20 (입력 n → 결과). 올바른 대응은 19 → 38, 20 → 20, 18 → 18, 17 → 34이다."
+    },
+    {
+      "id": "java-s01-q047",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 69"
+        },
+        {
+          "id": "b",
+          "text": "12 → 80"
+        },
+        {
+          "id": "c",
+          "text": "9 → 45"
+        },
+        {
+          "id": "d",
+          "text": "10 → 59"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 9 → 45, 12 → 78 (입력 n → 결과). 올바른 대응은 9 → 45, 12 → 78, 11 → 66, 10 → 55이다."
+    },
+    {
+      "id": "java-s01-q048",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 3"
+        },
+        {
+          "id": "b",
+          "text": "17 → 2"
+        },
+        {
+          "id": "c",
+          "text": "18 → 3"
+        },
+        {
+          "id": "d",
+          "text": "16 → 5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 16 → 1, 19 → 1 (입력 n → 결과). 올바른 대응은 17 → 2, 19 → 1, 18 → 0, 16 → 1이다."
+    },
+    {
+      "id": "java-s01-q049",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 16"
+        },
+        {
+          "id": "b",
+          "text": "10 → 17"
+        },
+        {
+          "id": "c",
+          "text": "9 → 12"
+        },
+        {
+          "id": "d",
+          "text": "8 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 8 → 11, 11 → 14 (입력 n → 결과). 올바른 대응은 9 → 12, 11 → 14, 8 → 11, 10 → 13이다."
+    },
+    {
+      "id": "java-s01-q050",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 30"
+        },
+        {
+          "id": "b",
+          "text": "16 → 31"
+        },
+        {
+          "id": "c",
+          "text": "17 → 35"
+        },
+        {
+          "id": "d",
+          "text": "18 → 33"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 15 → 27, 18 → 33 (입력 n → 결과). 올바른 대응은 18 → 33, 16 → 29, 15 → 27, 17 → 31이다."
+    },
+    {
+      "id": "java-s01-q051",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 13"
+        },
+        {
+          "id": "b",
+          "text": "11 → 13"
+        },
+        {
+          "id": "c",
+          "text": "13 → 14"
+        },
+        {
+          "id": "d",
+          "text": "10 → 11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 10 → 11, 13 → 14 (입력 n → 결과). 올바른 대응은 11 → 12, 12 → 13, 10 → 11, 13 → 14이다."
+    },
+    {
+      "id": "java-s01-q052",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 22"
+        },
+        {
+          "id": "b",
+          "text": "20 → 25"
+        },
+        {
+          "id": "c",
+          "text": "19 → 23"
+        },
+        {
+          "id": "d",
+          "text": "17 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 17 → 21, 20 → 24 (입력 n → 결과). 올바른 대응은 20 → 24, 17 → 21, 19 → 23, 18 → 22이다."
+    },
+    {
+      "id": "java-s01-q053",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 6"
+        },
+        {
+          "id": "b",
+          "text": "9 → 4"
+        },
+        {
+          "id": "c",
+          "text": "12 → 6"
+        },
+        {
+          "id": "d",
+          "text": "11 → 5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 9 → 4, 12 → 6 (입력 n → 결과). 올바른 대응은 10 → 5, 11 → 5, 9 → 4, 12 → 6이다."
+    },
+    {
+      "id": "java-s01-q054",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 57"
+        },
+        {
+          "id": "b",
+          "text": "18 → 54"
+        },
+        {
+          "id": "c",
+          "text": "16 → 48"
+        },
+        {
+          "id": "d",
+          "text": "17 → 52"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 16 → 48, 19 → 57 (입력 n → 결과). 올바른 대응은 17 → 51, 16 → 48, 18 → 54, 19 → 57이다."
+    },
+    {
+      "id": "java-s01-q055",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 11"
+        },
+        {
+          "id": "b",
+          "text": "11 → 13"
+        },
+        {
+          "id": "c",
+          "text": "9 → 10"
+        },
+        {
+          "id": "d",
+          "text": "8 → 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 8 → 9, 11 → 12 (입력 n → 결과). 올바른 대응은 11 → 12, 10 → 11, 9 → 10, 8 → 9이다."
+    },
+    {
+      "id": "java-s01-q056",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 17"
+        },
+        {
+          "id": "b",
+          "text": "18 → 18"
+        },
+        {
+          "id": "c",
+          "text": "17 → 34"
+        },
+        {
+          "id": "d",
+          "text": "15 → 30"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 15 → 30, 18 → 18 (입력 n → 결과). 올바른 대응은 16 → 16, 18 → 18, 17 → 34, 15 → 30이다."
+    },
+    {
+      "id": "java-s01-q057",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 56"
+        },
+        {
+          "id": "b",
+          "text": "8 → 36"
+        },
+        {
+          "id": "c",
+          "text": "9 → 45"
+        },
+        {
+          "id": "d",
+          "text": "7 → 28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 7 → 28, 10 → 55 (입력 n → 결과). 올바른 대응은 10 → 55, 9 → 45, 7 → 28, 8 → 36이다."
+    },
+    {
+      "id": "java-s01-q058",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 3"
+        },
+        {
+          "id": "b",
+          "text": "15 → 0"
+        },
+        {
+          "id": "c",
+          "text": "14 → 2"
+        },
+        {
+          "id": "d",
+          "text": "16 → 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 14 → 2, 17 → 2 (입력 n → 결과). 올바른 대응은 17 → 2, 14 → 2, 15 → 0, 16 → 1이다."
+    },
+    {
+      "id": "java-s01-q059",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 11"
+        },
+        {
+          "id": "b",
+          "text": "7 → 11"
+        },
+        {
+          "id": "c",
+          "text": "9 → 12"
+        },
+        {
+          "id": "d",
+          "text": "6 → 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 6 → 9, 9 → 12 (입력 n → 결과). 올바른 대응은 7 → 10, 8 → 11, 6 → 9, 9 → 12이다."
+    },
+    {
+      "id": "java-s01-q060",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 27"
+        },
+        {
+          "id": "b",
+          "text": "14 → 25"
+        },
+        {
+          "id": "c",
+          "text": "16 → 29"
+        },
+        {
+          "id": "d",
+          "text": "13 → 24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 13 → 23, 16 → 29 (입력 n → 결과). 올바른 대응은 13 → 23, 14 → 25, 15 → 27, 16 → 29이다."
+    },
+    {
+      "id": "java-s01-q061",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "8, 13"
+        },
+        {
+          "id": "c",
+          "text": "9, 11"
+        },
+        {
+          "id": "d",
+          "text": "9, 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 8 → 9, 11 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q062",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 22"
+        },
+        {
+          "id": "b",
+          "text": "19, 22"
+        },
+        {
+          "id": "c",
+          "text": "19, 21"
+        },
+        {
+          "id": "d",
+          "text": "18, 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q063",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3, 4"
+        },
+        {
+          "id": "b",
+          "text": "2, 6"
+        },
+        {
+          "id": "c",
+          "text": "4, 5"
+        },
+        {
+          "id": "d",
+          "text": "3, 5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 7 → 3, 10 → 5 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q064",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41, 52"
+        },
+        {
+          "id": "b",
+          "text": "43, 51"
+        },
+        {
+          "id": "c",
+          "text": "42, 50"
+        },
+        {
+          "id": "d",
+          "text": "42, 51"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 14 → 42, 17 → 51 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q065",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8, 10"
+        },
+        {
+          "id": "b",
+          "text": "6, 11"
+        },
+        {
+          "id": "c",
+          "text": "7, 9"
+        },
+        {
+          "id": "d",
+          "text": "7, 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 6 → 7, 9 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q066",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26, 15"
+        },
+        {
+          "id": "b",
+          "text": "25, 17"
+        },
+        {
+          "id": "c",
+          "text": "27, 16"
+        },
+        {
+          "id": "d",
+          "text": "26, 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 13 → 26, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q067",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 36"
+        },
+        {
+          "id": "b",
+          "text": "14, 37"
+        },
+        {
+          "id": "c",
+          "text": "15, 35"
+        },
+        {
+          "id": "d",
+          "text": "16, 36"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 5 → 15, 8 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q068",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0, -1"
+        },
+        {
+          "id": "b",
+          "text": "-1, 1"
+        },
+        {
+          "id": "c",
+          "text": "1, 0"
+        },
+        {
+          "id": "d",
+          "text": "0, 0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 12 → 0, 15 → 0 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q069",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 10"
+        },
+        {
+          "id": "b",
+          "text": "7, 9"
+        },
+        {
+          "id": "c",
+          "text": "8, 10"
+        },
+        {
+          "id": "d",
+          "text": "6, 11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 4 → 7, 7 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q070",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 26"
+        },
+        {
+          "id": "b",
+          "text": "19, 25"
+        },
+        {
+          "id": "c",
+          "text": "20, 25"
+        },
+        {
+          "id": "d",
+          "text": "19, 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 11 → 19, 14 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s01-q071",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 6 → 7, 9 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "java-s01-q072",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 13 → 17, 16 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "java-s01-q073",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 5 → 2, 8 → 4 (입력 n → 결과). 4 − 2 = 2."
+    },
+    {
+      "id": "java-s01-q074",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 12 → 36, 15 → 45 (입력 n → 결과). 45 − 36 = 9."
+    },
+    {
+      "id": "java-s01-q075",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 4 → 5, 7 → 8 (입력 n → 결과). 8 − 5 = 3."
+    },
+    {
+      "id": "java-s01-q076",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-7"
+        },
+        {
+          "id": "c",
+          "text": "-8"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 11 → 22, 14 → 14 (입력 n → 결과). 14 − 22 = -8."
+    },
+    {
+      "id": "java-s01-q077",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "59"
+        },
+        {
+          "id": "b",
+          "text": "61"
+        },
+        {
+          "id": "c",
+          "text": "60"
+        },
+        {
+          "id": "d",
+          "text": "65"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 18 → 171, 21 → 231 (입력 n → 결과). 231 − 171 = 60."
+    },
+    {
+      "id": "java-s01-q078",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 10 → 1, 13 → 1 (입력 n → 결과). 1 − 1 = 0."
+    },
+    {
+      "id": "java-s01-q079",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 17 → 20, 20 → 23 (입력 n → 결과). 23 − 20 = 3."
+    },
+    {
+      "id": "java-s01-q080",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 9 → 15, 12 → 21 (입력 n → 결과). 21 − 15 = 6."
+    },
+    {
+      "id": "java-s01-q081",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 4일 때 결과를 4로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 4 → 5, 7 → 8 (입력 n → 결과). 5 − (4) = 1."
+    },
+    {
+      "id": "java-s01-q082",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 11일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 11 → 15, 14 → 18 (입력 n → 결과). 15 − (17) = -2."
+    },
+    {
+      "id": "java-s01-q083",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 18일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 18 → 9, 21 → 10 (입력 n → 결과). 9 − (6) = 3."
+    },
+    {
+      "id": "java-s01-q084",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 10일 때 결과를 34로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 10 → 30, 13 → 39 (입력 n → 결과). 30 − (34) = -4."
+    },
+    {
+      "id": "java-s01-q085",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 17일 때 결과를 13로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 17 → 18, 20 → 21 (입력 n → 결과). 18 − (13) = 5."
+    },
+    {
+      "id": "java-s01-q086",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 9일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 9 → 18, 12 → 12 (입력 n → 결과). 18 − (19) = -1."
+    },
+    {
+      "id": "java-s01-q087",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 16일 때 결과를 134로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 16 → 136, 19 → 190 (입력 n → 결과). 136 − (134) = 2."
+    },
+    {
+      "id": "java-s01-q088",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 8일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 8 → 2, 11 → 2 (입력 n → 결과). 2 − (5) = -3."
+    },
+    {
+      "id": "java-s01-q089",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 15일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 15 → 18, 18 → 21 (입력 n → 결과). 18 − (14) = 4."
+    },
+    {
+      "id": "java-s01-q090",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 7일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 7 → 11, 10 → 17 (입력 n → 결과). 11 − (16) = -5."
+    },
+    {
+      "id": "java-s01-q091",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 17 → 18, 20 → 21 (입력 n → 결과). 18 + 21 = 39."
+    },
+    {
+      "id": "java-s01-q092",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; x+=4; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "int — 32비트 부호 있는 정수를 저장한다. 9 → 13, 12 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "java-s01-q093",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n/2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수 나눗셈 — 정수끼리 나누면 소수 부분을 버린다. 16 → 8, 19 → 9 (입력 n → 결과). 8 + 9 = 17."
+    },
+    {
+      "id": "java-s01-q094",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar in=new Scanner(n+\" 3\"); System.out.println(in.nextInt()*in.nextInt());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "56"
+        },
+        {
+          "id": "b",
+          "text": "59"
+        },
+        {
+          "id": "c",
+          "text": "62"
+        },
+        {
+          "id": "d",
+          "text": "57"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Scanner.nextInt — 입력 토큰을 정수로 읽는다. 8 → 24, 11 → 33 (입력 n → 결과). 24 + 33 = 57."
+    },
+    {
+      "id": "java-s01-q095",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println((int)(n+1.9));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "34"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "38"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "명시적 캐스팅 — 실수를 int로 바꾸면 0 방향으로 자른다. 15 → 16, 18 → 19 (입력 n → 결과). 16 + 19 = 35."
+    },
+    {
+      "id": "java-s01-q096",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(n%2==0?n:2*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "삼항 연산자 — 조건에 따라 두 식 중 하나만 평가한다. 7 → 14, 10 → 10 (입력 n → 결과). 14 + 10 = 24."
+    },
+    {
+      "id": "java-s01-q097",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint s=0; for(int i=1;i<=n;i++)s+=i; System.out.println(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "258"
+        },
+        {
+          "id": "b",
+          "text": "260"
+        },
+        {
+          "id": "c",
+          "text": "257"
+        },
+        {
+          "id": "d",
+          "text": "263"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "for 초기화 — 반복을 시작할 때 한 번 실행된다. 14 → 105, 17 → 153 (입력 n → 결과). 105 + 153 = 258."
+    },
+    {
+      "id": "java-s01-q098",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; while(x>2)x-=3; System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전에 조건을 검사한다. 6 → 0, 9 → 0 (입력 n → 결과). 0 + 0 = 0."
+    },
+    {
+      "id": "java-s01-q099",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint[] a=new int[n+3]; System.out.println(a.length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "36"
+        },
+        {
+          "id": "c",
+          "text": "37"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "배열 length — 생성한 배열의 칸 수를 나타낸다. 13 → 16, 16 → 19 (입력 n → 결과). 16 + 19 = 35."
+    },
+    {
+      "id": "java-s01-q100",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Math.max(n,2*n-3));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Math.max — 두 값 중 더 큰 값을 반환한다. 5 → 7, 8 → 13 (입력 n → 결과). 7 + 13 = 20."
+    }
+  ]
+}

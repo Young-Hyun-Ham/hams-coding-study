@@ -1,0 +1,5607 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python",
+  "stage": 4,
+  "questions": [
+    {
+      "id": "python-s04-q001",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-12"
+        },
+        {
+          "id": "b",
+          "text": "나눗셈 오류"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 -6이다.",
+      "code": "n = 1\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q002",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 4"
+        },
+        {
+          "id": "b",
+          "text": "6 12"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 4 8이다.",
+      "code": "n = 2\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q003",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 2"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 3"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 3이다.",
+      "code": "n = 3\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q004",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-03-01"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-28"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-01이다.",
+      "code": "n = 4\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q005",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['3', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['2', '20']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['0', '20']이다.",
+      "code": "n = 0\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q006",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 6"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 1이다.",
+      "code": "n = 1\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q007",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 7이다.",
+      "code": "n = 2\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q008",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "3 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "0 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 3 False\nTrue이다.",
+      "code": "n = 3\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q009",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 4)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 4)]이다.",
+      "code": "n = 4\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q010",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 0\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q011",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "나눗셈 오류"
+        },
+        {
+          "id": "d",
+          "text": "-12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 -12이다.",
+      "code": "n = 2\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q012",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "4 8"
+        },
+        {
+          "id": "c",
+          "text": "2 4"
+        },
+        {
+          "id": "d",
+          "text": "6 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 6 12이다.",
+      "code": "n = 3\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q013",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 1"
+        },
+        {
+          "id": "b",
+          "text": "True None 4"
+        },
+        {
+          "id": "c",
+          "text": "True None 0"
+        },
+        {
+          "id": "d",
+          "text": "True None 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 4이다.",
+      "code": "n = 4\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q014",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-03-02"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-26"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-02이다.",
+      "code": "n = 5\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q015",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['3', '20']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['1', '20']이다.",
+      "code": "n = 1\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q016",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 6"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 3이다.",
+      "code": "n = 2\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q017",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 9이다.",
+      "code": "n = 3\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q018",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "1 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 4 False\nTrue이다.",
+      "code": "n = 4\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q019",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 5)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('b', 2)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 5)]이다.",
+      "code": "n = 5\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q020",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 1\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q021",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "나눗셈 오류"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 나눗셈 오류이다.",
+      "code": "n = 3\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q022",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "8 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 8 16이다.",
+      "code": "n = 4\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q023",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 5"
+        },
+        {
+          "id": "b",
+          "text": "True None 2"
+        },
+        {
+          "id": "c",
+          "text": "True None 0"
+        },
+        {
+          "id": "d",
+          "text": "True None 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 5이다.",
+      "code": "n = 5\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q024",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "d",
+          "text": "2024-03-03"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-03이다.",
+      "code": "n = 6\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q025",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['3', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['1', '20']"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['2', '20']이다.",
+      "code": "n = 2\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q026",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "0 6"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 6이다.",
+      "code": "n = 3\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q027",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 11이다.",
+      "code": "n = 4\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q028",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "5 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 5 False\nTrue이다.",
+      "code": "n = 5\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q029",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 6)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('b', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 6)]이다.",
+      "code": "n = 6\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q030",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 2\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q031",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 12이다.",
+      "code": "n = 4\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q032",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 20"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 10 20이다.",
+      "code": "n = 5\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q033",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 0"
+        },
+        {
+          "id": "b",
+          "text": "True None 2"
+        },
+        {
+          "id": "c",
+          "text": "True None 6"
+        },
+        {
+          "id": "d",
+          "text": "True None 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 6이다.",
+      "code": "n = 6\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q034",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-04"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-04이다.",
+      "code": "n = 7\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q035",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['3', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['1', '20']"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['3', '20']이다.",
+      "code": "n = 3\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q036",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "0 10"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 10이다.",
+      "code": "n = 4\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q037",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 13이다.",
+      "code": "n = 5\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q038",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "6 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "0 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 6 False\nTrue이다.",
+      "code": "n = 6\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q039",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 7)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 7)]이다.",
+      "code": "n = 7\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q040",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 3\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q041",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "-12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 6이다.",
+      "code": "n = 5\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q042",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "12 24"
+        },
+        {
+          "id": "c",
+          "text": "2 4"
+        },
+        {
+          "id": "d",
+          "text": "4 8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 12 24이다.",
+      "code": "n = 6\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q043",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 7"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 7이다.",
+      "code": "n = 7\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q044",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-03-05"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-26"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-05이다.",
+      "code": "n = 8\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q045",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['4', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['0', '20']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['4', '20']이다.",
+      "code": "n = 4\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q046",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 15이다.",
+      "code": "n = 5\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q047",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 15이다.",
+      "code": "n = 6\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q048",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "7 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 7 False\nTrue이다.",
+      "code": "n = 7\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q049",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 8)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "c",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 8)]이다.",
+      "code": "n = 8\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q050",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 4\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q051",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-12"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 4이다.",
+      "code": "n = 6\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q052",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "14 28"
+        },
+        {
+          "id": "d",
+          "text": "4 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 14 28이다.",
+      "code": "n = 7\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q053",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 0"
+        },
+        {
+          "id": "b",
+          "text": "True None 8"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 8이다.",
+      "code": "n = 8\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q054",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-06"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-06이다.",
+      "code": "n = 9\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q055",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['5', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['1', '20']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['5', '20']이다.",
+      "code": "n = 5\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q056",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 21이다.",
+      "code": "n = 6\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q057",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 17이다.",
+      "code": "n = 7\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q058",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "8 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 8 False\nTrue이다.",
+      "code": "n = 8\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q059",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 9)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 9)]이다.",
+      "code": "n = 9\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q060",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 5\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q061",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 3이다.",
+      "code": "n = 7\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q062",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 4"
+        },
+        {
+          "id": "b",
+          "text": "16 32"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "4 8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 16 32이다.",
+      "code": "n = 8\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q063",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 9"
+        },
+        {
+          "id": "b",
+          "text": "True None 2"
+        },
+        {
+          "id": "c",
+          "text": "True None 0"
+        },
+        {
+          "id": "d",
+          "text": "True None 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 9이다.",
+      "code": "n = 9\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q064",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-07"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-07이다.",
+      "code": "n = 10\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q065",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['6', '20']"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['6', '20']이다.",
+      "code": "n = 6\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q066",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 28"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 28이다.",
+      "code": "n = 7\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q067",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 19이다.",
+      "code": "n = 8\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q068",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 9 False\nTrue이다.",
+      "code": "n = 9\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q069",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 10)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 10)]이다.",
+      "code": "n = 10\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q070",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 6\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q071",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-12"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 2이다.",
+      "code": "n = 8\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q072",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 36"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "4 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 18 36이다.",
+      "code": "n = 9\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q073",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 0"
+        },
+        {
+          "id": "b",
+          "text": "True None 10"
+        },
+        {
+          "id": "c",
+          "text": "True None 1"
+        },
+        {
+          "id": "d",
+          "text": "True None 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 10이다.",
+      "code": "n = 10\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q074",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-03-08"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-26"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-08이다.",
+      "code": "n = 11\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q075",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['7', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['0', '20']"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['7', '20']이다.",
+      "code": "n = 7\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q076",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 36"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 36이다.",
+      "code": "n = 8\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q077",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 21이다.",
+      "code": "n = 9\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q078",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "1 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 10 False\nTrue이다.",
+      "code": "n = 10\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q079",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 11)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 11)]이다.",
+      "code": "n = 11\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q080",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 7\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q081",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 2이다.",
+      "code": "n = 9\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q082",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 8"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "20 40"
+        },
+        {
+          "id": "d",
+          "text": "2 4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 20 40이다.",
+      "code": "n = 10\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q083",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 2"
+        },
+        {
+          "id": "b",
+          "text": "True None 0"
+        },
+        {
+          "id": "c",
+          "text": "True None 11"
+        },
+        {
+          "id": "d",
+          "text": "True None 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 11이다.",
+      "code": "n = 11\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q084",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "b",
+          "text": "2024-03-09"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-28"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-09이다.",
+      "code": "n = 12\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q085",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['8', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['0', '20']"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['8', '20']이다.",
+      "code": "n = 8\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q086",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 45"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 45이다.",
+      "code": "n = 9\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q087",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 23이다.",
+      "code": "n = 10\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q088",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "11 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 11 False\nTrue이다.",
+      "code": "n = 11\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q089",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 12)]"
+        },
+        {
+          "id": "b",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 12)]이다.",
+      "code": "n = 12\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q090",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "None"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 8\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q091",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "-12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 1이다.",
+      "code": "n = 10\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q092",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22 44"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 22 44이다.",
+      "code": "n = 11\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q093",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 1"
+        },
+        {
+          "id": "b",
+          "text": "True None 2"
+        },
+        {
+          "id": "c",
+          "text": "True None 0"
+        },
+        {
+          "id": "d",
+          "text": "True None 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 12이다.",
+      "code": "n = 12\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q094",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "d",
+          "text": "2024-03-10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-10이다.",
+      "code": "n = 13\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q095",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['9', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['1', '20']"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['9', '20']이다.",
+      "code": "n = 9\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q096",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "0 55"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 55이다.",
+      "code": "n = 10\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q097",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 25이다.",
+      "code": "n = 11\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q098",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "1 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 12 False\nTrue이다.",
+      "code": "n = 12\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q099",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 13)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 13)]이다.",
+      "code": "n = 13\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q100",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 9\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q101",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 1이다.",
+      "code": "n = 11\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q102",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 8"
+        },
+        {
+          "id": "b",
+          "text": "24 48"
+        },
+        {
+          "id": "c",
+          "text": "2 4"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 24 48이다.",
+      "code": "n = 12\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q103",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 0"
+        },
+        {
+          "id": "b",
+          "text": "True None 2"
+        },
+        {
+          "id": "c",
+          "text": "True None 1"
+        },
+        {
+          "id": "d",
+          "text": "True None 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 13이다.",
+      "code": "n = 13\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q104",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-03-11"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-11이다.",
+      "code": "n = 14\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q105",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['10', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['2', '20']"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['10', '20']이다.",
+      "code": "n = 10\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q106",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 66"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 66이다.",
+      "code": "n = 11\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q107",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "27"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 27이다.",
+      "code": "n = 12\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q108",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "0 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 13 False\nTrue이다.",
+      "code": "n = 13\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q109",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 14)]"
+        },
+        {
+          "id": "b",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 14)]이다.",
+      "code": "n = 14\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q110",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 10\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q111",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-12"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 1이다.",
+      "code": "n = 12\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q112",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "26 52"
+        },
+        {
+          "id": "d",
+          "text": "4 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 26 52이다.",
+      "code": "n = 13\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q113",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 14"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 0"
+        },
+        {
+          "id": "d",
+          "text": "True None 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 14이다.",
+      "code": "n = 14\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q114",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-12"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-12이다.",
+      "code": "n = 15\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q115",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['11', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['0', '20']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['11', '20']이다.",
+      "code": "n = 11\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q116",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "0 78"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 78이다.",
+      "code": "n = 12\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q117",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 29이다.",
+      "code": "n = 13\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q118",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "0 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 14 False\nTrue이다.",
+      "code": "n = 14\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q119",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "c",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 15)]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 15)]이다.",
+      "code": "n = 15\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q120",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "None"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 11\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q121",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 1이다.",
+      "code": "n = 13\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q122",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "28 56"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "2 4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 28 56이다.",
+      "code": "n = 14\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q123",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 15"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 15이다.",
+      "code": "n = 15\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q124",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-13"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-13이다.",
+      "code": "n = 16\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q125",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['12', '20']"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['12', '20']이다.",
+      "code": "n = 12\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q126",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 91"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 91이다.",
+      "code": "n = 13\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q127",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 31이다.",
+      "code": "n = 14\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q128",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "1 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 15 False\nTrue이다.",
+      "code": "n = 15\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q129",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "b",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 16)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 16)]이다.",
+      "code": "n = 16\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q130",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 12\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q131",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 1이다.",
+      "code": "n = 14\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q132",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 4"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "30 60"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 30 60이다.",
+      "code": "n = 15\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q133",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 1"
+        },
+        {
+          "id": "b",
+          "text": "True None 16"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 16이다.",
+      "code": "n = 16\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q134",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "c",
+          "text": "2024-03-14"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-14이다.",
+      "code": "n = 17\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q135",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['13', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['2', '20']"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['13', '20']이다.",
+      "code": "n = 13\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q136",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 105"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 105이다.",
+      "code": "n = 14\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q137",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 33이다.",
+      "code": "n = 15\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q138",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "16 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 16 False\nTrue이다.",
+      "code": "n = 16\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q139",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 17)]"
+        },
+        {
+          "id": "c",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 17)]이다.",
+      "code": "n = 17\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q140",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 13\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q141",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 1이다.",
+      "code": "n = 15\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q142",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32 64"
+        },
+        {
+          "id": "b",
+          "text": "4 8"
+        },
+        {
+          "id": "c",
+          "text": "2 4"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 32 64이다.",
+      "code": "n = 16\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q143",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 2"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 17"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 17이다.",
+      "code": "n = 17\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q144",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "b",
+          "text": "2024-03-15"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-28"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-15이다.",
+      "code": "n = 18\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q145",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['14', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['1', '20']"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['14', '20']이다.",
+      "code": "n = 14\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q146",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 120"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 120이다.",
+      "code": "n = 15\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q147",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 35이다.",
+      "code": "n = 16\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q148",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "17 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 17 False\nTrue이다.",
+      "code": "n = 17\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q149",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 18)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 2)]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 18)]이다.",
+      "code": "n = 18\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q150",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 14\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q151",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-12"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 0이다.",
+      "code": "n = 16\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q152",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "34 68"
+        },
+        {
+          "id": "b",
+          "text": "4 8"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "2 4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 34 68이다.",
+      "code": "n = 17\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q153",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 1"
+        },
+        {
+          "id": "b",
+          "text": "True None 0"
+        },
+        {
+          "id": "c",
+          "text": "True None 18"
+        },
+        {
+          "id": "d",
+          "text": "True None 2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 18이다.",
+      "code": "n = 18\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q154",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "b",
+          "text": "2024-03-16"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-16이다.",
+      "code": "n = 19\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q155",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['15', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['2', '20']"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['15', '20']이다.",
+      "code": "n = 15\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q156",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 136"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 136이다.",
+      "code": "n = 16\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q157",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "37"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 37이다.",
+      "code": "n = 17\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q158",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "18 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "1 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 18 False\nTrue이다.",
+      "code": "n = 18\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q159",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 19)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 19)]이다.",
+      "code": "n = 19\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q160",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 15\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q161",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-12"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 0이다.",
+      "code": "n = 17\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q162",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36 72"
+        },
+        {
+          "id": "b",
+          "text": "4 8"
+        },
+        {
+          "id": "c",
+          "text": "2 4"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 36 72이다.",
+      "code": "n = 18\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q163",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 19"
+        },
+        {
+          "id": "b",
+          "text": "True None 2"
+        },
+        {
+          "id": "c",
+          "text": "True None 1"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 19이다.",
+      "code": "n = 19\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q164",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-17"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-17이다.",
+      "code": "n = 20\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q165",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['16', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['2', '20']"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['16', '20']이다.",
+      "code": "n = 16\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q166",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "0 153"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 153이다.",
+      "code": "n = 17\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q167",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "39"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 39이다.",
+      "code": "n = 18\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q168",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "2 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 19 False\nTrue이다.",
+      "code": "n = 19\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q169",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 20)]"
+        },
+        {
+          "id": "d",
+          "text": "[('b', 2)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 20)]이다.",
+      "code": "n = 20\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q170",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 16\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q171",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 0이다.",
+      "code": "n = 18\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q172",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38 76"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "2 4"
+        },
+        {
+          "id": "d",
+          "text": "4 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 38 76이다.",
+      "code": "n = 19\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q173",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 20"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 20이다.",
+      "code": "n = 20\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q174",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-03-18"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-26"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-18이다.",
+      "code": "n = 21\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q175",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['17', '20']"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['17', '20']이다.",
+      "code": "n = 17\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q176",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 171"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 171이다.",
+      "code": "n = 18\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q177",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 41이다.",
+      "code": "n = 19\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q178",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "20 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 20 False\nTrue이다.",
+      "code": "n = 20\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q179",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 21)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 3)]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 21)]이다.",
+      "code": "n = 21\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q180",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "None"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 17\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q181",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-12"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 0이다.",
+      "code": "n = 19\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q182",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40 80"
+        },
+        {
+          "id": "b",
+          "text": "2 4"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 40 80이다.",
+      "code": "n = 20\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q183",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 21"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 21이다.",
+      "code": "n = 21\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q184",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-28"
+        },
+        {
+          "id": "d",
+          "text": "2024-03-19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-19이다.",
+      "code": "n = 22\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q185",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['18', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['0', '20']"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['18', '20']이다.",
+      "code": "n = 18\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q186",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 190"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 190이다.",
+      "code": "n = 19\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q187",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "43"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 43이다.",
+      "code": "n = 20\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q188",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "21 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "0 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 21 False\nTrue이다.",
+      "code": "n = 21\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q189",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('b', 2)]"
+        },
+        {
+          "id": "d",
+          "text": "[('a', 22)]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 22)]이다.",
+      "code": "n = 22\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q190",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "None"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 18\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    },
+    {
+      "id": "python-s04-q191",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Day 31 · 예외 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-12"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "분모가 0일 때만 지정한 예외 처리 분기로 이동한다. 이 입력에서 출력은 0이다.",
+      "code": "n = 20\ntry:\n    print(12 // (n - 3))\nexcept ZeroDivisionError:\n    print('나눗셈 오류')"
+    },
+    {
+      "id": "python-s04-q192",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Day 32 · 파일 읽기와 쓰기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42 84"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "4 8"
+        },
+        {
+          "id": "d",
+          "text": "2 4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "readlines는 현재 위치부터 읽고 커서를 끝으로 이동한다. 이 입력에서 출력은 42 84이다.",
+      "code": "n = 21\nfrom io import StringIO\nfile = StringIO('a\\nb\\n' * n)\nprint(len(file.readlines()), file.tell())"
+    },
+    {
+      "id": "python-s04-q193",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Day 33 · JSON 데이터 처리. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True None 0"
+        },
+        {
+          "id": "b",
+          "text": "True None 1"
+        },
+        {
+          "id": "c",
+          "text": "True None 2"
+        },
+        {
+          "id": "d",
+          "text": "True None 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON true와 null은 각각 True와 None으로 읽힌다. 이 입력에서 출력은 True None 22이다.",
+      "code": "n = 22\nimport json\nrecord = json.loads('[true, null, ' + str(n) + ']')\nprint(record[0], record[1], record[-1])"
+    },
+    {
+      "id": "python-s04-q194",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Day 34 · 날짜와 시간. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2024-03-20"
+        },
+        {
+          "id": "b",
+          "text": "2024-02-26"
+        },
+        {
+          "id": "c",
+          "text": "2024-02-27"
+        },
+        {
+          "id": "d",
+          "text": "2024-02-28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "시간 간격 더하기는 윤년의 2월 29일을 포함한다. 이 입력에서 출력은 2024-03-20이다.",
+      "code": "n = 23\nfrom datetime import date, timedelta\nprint(date(2024, 2, 26) + timedelta(days=n))"
+    },
+    {
+      "id": "python-s04-q195",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Day 35 · 정규 표현식. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "['2', '20']"
+        },
+        {
+          "id": "b",
+          "text": "['1', '20']"
+        },
+        {
+          "id": "c",
+          "text": "['0', '20']"
+        },
+        {
+          "id": "d",
+          "text": "['19', '20']"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "연속된 숫자 하나 이상을 한 덩어리로 추출한다. 이 입력에서 출력은 ['19', '20']이다.",
+      "code": "n = 19\nimport re\nprint(re.findall(r'\\d+', 'id' + str(n) + ':20'))"
+    },
+    {
+      "id": "python-s04-q196",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Day 36 · 이터레이터와 제너레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 210"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "next에서 소비한 원소는 이후 반복에 포함되지 않는다. 이 입력에서 출력은 0 210이다.",
+      "code": "n = 20\nvalues = iter(range(n + 1))\nprint(next(values), sum(values))"
+    },
+    {
+      "id": "python-s04-q197",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Day 37 · 데코레이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "데코레이터가 원래 함수의 계산에 3을 더한다. 이 입력에서 출력은 45이다.",
+      "code": "n = 21\ndef decorate(fn):\n    return lambda x: fn(x) + 3\n@decorate\ndef double(x):\n    return x * 2\nprint(double(n))"
+    },
+    {
+      "id": "python-s04-q198",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Day 38 · 컨텍스트 매니저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 False\nTrue"
+        },
+        {
+          "id": "b",
+          "text": "1 False\nTrue"
+        },
+        {
+          "id": "c",
+          "text": "0 False\nTrue"
+        },
+        {
+          "id": "d",
+          "text": "22 False\nTrue"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "with 블록 종료 시 스트림이 닫힌다. 이 입력에서 출력은 22 False\nTrue이다.",
+      "code": "n = 22\nfrom io import StringIO\nwith StringIO('x' * n) as file:\n    print(len(file.read()), file.closed)\nprint(file.closed)"
+    },
+    {
+      "id": "python-s04-q199",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Day 39 · 표준 라이브러리 활용. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[('a', 3)]"
+        },
+        {
+          "id": "b",
+          "text": "[('a', 2)]"
+        },
+        {
+          "id": "c",
+          "text": "[('a', 23)]"
+        },
+        {
+          "id": "d",
+          "text": "[('b', 2)]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "most_common은 등장 횟수가 많은 항목을 반환한다. 이 입력에서 출력은 [('a', 23)]이다.",
+      "code": "n = 23\nfrom collections import Counter\nprint(Counter('a' * n + 'bb').most_common(1))"
+    },
+    {
+      "id": "python-s04-q200",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Day 40 · 미니 프로젝트: 로그 분석기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "None"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로그 집계에서 상태별 횟수는 독립적으로 계산된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 19\nfrom collections import Counter\nprint(Counter(['OK'] * n + ['ERROR'] * 2)['ERROR'])"
+    }
+  ]
+}

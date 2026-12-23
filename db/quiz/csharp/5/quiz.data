@@ -1,0 +1,2783 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "csharp",
+  "stage": 5,
+  "questions": [
+    {
+      "id": "csharp-s05-q001",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 타입에 따라 초기 기본값이 결정된다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제네릭 기본값"
+        },
+        {
+          "id": "b",
+          "text": "어댑터"
+        },
+        {
+          "id": "c",
+          "text": "가상 프로퍼티"
+        },
+        {
+          "id": "d",
+          "text": "Aggregate"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다."
+    },
+    {
+      "id": "csharp-s05-q002",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 런타임 타입에 따라 접근자 구현을 선택한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Span.Slice"
+        },
+        {
+          "id": "b",
+          "text": "어댑터"
+        },
+        {
+          "id": "c",
+          "text": "WhenAll"
+        },
+        {
+          "id": "d",
+          "text": "가상 프로퍼티"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다."
+    },
+    {
+      "id": "csharp-s05-q003",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 앞에서 지정한 개수까지만 선택한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Skip"
+        },
+        {
+          "id": "b",
+          "text": "역직렬화"
+        },
+        {
+          "id": "c",
+          "text": "멀티캐스트 델리게이트"
+        },
+        {
+          "id": "d",
+          "text": "Take"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다."
+    },
+    {
+      "id": "csharp-s05-q004",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 등록된 여러 메서드를 순서대로 실행한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Span.Slice"
+        },
+        {
+          "id": "b",
+          "text": "제네릭 기본값"
+        },
+        {
+          "id": "c",
+          "text": "using"
+        },
+        {
+          "id": "d",
+          "text": "멀티캐스트 델리게이트"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다."
+    },
+    {
+      "id": "csharp-s05-q005",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 범위를 벗어날 때 Dispose를 호출한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "WhenAll"
+        },
+        {
+          "id": "b",
+          "text": "경계 테스트"
+        },
+        {
+          "id": "c",
+          "text": "가상 프로퍼티"
+        },
+        {
+          "id": "d",
+          "text": "using"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다."
+    },
+    {
+      "id": "csharp-s05-q006",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 여러 작업이 모두 끝날 때까지 기다린다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "경계 테스트"
+        },
+        {
+          "id": "b",
+          "text": "WhenAll"
+        },
+        {
+          "id": "c",
+          "text": "멀티캐스트 델리게이트"
+        },
+        {
+          "id": "d",
+          "text": "Aggregate"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다."
+    },
+    {
+      "id": "csharp-s05-q007",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? JSON 표현에서 타입이 있는 값을 복원한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "역직렬화"
+        },
+        {
+          "id": "b",
+          "text": "Span.Slice"
+        },
+        {
+          "id": "c",
+          "text": "어댑터"
+        },
+        {
+          "id": "d",
+          "text": "Aggregate"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다."
+    },
+    {
+      "id": "csharp-s05-q008",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 허용 범위의 끝과 바로 바깥을 검사한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "경계 테스트"
+        },
+        {
+          "id": "b",
+          "text": "어댑터"
+        },
+        {
+          "id": "c",
+          "text": "using"
+        },
+        {
+          "id": "d",
+          "text": "제네릭 기본값"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다."
+    },
+    {
+      "id": "csharp-s05-q009",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 복사 없이 연속된 일부 구간의 뷰를 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "WhenAll"
+        },
+        {
+          "id": "b",
+          "text": "가상 프로퍼티"
+        },
+        {
+          "id": "c",
+          "text": "Span.Slice"
+        },
+        {
+          "id": "d",
+          "text": "역직렬화"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다."
+    },
+    {
+      "id": "csharp-s05-q010",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 누적값과 다음 원소를 결합한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "경계 테스트"
+        },
+        {
+          "id": "b",
+          "text": "using"
+        },
+        {
+          "id": "c",
+          "text": "Aggregate"
+        },
+        {
+          "id": "d",
+          "text": "WhenAll"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다."
+    },
+    {
+      "id": "csharp-s05-q011",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 기존 연산을 호출자가 요구하는 형식으로 감싼다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Skip"
+        },
+        {
+          "id": "b",
+          "text": "Aggregate"
+        },
+        {
+          "id": "c",
+          "text": "어댑터"
+        },
+        {
+          "id": "d",
+          "text": "WhenAll"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다."
+    },
+    {
+      "id": "csharp-s05-q012",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 시퀀스의 앞부분을 건너뛴다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "멀티캐스트 델리게이트"
+        },
+        {
+          "id": "b",
+          "text": "Aggregate"
+        },
+        {
+          "id": "c",
+          "text": "가상 프로퍼티"
+        },
+        {
+          "id": "d",
+          "text": "Skip"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다."
+    },
+    {
+      "id": "csharp-s05-q013",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "C#에서 ‘제네릭 기본값’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "타입에 따라 초기 기본값이 결정된다"
+        },
+        {
+          "id": "b",
+          "text": "여러 작업이 모두 끝날 때까지 기다린다"
+        },
+        {
+          "id": "c",
+          "text": "앞에서 지정한 개수까지만 선택한다"
+        },
+        {
+          "id": "d",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다."
+    },
+    {
+      "id": "csharp-s05-q014",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "C#에서 ‘가상 프로퍼티’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "타입에 따라 초기 기본값이 결정된다"
+        },
+        {
+          "id": "b",
+          "text": "런타임 타입에 따라 접근자 구현을 선택한다"
+        },
+        {
+          "id": "c",
+          "text": "허용 범위의 끝과 바로 바깥을 검사한다"
+        },
+        {
+          "id": "d",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다."
+    },
+    {
+      "id": "csharp-s05-q015",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "C#에서 ‘Take’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "앞에서 지정한 개수까지만 선택한다"
+        },
+        {
+          "id": "b",
+          "text": "JSON 표현에서 타입이 있는 값을 복원한다"
+        },
+        {
+          "id": "c",
+          "text": "기존 연산을 호출자가 요구하는 형식으로 감싼다"
+        },
+        {
+          "id": "d",
+          "text": "런타임 타입에 따라 접근자 구현을 선택한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다."
+    },
+    {
+      "id": "csharp-s05-q016",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "C#에서 ‘멀티캐스트 델리게이트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "런타임 타입에 따라 접근자 구현을 선택한다"
+        },
+        {
+          "id": "b",
+          "text": "시퀀스의 앞부분을 건너뛴다"
+        },
+        {
+          "id": "c",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        },
+        {
+          "id": "d",
+          "text": "누적값과 다음 원소를 결합한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다."
+    },
+    {
+      "id": "csharp-s05-q017",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "C#에서 ‘using’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        },
+        {
+          "id": "b",
+          "text": "복사 없이 연속된 일부 구간의 뷰를 만든다"
+        },
+        {
+          "id": "c",
+          "text": "앞에서 지정한 개수까지만 선택한다"
+        },
+        {
+          "id": "d",
+          "text": "범위를 벗어날 때 Dispose를 호출한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다."
+    },
+    {
+      "id": "csharp-s05-q018",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "C#에서 ‘WhenAll’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSON 표현에서 타입이 있는 값을 복원한다"
+        },
+        {
+          "id": "b",
+          "text": "여러 작업이 모두 끝날 때까지 기다린다"
+        },
+        {
+          "id": "c",
+          "text": "기존 연산을 호출자가 요구하는 형식으로 감싼다"
+        },
+        {
+          "id": "d",
+          "text": "범위를 벗어날 때 Dispose를 호출한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다."
+    },
+    {
+      "id": "csharp-s05-q019",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "C#에서 ‘역직렬화’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "복사 없이 연속된 일부 구간의 뷰를 만든다"
+        },
+        {
+          "id": "b",
+          "text": "타입에 따라 초기 기본값이 결정된다"
+        },
+        {
+          "id": "c",
+          "text": "JSON 표현에서 타입이 있는 값을 복원한다"
+        },
+        {
+          "id": "d",
+          "text": "시퀀스의 앞부분을 건너뛴다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다."
+    },
+    {
+      "id": "csharp-s05-q020",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "C#에서 ‘경계 테스트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        },
+        {
+          "id": "b",
+          "text": "시퀀스의 앞부분을 건너뛴다"
+        },
+        {
+          "id": "c",
+          "text": "허용 범위의 끝과 바로 바깥을 검사한다"
+        },
+        {
+          "id": "d",
+          "text": "누적값과 다음 원소를 결합한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다."
+    },
+    {
+      "id": "csharp-s05-q021",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "C#에서 ‘Span.Slice’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSON 표현에서 타입이 있는 값을 복원한다"
+        },
+        {
+          "id": "b",
+          "text": "복사 없이 연속된 일부 구간의 뷰를 만든다"
+        },
+        {
+          "id": "c",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        },
+        {
+          "id": "d",
+          "text": "앞에서 지정한 개수까지만 선택한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다."
+    },
+    {
+      "id": "csharp-s05-q022",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "C#에서 ‘Aggregate’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "누적값과 다음 원소를 결합한다"
+        },
+        {
+          "id": "b",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        },
+        {
+          "id": "c",
+          "text": "JSON 표현에서 타입이 있는 값을 복원한다"
+        },
+        {
+          "id": "d",
+          "text": "시퀀스의 앞부분을 건너뛴다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다."
+    },
+    {
+      "id": "csharp-s05-q023",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "C#에서 ‘어댑터’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "등록된 여러 메서드를 순서대로 실행한다"
+        },
+        {
+          "id": "b",
+          "text": "여러 작업이 모두 끝날 때까지 기다린다"
+        },
+        {
+          "id": "c",
+          "text": "기존 연산을 호출자가 요구하는 형식으로 감싼다"
+        },
+        {
+          "id": "d",
+          "text": "런타임 타입에 따라 접근자 구현을 선택한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다."
+    },
+    {
+      "id": "csharp-s05-q024",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "C#에서 ‘Skip’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "누적값과 다음 원소를 결합한다"
+        },
+        {
+          "id": "b",
+          "text": "런타임 타입에 따라 접근자 구현을 선택한다"
+        },
+        {
+          "id": "c",
+          "text": "시퀀스의 앞부분을 건너뛴다"
+        },
+        {
+          "id": "d",
+          "text": "타입에 따라 초기 기본값이 결정된다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다."
+    },
+    {
+      "id": "csharp-s05-q025",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 18 → 18, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q026",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 10 → 30, 13 → 39 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q027",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 17 → 8, 20 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q028",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 9 → 20, 12 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q029",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q030",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 8 → 13, 11 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q031",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 15 → 45, 18 → 54 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q032",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q033",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 14 → 12, 17 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q034",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "37"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 6 → 36, 9 → 54 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q035",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 13 → 15, 16 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q036",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 5 → 2, 8 → 5 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q037",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 15 → 15, 18 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q038",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "결과가 21일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 7 → 21, 10 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q039",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "결과가 8일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 14 → 8, 17 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q040",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 6 → 14, 9 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q041",
+      "lessonDays": [
+        64
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 13 → 14, 16 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q042",
+      "lessonDays": [
+        69
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 5 → 10, 8 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q043",
+      "lessonDays": [
+        74
+      ],
+      "prompt": "결과가 36일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 12 → 36, 15 → 45 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q044",
+      "lessonDays": [
+        79
+      ],
+      "prompt": "결과가 5일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 4 → 5, 7 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q045",
+      "lessonDays": [
+        84
+      ],
+      "prompt": "결과가 9일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 11 → 9, 14 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q046",
+      "lessonDays": [
+        89
+      ],
+      "prompt": "결과가 108일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 18 → 108, 21 → 126 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q047",
+      "lessonDays": [
+        94
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 10 → 12, 13 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q048",
+      "lessonDays": [
+        99
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 17 → 14, 20 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q049",
+      "lessonDays": [
+        45
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 15"
+        },
+        {
+          "id": "b",
+          "text": "12 → 16"
+        },
+        {
+          "id": "c",
+          "text": "14 → 17"
+        },
+        {
+          "id": "d",
+          "text": "15 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 12 → 12, 15 → 15 (입력 n → 결과). 올바른 대응은 15 → 15, 13 → 13, 14 → 14, 12 → 12이다."
+    },
+    {
+      "id": "csharp-s05-q050",
+      "lessonDays": [
+        50
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 14"
+        },
+        {
+          "id": "b",
+          "text": "5 → 18"
+        },
+        {
+          "id": "c",
+          "text": "6 → 18"
+        },
+        {
+          "id": "d",
+          "text": "7 → 25"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 4 → 12, 7 → 21 (입력 n → 결과). 올바른 대응은 6 → 18, 4 → 12, 5 → 15, 7 → 21이다."
+    },
+    {
+      "id": "csharp-s05-q051",
+      "lessonDays": [
+        55
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 10"
+        },
+        {
+          "id": "b",
+          "text": "12 → 11"
+        },
+        {
+          "id": "c",
+          "text": "13 → 8"
+        },
+        {
+          "id": "d",
+          "text": "11 → 12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 11 → 8, 14 → 8 (입력 n → 결과). 올바른 대응은 13 → 8, 14 → 8, 12 → 8, 11 → 8이다."
+    },
+    {
+      "id": "csharp-s05-q052",
+      "lessonDays": [
+        60
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 44"
+        },
+        {
+          "id": "b",
+          "text": "18 → 38"
+        },
+        {
+          "id": "c",
+          "text": "19 → 43"
+        },
+        {
+          "id": "d",
+          "text": "21 → 48"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 18 → 38, 21 → 44 (입력 n → 결과). 올바른 대응은 18 → 38, 20 → 42, 19 → 40, 21 → 44이다."
+    },
+    {
+      "id": "csharp-s05-q053",
+      "lessonDays": [
+        65
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 17"
+        },
+        {
+          "id": "b",
+          "text": "11 → 12"
+        },
+        {
+          "id": "c",
+          "text": "10 → 14"
+        },
+        {
+          "id": "d",
+          "text": "13 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 10 → 11, 13 → 14 (입력 n → 결과). 올바른 대응은 11 → 12, 13 → 14, 10 → 11, 12 → 13이다."
+    },
+    {
+      "id": "csharp-s05-q054",
+      "lessonDays": [
+        70
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 26"
+        },
+        {
+          "id": "b",
+          "text": "17 → 22"
+        },
+        {
+          "id": "c",
+          "text": "18 → 26"
+        },
+        {
+          "id": "d",
+          "text": "20 → 29"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 17 → 22, 20 → 25 (입력 n → 결과). 올바른 대응은 17 → 22, 19 → 24, 18 → 23, 20 → 25이다."
+    },
+    {
+      "id": "csharp-s05-q055",
+      "lessonDays": [
+        75
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 36"
+        },
+        {
+          "id": "b",
+          "text": "11 → 36"
+        },
+        {
+          "id": "c",
+          "text": "9 → 29"
+        },
+        {
+          "id": "d",
+          "text": "10 → 34"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 9 → 27, 12 → 36 (입력 n → 결과). 올바른 대응은 12 → 36, 9 → 27, 11 → 33, 10 → 30이다."
+    },
+    {
+      "id": "csharp-s05-q056",
+      "lessonDays": [
+        80
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 19"
+        },
+        {
+          "id": "b",
+          "text": "18 → 15"
+        },
+        {
+          "id": "c",
+          "text": "17 → 17"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 16 → 15, 19 → 15 (입력 n → 결과). 올바른 대응은 18 → 15, 17 → 15, 16 → 15, 19 → 15이다."
+    },
+    {
+      "id": "csharp-s05-q057",
+      "lessonDays": [
+        85
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 10"
+        },
+        {
+          "id": "b",
+          "text": "8 → 10"
+        },
+        {
+          "id": "c",
+          "text": "11 → 9"
+        },
+        {
+          "id": "d",
+          "text": "9 → 10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 8 → 6, 11 → 9 (입력 n → 결과). 올바른 대응은 11 → 9, 10 → 8, 9 → 7, 8 → 6이다."
+    },
+    {
+      "id": "csharp-s05-q058",
+      "lessonDays": [
+        90
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 90"
+        },
+        {
+          "id": "b",
+          "text": "16 → 99"
+        },
+        {
+          "id": "c",
+          "text": "18 → 110"
+        },
+        {
+          "id": "d",
+          "text": "17 → 106"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 15 → 90, 18 → 108 (입력 n → 결과). 올바른 대응은 15 → 90, 18 → 108, 16 → 96, 17 → 102이다."
+    },
+    {
+      "id": "csharp-s05-q059",
+      "lessonDays": [
+        95
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 12"
+        },
+        {
+          "id": "b",
+          "text": "8 → 14"
+        },
+        {
+          "id": "c",
+          "text": "9 → 11"
+        },
+        {
+          "id": "d",
+          "text": "10 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 7 → 9, 10 → 12 (입력 n → 결과). 올바른 대응은 9 → 11, 10 → 12, 7 → 9, 8 → 10이다."
+    },
+    {
+      "id": "csharp-s05-q060",
+      "lessonDays": [
+        100
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 17"
+        },
+        {
+          "id": "b",
+          "text": "15 → 12"
+        },
+        {
+          "id": "c",
+          "text": "16 → 17"
+        },
+        {
+          "id": "d",
+          "text": "14 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 14 → 11, 17 → 14 (입력 n → 결과). 올바른 대응은 15 → 12, 14 → 11, 17 → 14, 16 → 13이다."
+    },
+    {
+      "id": "csharp-s05-q061",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 10"
+        },
+        {
+          "id": "b",
+          "text": "12 → 13"
+        },
+        {
+          "id": "c",
+          "text": "11 → 11"
+        },
+        {
+          "id": "d",
+          "text": "9 → 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 9 → 9, 12 → 12 (입력 n → 결과). 올바른 대응은 12 → 12, 11 → 11, 10 → 10, 9 → 9이다."
+    },
+    {
+      "id": "csharp-s05-q062",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 55"
+        },
+        {
+          "id": "b",
+          "text": "19 → 57"
+        },
+        {
+          "id": "c",
+          "text": "17 → 51"
+        },
+        {
+          "id": "d",
+          "text": "16 → 48"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 16 → 48, 19 → 57 (입력 n → 결과). 올바른 대응은 18 → 54, 19 → 57, 16 → 48, 17 → 51이다."
+    },
+    {
+      "id": "csharp-s05-q063",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 8"
+        },
+        {
+          "id": "b",
+          "text": "10 → 8"
+        },
+        {
+          "id": "c",
+          "text": "8 → 9"
+        },
+        {
+          "id": "d",
+          "text": "9 → 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 8 → 8, 11 → 8 (입력 n → 결과). 올바른 대응은 8 → 8, 10 → 8, 9 → 8, 11 → 8이다."
+    },
+    {
+      "id": "csharp-s05-q064",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 35"
+        },
+        {
+          "id": "b",
+          "text": "18 → 38"
+        },
+        {
+          "id": "c",
+          "text": "17 → 36"
+        },
+        {
+          "id": "d",
+          "text": "15 → 32"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 15 → 32, 18 → 38 (입력 n → 결과). 올바른 대응은 16 → 34, 15 → 32, 17 → 36, 18 → 38이다."
+    },
+    {
+      "id": "csharp-s05-q065",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 12"
+        },
+        {
+          "id": "b",
+          "text": "8 → 9"
+        },
+        {
+          "id": "c",
+          "text": "9 → 10"
+        },
+        {
+          "id": "d",
+          "text": "7 → 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 7 → 8, 10 → 11 (입력 n → 결과). 올바른 대응은 10 → 11, 7 → 8, 9 → 10, 8 → 9이다."
+    },
+    {
+      "id": "csharp-s05-q066",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 22"
+        },
+        {
+          "id": "b",
+          "text": "14 → 19"
+        },
+        {
+          "id": "c",
+          "text": "15 → 21"
+        },
+        {
+          "id": "d",
+          "text": "16 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 14 → 19, 17 → 22 (입력 n → 결과). 올바른 대응은 15 → 20, 16 → 21, 17 → 22, 14 → 19이다."
+    },
+    {
+      "id": "csharp-s05-q067",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 21"
+        },
+        {
+          "id": "b",
+          "text": "8 → 25"
+        },
+        {
+          "id": "c",
+          "text": "9 → 27"
+        },
+        {
+          "id": "d",
+          "text": "6 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 6 → 18, 9 → 27 (입력 n → 결과). 올바른 대응은 8 → 24, 7 → 21, 6 → 18, 9 → 27이다."
+    },
+    {
+      "id": "csharp-s05-q068",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 15"
+        },
+        {
+          "id": "b",
+          "text": "16 → 15"
+        },
+        {
+          "id": "c",
+          "text": "15 → 15"
+        },
+        {
+          "id": "d",
+          "text": "13 → 13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 13 → 13, 16 → 15 (입력 n → 결과). 올바른 대응은 14 → 14, 16 → 15, 13 → 13, 15 → 15이다."
+    },
+    {
+      "id": "csharp-s05-q069",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 5"
+        },
+        {
+          "id": "b",
+          "text": "5 → 4"
+        },
+        {
+          "id": "c",
+          "text": "8 → 6"
+        },
+        {
+          "id": "d",
+          "text": "6 → 4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 5 → 3, 8 → 6 (입력 n → 결과). 올바른 대응은 5 → 3, 6 → 4, 8 → 6, 7 → 5이다."
+    },
+    {
+      "id": "csharp-s05-q070",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 84"
+        },
+        {
+          "id": "b",
+          "text": "15 → 90"
+        },
+        {
+          "id": "c",
+          "text": "12 → 73"
+        },
+        {
+          "id": "d",
+          "text": "13 → 78"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 12 → 72, 15 → 90 (입력 n → 결과). 올바른 대응은 12 → 72, 15 → 90, 14 → 84, 13 → 78이다."
+    },
+    {
+      "id": "csharp-s05-q071",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 6"
+        },
+        {
+          "id": "b",
+          "text": "6 → 9"
+        },
+        {
+          "id": "c",
+          "text": "5 → 7"
+        },
+        {
+          "id": "d",
+          "text": "7 → 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 4 → 6, 7 → 9 (입력 n → 결과). 올바른 대응은 6 → 8, 5 → 7, 7 → 9, 4 → 6이다."
+    },
+    {
+      "id": "csharp-s05-q072",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 10"
+        },
+        {
+          "id": "b",
+          "text": "12 → 9"
+        },
+        {
+          "id": "c",
+          "text": "11 → 9"
+        },
+        {
+          "id": "d",
+          "text": "14 → 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 11 → 8, 14 → 11 (입력 n → 결과). 올바른 대응은 11 → 8, 13 → 10, 12 → 9, 14 → 11이다."
+    },
+    {
+      "id": "csharp-s05-q073",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5, 10"
+        },
+        {
+          "id": "b",
+          "text": "7, 9"
+        },
+        {
+          "id": "c",
+          "text": "6, 8"
+        },
+        {
+          "id": "d",
+          "text": "6, 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 6 → 6, 9 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q074",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38, 49"
+        },
+        {
+          "id": "b",
+          "text": "39, 47"
+        },
+        {
+          "id": "c",
+          "text": "39, 48"
+        },
+        {
+          "id": "d",
+          "text": "40, 48"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 13 → 39, 16 → 48 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q075",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5, 7"
+        },
+        {
+          "id": "b",
+          "text": "5, 8"
+        },
+        {
+          "id": "c",
+          "text": "4, 9"
+        },
+        {
+          "id": "d",
+          "text": "6, 8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 5 → 5, 8 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q076",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26, 32"
+        },
+        {
+          "id": "b",
+          "text": "26, 31"
+        },
+        {
+          "id": "c",
+          "text": "25, 33"
+        },
+        {
+          "id": "d",
+          "text": "27, 32"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 12 → 26, 15 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q077",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5, 8"
+        },
+        {
+          "id": "b",
+          "text": "4, 9"
+        },
+        {
+          "id": "c",
+          "text": "5, 7"
+        },
+        {
+          "id": "d",
+          "text": "6, 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 4 → 5, 7 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q078",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 19"
+        },
+        {
+          "id": "b",
+          "text": "16, 18"
+        },
+        {
+          "id": "c",
+          "text": "15, 20"
+        },
+        {
+          "id": "d",
+          "text": "16, 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 11 → 16, 14 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q079",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "55, 63"
+        },
+        {
+          "id": "b",
+          "text": "53, 64"
+        },
+        {
+          "id": "c",
+          "text": "54, 63"
+        },
+        {
+          "id": "d",
+          "text": "54, 62"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 18 → 54, 21 → 63 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q080",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 13"
+        },
+        {
+          "id": "b",
+          "text": "9, 14"
+        },
+        {
+          "id": "c",
+          "text": "10, 12"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 10 → 10, 13 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q081",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "15, 18"
+        },
+        {
+          "id": "c",
+          "text": "16, 18"
+        },
+        {
+          "id": "d",
+          "text": "14, 19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 17 → 15, 20 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q082",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "54, 72"
+        },
+        {
+          "id": "b",
+          "text": "53, 73"
+        },
+        {
+          "id": "c",
+          "text": "54, 71"
+        },
+        {
+          "id": "d",
+          "text": "55, 72"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 9 → 54, 12 → 72 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q083",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 20"
+        },
+        {
+          "id": "b",
+          "text": "19, 21"
+        },
+        {
+          "id": "c",
+          "text": "18, 21"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q084",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5, 8"
+        },
+        {
+          "id": "b",
+          "text": "4, 9"
+        },
+        {
+          "id": "c",
+          "text": "6, 8"
+        },
+        {
+          "id": "d",
+          "text": "5, 7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 8 → 5, 11 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s05-q085",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 18 → 18, 21 → 21 (입력 n → 결과). 21 − 18 = 3."
+    },
+    {
+      "id": "csharp-s05-q086",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 10 → 30, 13 → 39 (입력 n → 결과). 39 − 30 = 9."
+    },
+    {
+      "id": "csharp-s05-q087",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 17 → 8, 20 → 8 (입력 n → 결과). 8 − 8 = 0."
+    },
+    {
+      "id": "csharp-s05-q088",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 9 → 20, 12 → 26 (입력 n → 결과). 26 − 20 = 6."
+    },
+    {
+      "id": "csharp-s05-q089",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 16 → 17, 19 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "csharp-s05-q090",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 8 → 13, 11 → 16 (입력 n → 결과). 16 − 13 = 3."
+    },
+    {
+      "id": "csharp-s05-q091",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 15 → 45, 18 → 54 (입력 n → 결과). 54 − 45 = 9."
+    },
+    {
+      "id": "csharp-s05-q092",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 7 → 7, 10 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "csharp-s05-q093",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 14 → 12, 17 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "csharp-s05-q094",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 6 → 36, 9 → 54 (입력 n → 결과). 54 − 36 = 18."
+    },
+    {
+      "id": "csharp-s05-q095",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 13 → 15, 16 → 18 (입력 n → 결과). 18 − 15 = 3."
+    },
+    {
+      "id": "csharp-s05-q096",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 5 → 2, 8 → 5 (입력 n → 결과). 5 − 2 = 3."
+    },
+    {
+      "id": "csharp-s05-q097",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "n이 15일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 15 → 15, 18 → 18 (입력 n → 결과). 15 − (14) = 1."
+    },
+    {
+      "id": "csharp-s05-q098",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "n이 7일 때 결과를 23로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 7 → 21, 10 → 30 (입력 n → 결과). 21 − (23) = -2."
+    },
+    {
+      "id": "csharp-s05-q099",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "n이 14일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 14 → 8, 17 → 8 (입력 n → 결과). 8 − (5) = 3."
+    },
+    {
+      "id": "csharp-s05-q100",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "n이 6일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 6 → 14, 9 → 20 (입력 n → 결과). 14 − (18) = -4."
+    }
+  ]
+}

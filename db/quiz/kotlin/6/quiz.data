@@ -1,0 +1,2807 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "kotlin",
+  "stage": 6,
+  "questions": [
+    {
+      "id": "kotlin-s06-q001",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 습관 기록 Android 앱] Kotlin 모듈을 테스트한다. n이 16일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n+1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q002",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 습관 기록 Compose 대시보드] Kotlin 모듈을 테스트한다. 결과가 14일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nvar x=n; x+=3; println(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "var — 선언 후 다른 값을 다시 대입할 수 있다. 11 → 14, 14 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q003",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 습관 기록 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((n+2.7).toInt())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 10"
+        },
+        {
+          "id": "b",
+          "text": "8 → 14"
+        },
+        {
+          "id": "c",
+          "text": "9 → 14"
+        },
+        {
+          "id": "d",
+          "text": "7 → 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "toInt — 실수의 소수 부분을 버려 정수로 바꾼다. 6 → 8, 9 → 11 (입력 n → 결과). 올바른 대응은 7 → 9, 6 → 8, 9 → 11, 8 → 10이다."
+    },
+    {
+      "id": "kotlin-s06-q004",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 습관 기록 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(\"${n}2\")",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 172"
+        },
+        {
+          "id": "b",
+          "text": "18 → 182"
+        },
+        {
+          "id": "c",
+          "text": "19 → 192"
+        },
+        {
+          "id": "d",
+          "text": "16 → 163"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 템플릿 — 문자열 속 표현식을 평가해 삽입한다. 16 → 162, 19 → 192 (입력 n → 결과). 올바른 대응은 16 → 162, 19 → 192, 18 → 182, 17 → 172이다."
+    },
+    {
+      "id": "kotlin-s06-q005",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 습관 기록 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x:Int?=null; println(x?:n+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "13, 18"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "14, 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "엘비스 연산자 — 왼쪽 값이 null이면 대체값을 반환한다. 11 → 14, 14 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q006",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 여행 일정 Android 앱] Kotlin 모듈을 테스트한다. n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(if(n>8)n else 8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "if 식 — 참과 거짓에 대응하는 분기 중 하나의 결과를 쓴다. 6 → 8, 9 → 9 (입력 n → 결과). 9 − 8 = 1."
+    },
+    {
+      "id": "kotlin-s06-q007",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 여행 일정 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 16일 때 결과를 134로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "닫힌 범위 — 시작과 끝 값을 모두 포함한다. 16 → 136, 19 → 190 (입력 n → 결과). 136 − (134) = 2."
+    },
+    {
+      "id": "kotlin-s06-q008",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 여행 일정 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(when(n%2){0->n+2\nelse->n+1})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "when — 일치하는 첫 분기 결과를 사용한다. 11 → 12, 14 → 16 (입력 n → 결과). 12 + 16 = 28."
+    },
+    {
+      "id": "kotlin-s06-q009",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 여행 일정 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 12일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun f(x:Int)=x*3\nprintln(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "39"
+        },
+        {
+          "id": "c",
+          "text": "37"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "식 본문 함수 — 등호 다음 식을 결과로 반환한다. 12 → 36, 15 → 45 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q010",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 여행 일정 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 결과가 3일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n/2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수 나눗셈 — 몫의 소수 부분을 버린다. 7 → 3, 10 → 5 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q011",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 가계부 Android 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval a=mutableListOf(n);a.add(2); println(a.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 25"
+        },
+        {
+          "id": "b",
+          "text": "17 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "19 → 25"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "MutableList — 원소를 추가하거나 삭제할 수 있는 목록이다. 17 → 19, 20 → 22 (입력 n → 결과). 올바른 대응은 18 → 20, 17 → 19, 20 → 22, 19 → 21이다."
+    },
+    {
+      "id": "kotlin-s06-q012",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 가계부 Compose 대시보드] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(setOf(n,n,0).size*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 24"
+        },
+        {
+          "id": "b",
+          "text": "15 → 30"
+        },
+        {
+          "id": "c",
+          "text": "13 → 26"
+        },
+        {
+          "id": "d",
+          "text": "14 → 29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "setOf — 같은 원소를 한 번만 보관한다. 12 → 24, 15 → 30 (입력 n → 결과). 올바른 대응은 14 → 28, 12 → 24, 15 → 30, 13 → 26이다."
+    },
+    {
+      "id": "kotlin-s06-q013",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 가계부 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,1).map{it*2}.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 21"
+        },
+        {
+          "id": "b",
+          "text": "15, 23"
+        },
+        {
+          "id": "c",
+          "text": "16, 22"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map — 각 원소에 변환을 적용한다. 7 → 16, 10 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q014",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 가계부 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).filter{it%2==0}.size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "filter — 조건에 맞는 원소만 남긴다. 17 → 8, 20 → 10 (입력 n → 결과). 10 − 8 = 2."
+    },
+    {
+      "id": "kotlin-s06-q015",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 가계부 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 12일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval (x,y)=n to 4; println(x+y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "구조 분해 — 객체의 구성 요소를 여러 변수에 나눠 받는다. 12 → 16, 15 → 19 (입력 n → 결과). 16 − (11) = 5."
+    },
+    {
+      "id": "kotlin-s06-q016",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 운동 코칭 Android 앱] Kotlin 모듈을 테스트한다. n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun f(x:Int,y:Int=3)=x+y\nprintln(f(x=n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기본 인자 — 생략된 매개변수에 미리 정의한 값을 적용한다. 7 → 10, 10 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "kotlin-s06-q017",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 운동 코칭 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 8일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun Int.twice()=this*2\nprintln(n.twice())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "확장 함수 — 원본 클래스 수정 없이 수신 객체에 함수 호출 문법을 추가한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q018",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 운동 코칭 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 결과가 23일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninfix fun Int.plusK(x:Int)=this+x\nprintln(n plusK 5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중위 호출 — 단일 인자 함수를 점과 괄호 없이 호출한다. 18 → 23, 21 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q019",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 운동 코칭 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun f(g:(Int)->Int)=g(n)\nprintln(f{it*4})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 55"
+        },
+        {
+          "id": "b",
+          "text": "16 → 68"
+        },
+        {
+          "id": "c",
+          "text": "15 → 62"
+        },
+        {
+          "id": "d",
+          "text": "14 → 56"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "고차 함수 — 다른 함수를 인자로 받거나 반환한다. 13 → 52, 16 → 64 (입력 n → 결과). 올바른 대응은 14 → 56, 15 → 60, 13 → 52, 16 → 64이다."
+    },
+    {
+      "id": "kotlin-s06-q020",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 운동 코칭 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,2).fold(1){a,b->a+b})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 12"
+        },
+        {
+          "id": "b",
+          "text": "9 → 12"
+        },
+        {
+          "id": "c",
+          "text": "10 → 13"
+        },
+        {
+          "id": "d",
+          "text": "11 → 14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "fold — 초기값부터 원소를 순회해 결과를 누적한다. 8 → 11, 11 → 14 (입력 n → 결과). 올바른 대응은 8 → 11, 10 → 13, 9 → 12, 11 → 14이다."
+    },
+    {
+      "id": "kotlin-s06-q021",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 독서 기록 Android 앱] Kotlin 모듈을 테스트한다. n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 23"
+        },
+        {
+          "id": "b",
+          "text": "19, 24"
+        },
+        {
+          "id": "c",
+          "text": "21, 23"
+        },
+        {
+          "id": "d",
+          "text": "20, 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 18 → 20, 21 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q022",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 독서 기록 Compose 대시보드] Kotlin 모듈을 테스트한다. n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "kotlin-s06-q023",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 독서 기록 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 8일 때 결과를 8로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 8 → 11, 11 → 14 (입력 n → 결과). 11 − (8) = 3."
+    },
+    {
+      "id": "kotlin-s06-q024",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 독서 기록 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 18 → 19, 21 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "kotlin-s06-q025",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 독서 기록 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 4일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 4 → 12, 7 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q026",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 음식 주문 Android 앱] Kotlin 모듈을 테스트한다. 결과가 56일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 14 → 56, 17 → 68 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q027",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 음식 주문 Compose 대시보드] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 17"
+        },
+        {
+          "id": "b",
+          "text": "12 → 14"
+        },
+        {
+          "id": "c",
+          "text": "10 → 15"
+        },
+        {
+          "id": "d",
+          "text": "9 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 9 → 11, 12 → 14 (입력 n → 결과). 올바른 대응은 12 → 14, 9 → 11, 10 → 12, 11 → 13이다."
+    },
+    {
+      "id": "kotlin-s06-q028",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 음식 주문 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 6"
+        },
+        {
+          "id": "b",
+          "text": "7 → 9"
+        },
+        {
+          "id": "c",
+          "text": "5 → 7"
+        },
+        {
+          "id": "d",
+          "text": "6 → 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 4 → 6, 7 → 9 (입력 n → 결과). 올바른 대응은 6 → 8, 4 → 6, 5 → 7, 7 → 9이다."
+    },
+    {
+      "id": "kotlin-s06-q029",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 음식 주문 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 21"
+        },
+        {
+          "id": "b",
+          "text": "20, 22"
+        },
+        {
+          "id": "c",
+          "text": "18, 23"
+        },
+        {
+          "id": "d",
+          "text": "19, 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 14 → 19, 17 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q030",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 음식 주문 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 9 → 18, 12 → 24 (입력 n → 결과). 24 − 18 = 6."
+    },
+    {
+      "id": "kotlin-s06-q031",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 Android 앱] Kotlin 모듈을 테스트한다. n이 4일 때 결과를 4로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n.let{it+1})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "let — 객체를 인자로 전달하고 블록 결과를 반환한다. 4 → 5, 7 → 8 (입력 n → 결과). 5 − (4) = 1."
+    },
+    {
+      "id": "kotlin-s06-q032",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(with(listOf(n,2)){sum()})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "with — 인자로 받은 객체를 블록의 수신자로 쓴다. 14 → 16, 17 → 19 (입력 n → 결과). 16 + 19 = 35."
+    },
+    {
+      "id": "kotlin-s06-q033",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 15일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(mutableListOf(n).apply{add(3)}.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "apply — 수신 객체를 설정한 뒤 같은 객체를 반환한다. 15 → 18, 18 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q034",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 결과가 24일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x by lazy{n+2}; println(x+x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "by lazy — 첫 접근에서 계산한 결과를 보관한다. 10 → 24, 13 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q035",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nlateinit var x:String;x=\"ab\".repeat(n); println(x.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 13"
+        },
+        {
+          "id": "b",
+          "text": "8 → 16"
+        },
+        {
+          "id": "c",
+          "text": "7 → 18"
+        },
+        {
+          "id": "d",
+          "text": "6 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "lateinit — 널이 아닌 가변 프로퍼티의 초기화를 미룬다. 5 → 10, 8 → 16 (입력 n → 결과). 올바른 대응은 8 → 16, 6 → 12, 5 → 10, 7 → 14이다."
+    },
+    {
+      "id": "kotlin-s06-q036",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 Android 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x=try{\"x\".toInt()}catch(e:NumberFormatException){n+3}; println(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "17 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 21"
+        },
+        {
+          "id": "d",
+          "text": "16 → 19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "try 식 — 정상 블록이나 예외 처리 블록의 결과를 사용한다. 15 → 18, 18 → 21 (입력 n → 결과). 올바른 대응은 17 → 20, 18 → 21, 15 → 18, 16 → 19이다."
+    },
+    {
+      "id": "kotlin-s06-q037",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 Compose 대시보드] Kotlin 모듈을 테스트한다. n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(runCatching{\"x\".toInt()}.getOrDefault(n+4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 16"
+        },
+        {
+          "id": "b",
+          "text": "14, 17"
+        },
+        {
+          "id": "c",
+          "text": "13, 18"
+        },
+        {
+          "id": "d",
+          "text": "15, 17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "getOrDefault — Result 실패 시 지정한 값을 반환한다. 10 → 14, 13 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q038",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(\"a\".repeat(n).byteInputStream().bufferedReader().use{it.readText().length})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "bufferedReader — 버퍼를 통해 문자를 읽는다. 5 → 5, 8 → 8 (입력 n → 결과). 8 − 5 = 3."
+    },
+    {
+      "id": "kotlin-s06-q039",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 15일 때 결과를 13로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval obj=buildJsonObject{put(\"x\",n)}; println(obj.getValue(\"x\").jsonPrimitive.int+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON 객체 — 문자열 키로 속성 값을 표현한다. 15 → 17, 18 → 20 (입력 n → 결과). 17 − (13) = 4."
+    },
+    {
+      "id": "kotlin-s06-q040",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,3).sumOf{it*2})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "60"
+        },
+        {
+          "id": "b",
+          "text": "57"
+        },
+        {
+          "id": "c",
+          "text": "58"
+        },
+        {
+          "id": "d",
+          "text": "63"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sumOf — 각 원소에서 계산한 수를 합한다. 10 → 26, 13 → 32 (입력 n → 결과). 26 + 32 = 58."
+    },
+    {
+      "id": "kotlin-s06-q041",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "[프로젝트: 사진 정리 Android 앱] Kotlin 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval s:String?=null; println(s?.length?:n+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "안전 호출 — 수신자가 null이면 접근을 생략하고 null을 반환한다. 11 → 16, 14 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q042",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "[프로젝트: 사진 정리 Compose 대시보드] Kotlin 모듈을 테스트한다. 결과가 8일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,null,2).mapNotNull{it}.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "mapNotNull — 변환 결과가 null인 원소를 제외한다. 6 → 8, 9 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q043",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "[프로젝트: 사진 정리 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval Int.triple get()=this*3\nprintln(n.triple)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 55"
+        },
+        {
+          "id": "b",
+          "text": "18 → 56"
+        },
+        {
+          "id": "c",
+          "text": "19 → 57"
+        },
+        {
+          "id": "d",
+          "text": "16 → 51"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "확장 프로퍼티 — 기존 타입에 계산된 속성을 추가한다. 16 → 48, 19 → 57 (입력 n → 결과). 올바른 대응은 19 → 57, 18 → 54, 16 → 48, 17 → 51이다."
+    },
+    {
+      "id": "kotlin-s06-q044",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "[프로젝트: 사진 정리 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(buildList<Int>{add(n));add(4)}.sum()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 15"
+        },
+        {
+          "id": "b",
+          "text": "14 → 18"
+        },
+        {
+          "id": "c",
+          "text": "12 → 16"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "buildList — 빌더 블록 안에서 목록을 구성한다. 11 → 15, 14 → 18 (입력 n → 결과). 올바른 대응은 13 → 17, 11 → 15, 12 → 16, 14 → 18이다."
+    },
+    {
+      "id": "kotlin-s06-q045",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "[프로젝트: 사진 정리 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(coroutineScope{async{n*2}.await()})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 18"
+        },
+        {
+          "id": "b",
+          "text": "13, 18"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "11, 19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "async — 기다려서 결과를 받을 수 있는 자식 코루틴을 시작한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q046",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "[프로젝트: 채팅 Android 앱] Kotlin 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).asFlow().take(9).count())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Flow.take — 지정 개수까지 방출값을 수집한다. 16 → 9, 19 → 9 (입력 n → 결과). 9 − 9 = 0."
+    },
+    {
+      "id": "kotlin-s06-q047",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "[프로젝트: 채팅 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 11일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval ch=Channel<Int>(1);ch.send(n); println(ch.receive()+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Channel — 코루틴 사이에 값을 송수신한다. 11 → 13, 14 → 16 (입력 n → 결과). 13 − (11) = 2."
+    },
+    {
+      "id": "kotlin-s06-q048",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "[프로젝트: 채팅 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(Json.decodeFromString<Int>(\"3\")*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "44"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "47"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Json.decodeFromString — JSON 문자열을 지정한 타입으로 복원한다. 6 → 18, 9 → 27 (입력 n → 결과). 18 + 27 = 45."
+    },
+    {
+      "id": "kotlin-s06-q049",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "[프로젝트: 채팅 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n.coerceIn(5,12))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 테스트 — 입력 허용 범위 양끝의 동작을 검증한다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q050",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "[프로젝트: 채팅 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 결과가 15일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).asSequence().drop(2).count())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Sequence — 중간 변환을 지연 평가한다. 17 → 15, 20 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q051",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "[프로젝트: 학습 퀴즈 Android 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class Ui(val x:Int)\nval old=Ui(n);val next=Ui(old.x+1); println(old.x+next.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 29"
+        },
+        {
+          "id": "b",
+          "text": "13 → 29"
+        },
+        {
+          "id": "c",
+          "text": "15 → 31"
+        },
+        {
+          "id": "d",
+          "text": "14 → 32"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "불변 UI 상태 — 기존 화면 상태를 바꾸지 않고 새 값으로 교체한다. 12 → 25, 15 → 31 (입력 n → 결과). 올바른 대응은 15 → 31, 13 → 27, 14 → 29, 12 → 25이다."
+    },
+    {
+      "id": "kotlin-s06-q052",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "[프로젝트: 학습 퀴즈 Compose 대시보드] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x=mutableStateOf(n);x.value+=3; println(x.value)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 13"
+        },
+        {
+          "id": "b",
+          "text": "10 → 13"
+        },
+        {
+          "id": "c",
+          "text": "7 → 10"
+        },
+        {
+          "id": "d",
+          "text": "8 → 11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "mutableStateOf — Compose에서 변경을 관찰할 수 있는 상태를 만든다. 7 → 10, 10 → 13 (입력 n → 결과). 올바른 대응은 9 → 12, 10 → 13, 7 → 10, 8 → 11이다."
+    },
+    {
+      "id": "kotlin-s06-q053",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "[프로젝트: 학습 퀴즈 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n+1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "println — 값을 출력하고 줄을 바꾼다. 5 → 6, 8 → 9 (입력 n → 결과). 9 − 6 = 3."
+    },
+    {
+      "id": "kotlin-s06-q054",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "[프로젝트: 학습 퀴즈 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 15일 때 결과를 20로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nvar x=n; x+=3; println(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "var — 선언 후 다른 값을 다시 대입할 수 있다. 15 → 18, 18 → 21 (입력 n → 결과). 18 − (20) = -2."
+    },
+    {
+      "id": "kotlin-s06-q055",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "[프로젝트: 학습 퀴즈 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((n+2.7).toInt())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "26"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "toInt — 실수의 소수 부분을 버려 정수로 바꾼다. 10 → 12, 13 → 15 (입력 n → 결과). 12 + 15 = 27."
+    },
+    {
+      "id": "kotlin-s06-q056",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "[프로젝트: 매장 관리 Android 앱] Kotlin 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(\"${n}2\")",
+      "choices": [
+        {
+          "id": "a",
+          "text": "112"
+        },
+        {
+          "id": "b",
+          "text": "115"
+        },
+        {
+          "id": "c",
+          "text": "113"
+        },
+        {
+          "id": "d",
+          "text": "117"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 템플릿 — 문자열 속 표현식을 평가해 삽입한다. 11 → 112, 14 → 142 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q057",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "[프로젝트: 매장 관리 Compose 대시보드] Kotlin 모듈을 테스트한다. 결과가 9일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x:Int?=null; println(x?:n+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "엘비스 연산자 — 왼쪽 값이 null이면 대체값을 반환한다. 6 → 9, 9 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q058",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "[프로젝트: 매장 관리 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(if(n>8)n else 8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 19"
+        },
+        {
+          "id": "b",
+          "text": "17 → 21"
+        },
+        {
+          "id": "c",
+          "text": "16 → 19"
+        },
+        {
+          "id": "d",
+          "text": "18 → 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "if 식 — 참과 거짓에 대응하는 분기 중 하나의 결과를 쓴다. 16 → 16, 19 → 19 (입력 n → 결과). 올바른 대응은 19 → 19, 18 → 18, 16 → 16, 17 → 17이다."
+    },
+    {
+      "id": "kotlin-s06-q059",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "[프로젝트: 매장 관리 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 78"
+        },
+        {
+          "id": "b",
+          "text": "11 → 66"
+        },
+        {
+          "id": "c",
+          "text": "13 → 91"
+        },
+        {
+          "id": "d",
+          "text": "14 → 106"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "닫힌 범위 — 시작과 끝 값을 모두 포함한다. 11 → 66, 14 → 105 (입력 n → 결과). 올바른 대응은 14 → 105, 12 → 78, 13 → 91, 11 → 66이다."
+    },
+    {
+      "id": "kotlin-s06-q060",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "[프로젝트: 매장 관리 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(when(n%2){0->n+2\nelse->n+1})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 11"
+        },
+        {
+          "id": "b",
+          "text": "8, 10"
+        },
+        {
+          "id": "c",
+          "text": "9, 10"
+        },
+        {
+          "id": "d",
+          "text": "8, 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "when — 일치하는 첫 분기 결과를 사용한다. 6 → 8, 9 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q061",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 습관 기록 Android 앱] Kotlin 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun f(x:Int)=x*3\nprintln(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "식 본문 함수 — 등호 다음 식을 결과로 반환한다. 16 → 48, 19 → 57 (입력 n → 결과). 57 − 48 = 9."
+    },
+    {
+      "id": "kotlin-s06-q062",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 습관 기록 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 11일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n/2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수 나눗셈 — 몫의 소수 부분을 버린다. 11 → 5, 14 → 7 (입력 n → 결과). 5 − (10) = -5."
+    },
+    {
+      "id": "kotlin-s06-q063",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 습관 기록 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval a=mutableListOf(n);a.add(2); println(a.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "MutableList — 원소를 추가하거나 삭제할 수 있는 목록이다. 6 → 8, 9 → 11 (입력 n → 결과). 8 + 11 = 19."
+    },
+    {
+      "id": "kotlin-s06-q064",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 습관 기록 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(setOf(n,n,0).size*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "setOf — 같은 원소를 한 번만 보관한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q065",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 습관 기록 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 결과가 36일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,1).map{it*2}.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map — 각 원소에 변환을 적용한다. 17 → 36, 20 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q066",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 여행 일정 Android 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).filter{it%2==0}.size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 10"
+        },
+        {
+          "id": "b",
+          "text": "14 → 9"
+        },
+        {
+          "id": "c",
+          "text": "12 → 6"
+        },
+        {
+          "id": "d",
+          "text": "13 → 10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "filter — 조건에 맞는 원소만 남긴다. 12 → 6, 15 → 7 (입력 n → 결과). 올바른 대응은 12 → 6, 14 → 7, 15 → 7, 13 → 6이다."
+    },
+    {
+      "id": "kotlin-s06-q067",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 여행 일정 Compose 대시보드] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval (x,y)=n to 4; println(x+y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 12"
+        },
+        {
+          "id": "b",
+          "text": "7 → 12"
+        },
+        {
+          "id": "c",
+          "text": "9 → 13"
+        },
+        {
+          "id": "d",
+          "text": "10 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "구조 분해 — 객체의 구성 요소를 여러 변수에 나눠 받는다. 7 → 11, 10 → 14 (입력 n → 결과). 올바른 대응은 7 → 11, 9 → 13, 8 → 12, 10 → 14이다."
+    },
+    {
+      "id": "kotlin-s06-q068",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 여행 일정 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun f(x:Int,y:Int=3)=x+y\nprintln(f(x=n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21, 23"
+        },
+        {
+          "id": "b",
+          "text": "20, 22"
+        },
+        {
+          "id": "c",
+          "text": "19, 24"
+        },
+        {
+          "id": "d",
+          "text": "20, 23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기본 인자 — 생략된 매개변수에 미리 정의한 값을 적용한다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q069",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 여행 일정 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun Int.twice()=this*2\nprintln(n.twice())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "확장 함수 — 원본 클래스 수정 없이 수신 객체에 함수 호출 문법을 추가한다. 12 → 24, 15 → 30 (입력 n → 결과). 30 − 24 = 6."
+    },
+    {
+      "id": "kotlin-s06-q070",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 여행 일정 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 7일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninfix fun Int.plusK(x:Int)=this+x\nprintln(n plusK 5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중위 호출 — 단일 인자 함수를 점과 괄호 없이 호출한다. 7 → 12, 10 → 15 (입력 n → 결과). 12 − (15) = -3."
+    },
+    {
+      "id": "kotlin-s06-q071",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 가계부 Android 앱] Kotlin 모듈을 테스트한다. n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nfun f(g:(Int)->Int)=g(n)\nprintln(f{it*4})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "153"
+        },
+        {
+          "id": "b",
+          "text": "151"
+        },
+        {
+          "id": "c",
+          "text": "148"
+        },
+        {
+          "id": "d",
+          "text": "150"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "고차 함수 — 다른 함수를 인자로 받거나 반환한다. 17 → 68, 20 → 80 (입력 n → 결과). 68 + 80 = 148."
+    },
+    {
+      "id": "kotlin-s06-q072",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 가계부 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 18일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,2).fold(1){a,b->a+b})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "fold — 초기값부터 원소를 순회해 결과를 누적한다. 18 → 21, 21 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q073",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 가계부 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 결과가 15일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 13 → 15, 16 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q074",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 가계부 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 23"
+        },
+        {
+          "id": "b",
+          "text": "8 → 20"
+        },
+        {
+          "id": "c",
+          "text": "9 → 18"
+        },
+        {
+          "id": "d",
+          "text": "11 → 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 8 → 16, 11 → 22 (입력 n → 결과). 올바른 대응은 9 → 18, 11 → 22, 10 → 20, 8 → 16이다."
+    },
+    {
+      "id": "kotlin-s06-q075",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 가계부 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 24"
+        },
+        {
+          "id": "b",
+          "text": "20 → 23"
+        },
+        {
+          "id": "c",
+          "text": "18 → 22"
+        },
+        {
+          "id": "d",
+          "text": "19 → 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 18 → 21, 21 → 24 (입력 n → 결과). 올바른 대응은 18 → 21, 20 → 23, 19 → 22, 21 → 24이다."
+    },
+    {
+      "id": "kotlin-s06-q076",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 운동 코칭 Android 앱] Kotlin 모듈을 테스트한다. n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 17"
+        },
+        {
+          "id": "b",
+          "text": "13, 18"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "15, 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 13 → 14, 16 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q077",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 운동 코칭 Compose 대시보드] Kotlin 모듈을 테스트한다. n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 8 → 24, 11 → 33 (입력 n → 결과). 33 − 24 = 9."
+    },
+    {
+      "id": "kotlin-s06-q078",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 운동 코칭 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 18일 때 결과를 73로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 18 → 72, 21 → 84 (입력 n → 결과). 72 − (73) = -1."
+    },
+    {
+      "id": "kotlin-s06-q079",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 운동 코칭 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 13 → 15, 16 → 18 (입력 n → 결과). 15 + 18 = 33."
+    },
+    {
+      "id": "kotlin-s06-q080",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 운동 코칭 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 14일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q081",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 독서 기록 Android 앱] Kotlin 모듈을 테스트한다. 결과가 14일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 9 → 14, 12 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q082",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 독서 기록 Compose 대시보드] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 16"
+        },
+        {
+          "id": "b",
+          "text": "4 → 11"
+        },
+        {
+          "id": "c",
+          "text": "5 → 10"
+        },
+        {
+          "id": "d",
+          "text": "6 → 16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 5 → 10, 7 → 14, 4 → 8, 6 → 12이다."
+    },
+    {
+      "id": "kotlin-s06-q083",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 독서 기록 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(n.let{it+1})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 18"
+        },
+        {
+          "id": "b",
+          "text": "14 → 15"
+        },
+        {
+          "id": "c",
+          "text": "15 → 16"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "let — 객체를 인자로 전달하고 블록 결과를 반환한다. 14 → 15, 17 → 18 (입력 n → 결과). 올바른 대응은 16 → 17, 17 → 18, 14 → 15, 15 → 16이다."
+    },
+    {
+      "id": "kotlin-s06-q084",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 독서 기록 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(with(listOf(n,2)){sum()})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 14"
+        },
+        {
+          "id": "b",
+          "text": "11, 13"
+        },
+        {
+          "id": "c",
+          "text": "10, 15"
+        },
+        {
+          "id": "d",
+          "text": "11, 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "with — 인자로 받은 객체를 블록의 수신자로 쓴다. 9 → 11, 12 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q085",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 독서 기록 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(mutableListOf(n).apply{add(3)}.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "apply — 수신 객체를 설정한 뒤 같은 객체를 반환한다. 4 → 7, 7 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "kotlin-s06-q086",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 음식 주문 Android 앱] Kotlin 모듈을 테스트한다. n이 14일 때 결과를 36로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x by lazy{n+2}; println(x+x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "by lazy — 첫 접근에서 계산한 결과를 보관한다. 14 → 32, 17 → 38 (입력 n → 결과). 32 − (36) = -4."
+    },
+    {
+      "id": "kotlin-s06-q087",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 음식 주문 Compose 대시보드] Kotlin 모듈을 테스트한다. n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nlateinit var x:String;x=\"ab\".repeat(n); println(x.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "47"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "lateinit — 널이 아닌 가변 프로퍼티의 초기화를 미룬다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "kotlin-s06-q088",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 음식 주문 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n이 10일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval x=try{\"x\".toInt()}catch(e:NumberFormatException){n+3}; println(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "try 식 — 정상 블록이나 예외 처리 블록의 결과를 사용한다. 10 → 13, 13 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q089",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 음식 주문 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 결과가 9일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(runCatching{\"x\".toInt()}.getOrDefault(n+4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "getOrDefault — Result 실패 시 지정한 값을 반환한다. 5 → 9, 8 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q090",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 음식 주문 운영 태블릿 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(\"a\".repeat(n).byteInputStream().bufferedReader().use{it.readText().length})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 17"
+        },
+        {
+          "id": "b",
+          "text": "15 → 18"
+        },
+        {
+          "id": "c",
+          "text": "16 → 20"
+        },
+        {
+          "id": "d",
+          "text": "18 → 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "bufferedReader — 버퍼를 통해 문자를 읽는다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 17 → 17, 18 → 18, 15 → 15, 16 → 16이다."
+    },
+    {
+      "id": "kotlin-s06-q091",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 Android 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval obj=buildJsonObject{put(\"x\",n)}; println(obj.getValue(\"x\").jsonPrimitive.int+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 15"
+        },
+        {
+          "id": "b",
+          "text": "12 → 14"
+        },
+        {
+          "id": "c",
+          "text": "11 → 14"
+        },
+        {
+          "id": "d",
+          "text": "10 → 12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON 객체 — 문자열 키로 속성 값을 표현한다. 10 → 12, 13 → 15 (입력 n → 결과). 올바른 대응은 11 → 13, 10 → 12, 13 → 15, 12 → 14이다."
+    },
+    {
+      "id": "kotlin-s06-q092",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 Compose 대시보드] Kotlin 모듈을 테스트한다. n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,3).sumOf{it*2})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 23"
+        },
+        {
+          "id": "b",
+          "text": "16, 21"
+        },
+        {
+          "id": "c",
+          "text": "17, 22"
+        },
+        {
+          "id": "d",
+          "text": "16, 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sumOf — 각 원소에서 계산한 수를 합한다. 5 → 16, 8 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q093",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 오프라인 우선 앱] Kotlin 모듈을 테스트한다. n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval s:String?=null; println(s?.length?:n+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "안전 호출 — 수신자가 null이면 접근을 생략하고 null을 반환한다. 15 → 20, 18 → 23 (입력 n → 결과). 23 − 20 = 3."
+    },
+    {
+      "id": "kotlin-s06-q094",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. n이 10일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(listOf(n,null,2).mapNotNull{it}.sum())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "mapNotNull — 변환 결과가 null인 원소를 제외한다. 10 → 12, 13 → 15 (입력 n → 결과). 12 − (14) = -2."
+    },
+    {
+      "id": "kotlin-s06-q095",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 위치 기반 알림 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval Int.triple get()=this*3\nprintln(n.triple)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "38"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "39"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "확장 프로퍼티 — 기존 타입에 계산된 속성을 추가한다. 5 → 15, 8 → 24 (입력 n → 결과). 15 + 24 = 39."
+    },
+    {
+      "id": "kotlin-s06-q096",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 Android 앱] Kotlin 모듈을 테스트한다. n이 6일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(buildList<Int>{add(n));add(4)}.sum()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "buildList — 빌더 블록 안에서 목록을 구성한다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q097",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 Compose 대시보드] Kotlin 모듈을 테스트한다. 결과가 32일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(coroutineScope{async{n*2}.await()})",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "async — 기다려서 결과를 받을 수 있는 자식 코루틴을 시작한다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s06-q098",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 오프라인 우선 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln((1..n).asFlow().take(9).count())",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 13"
+        },
+        {
+          "id": "b",
+          "text": "13 → 11"
+        },
+        {
+          "id": "c",
+          "text": "11 → 12"
+        },
+        {
+          "id": "d",
+          "text": "14 → 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Flow.take — 지정 개수까지 방출값을 수집한다. 11 → 9, 14 → 9 (입력 n → 결과). 올바른 대응은 14 → 9, 13 → 9, 11 → 9, 12 → 9이다."
+    },
+    {
+      "id": "kotlin-s06-q099",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 백그라운드 동기화 앱] Kotlin 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nval ch=Channel<Int>(1);ch.send(n); println(ch.receive()+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 10"
+        },
+        {
+          "id": "b",
+          "text": "7 → 9"
+        },
+        {
+          "id": "c",
+          "text": "6 → 9"
+        },
+        {
+          "id": "d",
+          "text": "9 → 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Channel — 코루틴 사이에 값을 송수신한다. 6 → 8, 9 → 11 (입력 n → 결과). 올바른 대응은 6 → 8, 8 → 10, 9 → 11, 7 → 9이다."
+    },
+    {
+      "id": "kotlin-s06-q100",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 오프라인 메모 운영 태블릿 앱] Kotlin 모듈을 테스트한다. n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nprintln(Json.decodeFromString<Int>(\"3\")*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48, 56"
+        },
+        {
+          "id": "b",
+          "text": "49, 57"
+        },
+        {
+          "id": "c",
+          "text": "48, 57"
+        },
+        {
+          "id": "d",
+          "text": "47, 58"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Json.decodeFromString — JSON 문자열을 지정한 타입으로 복원한다. 16 → 48, 19 → 57 (입력 n → 결과)."
+    }
+  ]
+}

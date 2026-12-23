@@ -1,0 +1,2783 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "java",
+  "stage": 5,
+  "questions": [
+    {
+      "id": "java-s05-q001",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 속성값을 중심으로 동등성을 판단한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "thenApply"
+        },
+        {
+          "id": "b",
+          "text": "테스트 픽스처"
+        },
+        {
+          "id": "c",
+          "text": "상한 와일드카드"
+        },
+        {
+          "id": "d",
+          "text": "값 객체"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다."
+    },
+    {
+      "id": "java-s05-q002",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 특정 타입과 그 하위 타입을 읽기 대상으로 받는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "상한 와일드카드"
+        },
+        {
+          "id": "b",
+          "text": "테스트 픽스처"
+        },
+        {
+          "id": "c",
+          "text": "전략 패턴"
+        },
+        {
+          "id": "d",
+          "text": "값 객체"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다."
+    },
+    {
+      "id": "java-s05-q003",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 같은 키에 다시 저장하면 값이 교체된다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "해시 맵 키"
+        },
+        {
+          "id": "b",
+          "text": "상한 와일드카드"
+        },
+        {
+          "id": "c",
+          "text": "페이지 오프셋"
+        },
+        {
+          "id": "d",
+          "text": "try-with-resources"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다."
+    },
+    {
+      "id": "java-s05-q004",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 정수 스트림의 모든 값을 더한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "값 객체"
+        },
+        {
+          "id": "b",
+          "text": "thenApply"
+        },
+        {
+          "id": "c",
+          "text": "상한 와일드카드"
+        },
+        {
+          "id": "d",
+          "text": "IntStream.sum"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다."
+    },
+    {
+      "id": "java-s05-q005",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 블록 종료 시 자원을 자동으로 닫는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "IntStream.sum"
+        },
+        {
+          "id": "b",
+          "text": "try-with-resources"
+        },
+        {
+          "id": "c",
+          "text": "해시 맵 키"
+        },
+        {
+          "id": "d",
+          "text": "값 객체"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다."
+    },
+    {
+      "id": "java-s05-q006",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 문자 디코딩 없이 바이트 단위로 읽는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "값 객체"
+        },
+        {
+          "id": "b",
+          "text": "바이트 스트림"
+        },
+        {
+          "id": "c",
+          "text": "해시 맵 키"
+        },
+        {
+          "id": "d",
+          "text": "페이지 오프셋"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다."
+    },
+    {
+      "id": "java-s05-q007",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 정수의 원자적 갱신을 제공한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "try-with-resources"
+        },
+        {
+          "id": "b",
+          "text": "상한 와일드카드"
+        },
+        {
+          "id": "c",
+          "text": "AtomicInteger"
+        },
+        {
+          "id": "d",
+          "text": "테스트 픽스처"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다."
+    },
+    {
+      "id": "java-s05-q008",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 완료된 결과에 변환 함수를 적용한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "thenApply"
+        },
+        {
+          "id": "b",
+          "text": "바이트 스트림"
+        },
+        {
+          "id": "c",
+          "text": "IntStream.sum"
+        },
+        {
+          "id": "d",
+          "text": "전략 패턴"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다."
+    },
+    {
+      "id": "java-s05-q009",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 테스트마다 동일한 초기 조건을 제공한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "상한 와일드카드"
+        },
+        {
+          "id": "b",
+          "text": "테스트 픽스처"
+        },
+        {
+          "id": "c",
+          "text": "값 객체"
+        },
+        {
+          "id": "d",
+          "text": "배열 복사"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다."
+    },
+    {
+      "id": "java-s05-q010",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 새 배열을 만들고 원소를 복사한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "배열 복사"
+        },
+        {
+          "id": "b",
+          "text": "thenApply"
+        },
+        {
+          "id": "c",
+          "text": "AtomicInteger"
+        },
+        {
+          "id": "d",
+          "text": "try-with-resources"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다."
+    },
+    {
+      "id": "java-s05-q011",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 알고리즘을 별도 객체로 교체할 수 있게 한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "thenApply"
+        },
+        {
+          "id": "b",
+          "text": "값 객체"
+        },
+        {
+          "id": "c",
+          "text": "전략 패턴"
+        },
+        {
+          "id": "d",
+          "text": "페이지 오프셋"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다."
+    },
+    {
+      "id": "java-s05-q012",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 앞 페이지에서 건너뛸 항목 수다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "페이지 오프셋"
+        },
+        {
+          "id": "b",
+          "text": "값 객체"
+        },
+        {
+          "id": "c",
+          "text": "테스트 픽스처"
+        },
+        {
+          "id": "d",
+          "text": "바이트 스트림"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다."
+    },
+    {
+      "id": "java-s05-q013",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "Java에서 ‘값 객체’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "정수 스트림의 모든 값을 더한다"
+        },
+        {
+          "id": "b",
+          "text": "속성값을 중심으로 동등성을 판단한다"
+        },
+        {
+          "id": "c",
+          "text": "새 배열을 만들고 원소를 복사한다"
+        },
+        {
+          "id": "d",
+          "text": "알고리즘을 별도 객체로 교체할 수 있게 한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다."
+    },
+    {
+      "id": "java-s05-q014",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "Java에서 ‘상한 와일드카드’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "블록 종료 시 자원을 자동으로 닫는다"
+        },
+        {
+          "id": "b",
+          "text": "알고리즘을 별도 객체로 교체할 수 있게 한다"
+        },
+        {
+          "id": "c",
+          "text": "새 배열을 만들고 원소를 복사한다"
+        },
+        {
+          "id": "d",
+          "text": "특정 타입과 그 하위 타입을 읽기 대상으로 받는다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다."
+    },
+    {
+      "id": "java-s05-q015",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "Java에서 ‘해시 맵 키’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "같은 키에 다시 저장하면 값이 교체된다"
+        },
+        {
+          "id": "b",
+          "text": "정수의 원자적 갱신을 제공한다"
+        },
+        {
+          "id": "c",
+          "text": "완료된 결과에 변환 함수를 적용한다"
+        },
+        {
+          "id": "d",
+          "text": "블록 종료 시 자원을 자동으로 닫는다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다."
+    },
+    {
+      "id": "java-s05-q016",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "Java에서 ‘IntStream.sum’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "같은 키에 다시 저장하면 값이 교체된다"
+        },
+        {
+          "id": "b",
+          "text": "속성값을 중심으로 동등성을 판단한다"
+        },
+        {
+          "id": "c",
+          "text": "정수 스트림의 모든 값을 더한다"
+        },
+        {
+          "id": "d",
+          "text": "문자 디코딩 없이 바이트 단위로 읽는다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다."
+    },
+    {
+      "id": "java-s05-q017",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "Java에서 ‘try-with-resources’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "완료된 결과에 변환 함수를 적용한다"
+        },
+        {
+          "id": "b",
+          "text": "블록 종료 시 자원을 자동으로 닫는다"
+        },
+        {
+          "id": "c",
+          "text": "속성값을 중심으로 동등성을 판단한다"
+        },
+        {
+          "id": "d",
+          "text": "같은 키에 다시 저장하면 값이 교체된다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다."
+    },
+    {
+      "id": "java-s05-q018",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "Java에서 ‘바이트 스트림’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "특정 타입과 그 하위 타입을 읽기 대상으로 받는다"
+        },
+        {
+          "id": "b",
+          "text": "테스트마다 동일한 초기 조건을 제공한다"
+        },
+        {
+          "id": "c",
+          "text": "문자 디코딩 없이 바이트 단위로 읽는다"
+        },
+        {
+          "id": "d",
+          "text": "새 배열을 만들고 원소를 복사한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다."
+    },
+    {
+      "id": "java-s05-q019",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "Java에서 ‘AtomicInteger’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "테스트마다 동일한 초기 조건을 제공한다"
+        },
+        {
+          "id": "b",
+          "text": "완료된 결과에 변환 함수를 적용한다"
+        },
+        {
+          "id": "c",
+          "text": "앞 페이지에서 건너뛸 항목 수다"
+        },
+        {
+          "id": "d",
+          "text": "정수의 원자적 갱신을 제공한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다."
+    },
+    {
+      "id": "java-s05-q020",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "Java에서 ‘thenApply’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "완료된 결과에 변환 함수를 적용한다"
+        },
+        {
+          "id": "b",
+          "text": "특정 타입과 그 하위 타입을 읽기 대상으로 받는다"
+        },
+        {
+          "id": "c",
+          "text": "같은 키에 다시 저장하면 값이 교체된다"
+        },
+        {
+          "id": "d",
+          "text": "정수 스트림의 모든 값을 더한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다."
+    },
+    {
+      "id": "java-s05-q021",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "Java에서 ‘테스트 픽스처’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "테스트마다 동일한 초기 조건을 제공한다"
+        },
+        {
+          "id": "b",
+          "text": "정수의 원자적 갱신을 제공한다"
+        },
+        {
+          "id": "c",
+          "text": "새 배열을 만들고 원소를 복사한다"
+        },
+        {
+          "id": "d",
+          "text": "앞 페이지에서 건너뛸 항목 수다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다."
+    },
+    {
+      "id": "java-s05-q022",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "Java에서 ‘배열 복사’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "특정 타입과 그 하위 타입을 읽기 대상으로 받는다"
+        },
+        {
+          "id": "b",
+          "text": "같은 키에 다시 저장하면 값이 교체된다"
+        },
+        {
+          "id": "c",
+          "text": "알고리즘을 별도 객체로 교체할 수 있게 한다"
+        },
+        {
+          "id": "d",
+          "text": "새 배열을 만들고 원소를 복사한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다."
+    },
+    {
+      "id": "java-s05-q023",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "Java에서 ‘전략 패턴’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "특정 타입과 그 하위 타입을 읽기 대상으로 받는다"
+        },
+        {
+          "id": "b",
+          "text": "알고리즘을 별도 객체로 교체할 수 있게 한다"
+        },
+        {
+          "id": "c",
+          "text": "정수의 원자적 갱신을 제공한다"
+        },
+        {
+          "id": "d",
+          "text": "정수 스트림의 모든 값을 더한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다."
+    },
+    {
+      "id": "java-s05-q024",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "Java에서 ‘페이지 오프셋’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "완료된 결과에 변환 함수를 적용한다"
+        },
+        {
+          "id": "b",
+          "text": "앞 페이지에서 건너뛸 항목 수다"
+        },
+        {
+          "id": "c",
+          "text": "새 배열을 만들고 원소를 복사한다"
+        },
+        {
+          "id": "d",
+          "text": "특정 타입과 그 하위 타입을 읽기 대상으로 받는다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다."
+    },
+    {
+      "id": "java-s05-q025",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q026",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 10 → 20, 13 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q027",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q028",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "38"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "39"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 9 → 36, 12 → 66 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q029",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\ntry(var r=new StringReader(\"ab\".repeat(n))){System.out.println(r.skip(1000));}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q030",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar r=new ByteArrayInputStream(new byte[n]); r.read(); System.out.println(r.available());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다. 8 → 7, 11 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q031",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(new AtomicInteger(n).addAndGet(4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q032",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(CompletableFuture.completedFuture(n).thenApply(x->x*3).join());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다. 7 → 21, 10 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q033",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar fixture=new ArrayList<>(Collections.nCopies(n,0)); fixture.clear(); System.out.println(fixture.size()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다. 14 → 14, 17 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q034",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Arrays.copyOf(new int[n],n+5).length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다. 6 → 11, 9 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q035",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nIntUnaryOperator price=x->x*4; System.out.println(price.applyAsInt(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "53"
+        },
+        {
+          "id": "b",
+          "text": "55"
+        },
+        {
+          "id": "c",
+          "text": "52"
+        },
+        {
+          "id": "d",
+          "text": "57"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다. 13 → 52, 16 → 64 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q036",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint page=n,size=10; System.out.println((page-1)*size);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "39"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "43"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다. 5 → 40, 8 → 70 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q037",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 15 → 16, 18 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q038",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q039",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 14 → 17, 17 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q040",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 6 → 15, 9 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q041",
+      "lessonDays": [
+        64
+      ],
+      "prompt": "결과가 26일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\ntry(var r=new StringReader(\"ab\".repeat(n))){System.out.println(r.skip(1000));}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다. 13 → 26, 16 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q042",
+      "lessonDays": [
+        69
+      ],
+      "prompt": "결과가 4일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar r=new ByteArrayInputStream(new byte[n]); r.read(); System.out.println(r.available());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다. 5 → 4, 8 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q043",
+      "lessonDays": [
+        74
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(new AtomicInteger(n).addAndGet(4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다. 12 → 16, 15 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q044",
+      "lessonDays": [
+        79
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(CompletableFuture.completedFuture(n).thenApply(x->x*3).join());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다. 4 → 12, 7 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q045",
+      "lessonDays": [
+        84
+      ],
+      "prompt": "결과가 11일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar fixture=new ArrayList<>(Collections.nCopies(n,0)); fixture.clear(); System.out.println(fixture.size()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다. 11 → 11, 14 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q046",
+      "lessonDays": [
+        89
+      ],
+      "prompt": "결과가 23일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Arrays.copyOf(new int[n],n+5).length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다. 18 → 23, 21 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q047",
+      "lessonDays": [
+        94
+      ],
+      "prompt": "결과가 40일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nIntUnaryOperator price=x->x*4; System.out.println(price.applyAsInt(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다. 10 → 40, 13 → 52 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q048",
+      "lessonDays": [
+        99
+      ],
+      "prompt": "결과가 160일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint page=n,size=10; System.out.println((page-1)*size);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다. 17 → 160, 20 → 190 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q049",
+      "lessonDays": [
+        45
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 17"
+        },
+        {
+          "id": "b",
+          "text": "12 → 16"
+        },
+        {
+          "id": "c",
+          "text": "15 → 16"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 12 → 13, 15 → 16 (입력 n → 결과). 올바른 대응은 15 → 16, 14 → 15, 12 → 13, 13 → 14이다."
+    },
+    {
+      "id": "java-s05-q050",
+      "lessonDays": [
+        50
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 8"
+        },
+        {
+          "id": "b",
+          "text": "6 → 16"
+        },
+        {
+          "id": "c",
+          "text": "5 → 13"
+        },
+        {
+          "id": "d",
+          "text": "7 → 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 4 → 8, 7 → 14, 5 → 10, 6 → 12이다."
+    },
+    {
+      "id": "java-s05-q051",
+      "lessonDays": [
+        55
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 16"
+        },
+        {
+          "id": "b",
+          "text": "11 → 17"
+        },
+        {
+          "id": "c",
+          "text": "14 → 19"
+        },
+        {
+          "id": "d",
+          "text": "12 → 19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 11 → 14, 14 → 17 (입력 n → 결과). 올바른 대응은 13 → 16, 14 → 17, 11 → 14, 12 → 15이다."
+    },
+    {
+      "id": "java-s05-q052",
+      "lessonDays": [
+        60
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 174"
+        },
+        {
+          "id": "b",
+          "text": "20 → 190"
+        },
+        {
+          "id": "c",
+          "text": "18 → 155"
+        },
+        {
+          "id": "d",
+          "text": "21 → 214"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 18 → 153, 21 → 210 (입력 n → 결과). 올바른 대응은 20 → 190, 18 → 153, 19 → 171, 21 → 210이다."
+    },
+    {
+      "id": "java-s05-q053",
+      "lessonDays": [
+        65
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\ntry(var r=new StringReader(\"ab\".repeat(n))){System.out.println(r.skip(1000));}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 25"
+        },
+        {
+          "id": "b",
+          "text": "13 → 30"
+        },
+        {
+          "id": "c",
+          "text": "12 → 26"
+        },
+        {
+          "id": "d",
+          "text": "10 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다. 10 → 20, 13 → 26 (입력 n → 결과). 올바른 대응은 10 → 20, 12 → 24, 11 → 22, 13 → 26이다."
+    },
+    {
+      "id": "java-s05-q054",
+      "lessonDays": [
+        70
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar r=new ByteArrayInputStream(new byte[n]); r.read(); System.out.println(r.available());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 20"
+        },
+        {
+          "id": "b",
+          "text": "17 → 16"
+        },
+        {
+          "id": "c",
+          "text": "19 → 22"
+        },
+        {
+          "id": "d",
+          "text": "20 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다. 17 → 16, 20 → 19 (입력 n → 결과). 올바른 대응은 17 → 16, 20 → 19, 18 → 17, 19 → 18이다."
+    },
+    {
+      "id": "java-s05-q055",
+      "lessonDays": [
+        75
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(new AtomicInteger(n).addAndGet(4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 17"
+        },
+        {
+          "id": "b",
+          "text": "12 → 19"
+        },
+        {
+          "id": "c",
+          "text": "9 → 17"
+        },
+        {
+          "id": "d",
+          "text": "10 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다. 9 → 13, 12 → 16 (입력 n → 결과). 올바른 대응은 10 → 14, 11 → 15, 12 → 16, 9 → 13이다."
+    },
+    {
+      "id": "java-s05-q056",
+      "lessonDays": [
+        80
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(CompletableFuture.completedFuture(n).thenApply(x->x*3).join());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 50"
+        },
+        {
+          "id": "b",
+          "text": "18 → 54"
+        },
+        {
+          "id": "c",
+          "text": "19 → 61"
+        },
+        {
+          "id": "d",
+          "text": "17 → 54"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다. 16 → 48, 19 → 57 (입력 n → 결과). 올바른 대응은 18 → 54, 16 → 48, 17 → 51, 19 → 57이다."
+    },
+    {
+      "id": "java-s05-q057",
+      "lessonDays": [
+        85
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar fixture=new ArrayList<>(Collections.nCopies(n,0)); fixture.clear(); System.out.println(fixture.size()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 14"
+        },
+        {
+          "id": "b",
+          "text": "8 → 11"
+        },
+        {
+          "id": "c",
+          "text": "9 → 11"
+        },
+        {
+          "id": "d",
+          "text": "11 → 11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다. 8 → 8, 11 → 11 (입력 n → 결과). 올바른 대응은 11 → 11, 9 → 9, 8 → 8, 10 → 10이다."
+    },
+    {
+      "id": "java-s05-q058",
+      "lessonDays": [
+        90
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Arrays.copyOf(new int[n],n+5).length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 26"
+        },
+        {
+          "id": "b",
+          "text": "16 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 26"
+        },
+        {
+          "id": "d",
+          "text": "15 → 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다. 15 → 20, 18 → 23 (입력 n → 결과). 올바른 대응은 16 → 21, 15 → 20, 18 → 23, 17 → 22이다."
+    },
+    {
+      "id": "java-s05-q059",
+      "lessonDays": [
+        95
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nIntUnaryOperator price=x->x*4; System.out.println(price.applyAsInt(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 40"
+        },
+        {
+          "id": "b",
+          "text": "7 → 28"
+        },
+        {
+          "id": "c",
+          "text": "10 → 42"
+        },
+        {
+          "id": "d",
+          "text": "8 → 35"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다. 7 → 28, 10 → 40 (입력 n → 결과). 올바른 대응은 7 → 28, 10 → 40, 8 → 32, 9 → 36이다."
+    },
+    {
+      "id": "java-s05-q060",
+      "lessonDays": [
+        100
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint page=n,size=10; System.out.println((page-1)*size);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 140"
+        },
+        {
+          "id": "b",
+          "text": "17 → 163"
+        },
+        {
+          "id": "c",
+          "text": "14 → 134"
+        },
+        {
+          "id": "d",
+          "text": "16 → 152"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다. 14 → 130, 17 → 160 (입력 n → 결과). 올바른 대응은 15 → 140, 16 → 150, 17 → 160, 14 → 130이다."
+    },
+    {
+      "id": "java-s05-q061",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "9 → 10"
+        },
+        {
+          "id": "c",
+          "text": "10 → 11"
+        },
+        {
+          "id": "d",
+          "text": "11 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 9 → 10, 12 → 13 (입력 n → 결과). 올바른 대응은 12 → 13, 11 → 12, 9 → 10, 10 → 11이다."
+    },
+    {
+      "id": "java-s05-q062",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 36"
+        },
+        {
+          "id": "b",
+          "text": "17 → 34"
+        },
+        {
+          "id": "c",
+          "text": "16 → 33"
+        },
+        {
+          "id": "d",
+          "text": "19 → 38"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 16 → 32, 19 → 38 (입력 n → 결과). 올바른 대응은 16 → 32, 18 → 36, 19 → 38, 17 → 34이다."
+    },
+    {
+      "id": "java-s05-q063",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 11"
+        },
+        {
+          "id": "b",
+          "text": "11 → 15"
+        },
+        {
+          "id": "c",
+          "text": "9 → 12"
+        },
+        {
+          "id": "d",
+          "text": "10 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 8 → 11, 11 → 14 (입력 n → 결과). 올바른 대응은 11 → 14, 8 → 11, 10 → 13, 9 → 12이다."
+    },
+    {
+      "id": "java-s05-q064",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 106"
+        },
+        {
+          "id": "b",
+          "text": "18 → 153"
+        },
+        {
+          "id": "c",
+          "text": "16 → 120"
+        },
+        {
+          "id": "d",
+          "text": "17 → 136"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 15 → 105, 18 → 153 (입력 n → 결과). 올바른 대응은 15 → 105, 16 → 120, 17 → 136, 18 → 153이다."
+    },
+    {
+      "id": "java-s05-q065",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\ntry(var r=new StringReader(\"ab\".repeat(n))){System.out.println(r.skip(1000));}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 15"
+        },
+        {
+          "id": "b",
+          "text": "8 → 16"
+        },
+        {
+          "id": "c",
+          "text": "9 → 18"
+        },
+        {
+          "id": "d",
+          "text": "10 → 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다. 7 → 14, 10 → 20 (입력 n → 결과). 올바른 대응은 7 → 14, 10 → 20, 8 → 16, 9 → 18이다."
+    },
+    {
+      "id": "java-s05-q066",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar r=new ByteArrayInputStream(new byte[n]); r.read(); System.out.println(r.available());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 15"
+        },
+        {
+          "id": "b",
+          "text": "15 → 14"
+        },
+        {
+          "id": "c",
+          "text": "17 → 16"
+        },
+        {
+          "id": "d",
+          "text": "14 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다. 14 → 13, 17 → 16 (입력 n → 결과). 올바른 대응은 14 → 13, 16 → 15, 15 → 14, 17 → 16이다."
+    },
+    {
+      "id": "java-s05-q067",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(new AtomicInteger(n).addAndGet(4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 12"
+        },
+        {
+          "id": "b",
+          "text": "6 → 10"
+        },
+        {
+          "id": "c",
+          "text": "9 → 13"
+        },
+        {
+          "id": "d",
+          "text": "8 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다. 6 → 10, 9 → 13 (입력 n → 결과). 올바른 대응은 7 → 11, 8 → 12, 6 → 10, 9 → 13이다."
+    },
+    {
+      "id": "java-s05-q068",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(CompletableFuture.completedFuture(n).thenApply(x->x*3).join());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 48"
+        },
+        {
+          "id": "b",
+          "text": "13 → 40"
+        },
+        {
+          "id": "c",
+          "text": "15 → 45"
+        },
+        {
+          "id": "d",
+          "text": "14 → 42"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다. 13 → 39, 16 → 48 (입력 n → 결과). 올바른 대응은 13 → 39, 14 → 42, 16 → 48, 15 → 45이다."
+    },
+    {
+      "id": "java-s05-q069",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar fixture=new ArrayList<>(Collections.nCopies(n,0)); fixture.clear(); System.out.println(fixture.size()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 8"
+        },
+        {
+          "id": "b",
+          "text": "7 → 7"
+        },
+        {
+          "id": "c",
+          "text": "5 → 6"
+        },
+        {
+          "id": "d",
+          "text": "6 → 6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다. 5 → 5, 8 → 8 (입력 n → 결과). 올바른 대응은 5 → 5, 8 → 8, 7 → 7, 6 → 6이다."
+    },
+    {
+      "id": "java-s05-q070",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Arrays.copyOf(new int[n],n+5).length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 20"
+        },
+        {
+          "id": "b",
+          "text": "13 → 18"
+        },
+        {
+          "id": "c",
+          "text": "15 → 20"
+        },
+        {
+          "id": "d",
+          "text": "12 → 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다. 12 → 17, 15 → 20 (입력 n → 결과). 올바른 대응은 14 → 19, 15 → 20, 12 → 17, 13 → 18이다."
+    },
+    {
+      "id": "java-s05-q071",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nIntUnaryOperator price=x->x*4; System.out.println(price.applyAsInt(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 20"
+        },
+        {
+          "id": "b",
+          "text": "4 → 17"
+        },
+        {
+          "id": "c",
+          "text": "7 → 28"
+        },
+        {
+          "id": "d",
+          "text": "6 → 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 4 → 16, 6 → 24, 7 → 28, 5 → 20이다."
+    },
+    {
+      "id": "java-s05-q072",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint page=n,size=10; System.out.println((page-1)*size);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 100"
+        },
+        {
+          "id": "b",
+          "text": "13 → 120"
+        },
+        {
+          "id": "c",
+          "text": "14 → 130"
+        },
+        {
+          "id": "d",
+          "text": "12 → 111"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다. 11 → 100, 14 → 130 (입력 n → 결과). 올바른 대응은 12 → 110, 13 → 120, 14 → 130, 11 → 100이다."
+    },
+    {
+      "id": "java-s05-q073",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8, 10"
+        },
+        {
+          "id": "b",
+          "text": "7, 10"
+        },
+        {
+          "id": "c",
+          "text": "6, 11"
+        },
+        {
+          "id": "d",
+          "text": "7, 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 6 → 7, 9 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q074",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26, 31"
+        },
+        {
+          "id": "b",
+          "text": "27, 32"
+        },
+        {
+          "id": "c",
+          "text": "26, 32"
+        },
+        {
+          "id": "d",
+          "text": "25, 33"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 13 → 26, 16 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q075",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 11"
+        },
+        {
+          "id": "b",
+          "text": "7, 12"
+        },
+        {
+          "id": "c",
+          "text": "8, 10"
+        },
+        {
+          "id": "d",
+          "text": "8, 11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 5 → 8, 8 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q076",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "65, 106"
+        },
+        {
+          "id": "b",
+          "text": "66, 105"
+        },
+        {
+          "id": "c",
+          "text": "66, 104"
+        },
+        {
+          "id": "d",
+          "text": "67, 105"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 12 → 66, 15 → 105 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q077",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\ntry(var r=new StringReader(\"ab\".repeat(n))){System.out.println(r.skip(1000));}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 14"
+        },
+        {
+          "id": "b",
+          "text": "8, 13"
+        },
+        {
+          "id": "c",
+          "text": "7, 15"
+        },
+        {
+          "id": "d",
+          "text": "8, 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다. 4 → 8, 7 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q078",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar r=new ByteArrayInputStream(new byte[n]); r.read(); System.out.println(r.available());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 13"
+        },
+        {
+          "id": "b",
+          "text": "9, 14"
+        },
+        {
+          "id": "c",
+          "text": "11, 13"
+        },
+        {
+          "id": "d",
+          "text": "10, 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다. 11 → 10, 14 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q079",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(new AtomicInteger(n).addAndGet(4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23, 25"
+        },
+        {
+          "id": "b",
+          "text": "21, 26"
+        },
+        {
+          "id": "c",
+          "text": "22, 24"
+        },
+        {
+          "id": "d",
+          "text": "22, 25"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다. 18 → 22, 21 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q080",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(CompletableFuture.completedFuture(n).thenApply(x->x*3).join());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30, 38"
+        },
+        {
+          "id": "b",
+          "text": "30, 39"
+        },
+        {
+          "id": "c",
+          "text": "31, 39"
+        },
+        {
+          "id": "d",
+          "text": "29, 40"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다. 10 → 30, 13 → 39 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q081",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar fixture=new ArrayList<>(Collections.nCopies(n,0)); fixture.clear(); System.out.println(fixture.size()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 20"
+        },
+        {
+          "id": "b",
+          "text": "17, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 21"
+        },
+        {
+          "id": "d",
+          "text": "18, 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다. 17 → 17, 20 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q082",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Arrays.copyOf(new int[n],n+5).length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 18"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "15, 17"
+        },
+        {
+          "id": "d",
+          "text": "14, 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다. 9 → 14, 12 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q083",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nIntUnaryOperator price=x->x*4; System.out.println(price.applyAsInt(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "65, 76"
+        },
+        {
+          "id": "b",
+          "text": "64, 75"
+        },
+        {
+          "id": "c",
+          "text": "63, 77"
+        },
+        {
+          "id": "d",
+          "text": "64, 76"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다. 16 → 64, 19 → 76 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q084",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint page=n,size=10; System.out.println((page-1)*size);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "69, 101"
+        },
+        {
+          "id": "b",
+          "text": "70, 99"
+        },
+        {
+          "id": "c",
+          "text": "70, 100"
+        },
+        {
+          "id": "d",
+          "text": "71, 100"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다. 8 → 70, 11 → 100 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s05-q085",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 18 → 19, 21 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "java-s05-q086",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 10 → 20, 13 → 26 (입력 n → 결과). 26 − 20 = 6."
+    },
+    {
+      "id": "java-s05-q087",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 17 → 20, 20 → 23 (입력 n → 결과). 23 − 20 = 3."
+    },
+    {
+      "id": "java-s05-q088",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 9 → 36, 12 → 66 (입력 n → 결과). 66 − 36 = 30."
+    },
+    {
+      "id": "java-s05-q089",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\ntry(var r=new StringReader(\"ab\".repeat(n))){System.out.println(r.skip(1000));}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "try-with-resources — 블록 종료 시 자원을 자동으로 닫는다. 16 → 32, 19 → 38 (입력 n → 결과). 38 − 32 = 6."
+    },
+    {
+      "id": "java-s05-q090",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar r=new ByteArrayInputStream(new byte[n]); r.read(); System.out.println(r.available());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "바이트 스트림 — 문자 디코딩 없이 바이트 단위로 읽는다. 8 → 7, 11 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "java-s05-q091",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(new AtomicInteger(n).addAndGet(4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AtomicInteger — 정수의 원자적 갱신을 제공한다. 15 → 19, 18 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "java-s05-q092",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(CompletableFuture.completedFuture(n).thenApply(x->x*3).join());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thenApply — 완료된 결과에 변환 함수를 적용한다. 7 → 21, 10 → 30 (입력 n → 결과). 30 − 21 = 9."
+    },
+    {
+      "id": "java-s05-q093",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar fixture=new ArrayList<>(Collections.nCopies(n,0)); fixture.clear(); System.out.println(fixture.size()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "테스트 픽스처 — 테스트마다 동일한 초기 조건을 제공한다. 14 → 14, 17 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "java-s05-q094",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(Arrays.copyOf(new int[n],n+5).length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "배열 복사 — 새 배열을 만들고 원소를 복사한다. 6 → 11, 9 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "java-s05-q095",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nIntUnaryOperator price=x->x*4; System.out.println(price.applyAsInt(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "전략 패턴 — 알고리즘을 별도 객체로 교체할 수 있게 한다. 13 → 52, 16 → 64 (입력 n → 결과). 64 − 52 = 12."
+    },
+    {
+      "id": "java-s05-q096",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint page=n,size=10; System.out.println((page-1)*size);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "페이지 오프셋 — 앞 페이지에서 건너뛸 항목 수다. 5 → 40, 8 → 70 (입력 n → 결과). 70 − 40 = 30."
+    },
+    {
+      "id": "java-s05-q097",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "n이 15일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x){} System.out.println(new P(n).equals(new P(n))?n+1:0);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "값 객체 — 속성값을 중심으로 동등성을 판단한다. 15 → 16, 18 → 19 (입력 n → 결과). 16 − (15) = 1."
+    },
+    {
+      "id": "java-s05-q098",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "n이 7일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<? extends Number> a=List.of(n); System.out.println(a.get(0).intValue()*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상한 와일드카드 — 특정 타입과 그 하위 타입을 읽기 대상으로 받는다. 7 → 14, 10 → 20 (입력 n → 결과). 14 − (16) = -2."
+    },
+    {
+      "id": "java-s05-q099",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "n이 14일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new HashMap<Integer,Integer>(); a.put(1,n); a.put(1,n+3); System.out.println(a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "해시 맵 키 — 같은 키에 다시 저장하면 값이 교체된다. 14 → 17, 17 → 20 (입력 n → 결과). 17 − (14) = 3."
+    },
+    {
+      "id": "java-s05-q100",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "n이 6일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nSystem.out.println(IntStream.range(0,n).sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "IntStream.sum — 정수 스트림의 모든 값을 더한다. 6 → 15, 9 → 36 (입력 n → 결과). 15 − (19) = -4."
+    }
+  ]
+}

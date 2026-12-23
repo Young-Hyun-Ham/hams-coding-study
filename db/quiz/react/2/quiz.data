@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "react",
+  "stage": 2,
+  "questions": [
+    {
+      "id": "react-s02-q001",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수형 업데이트"
+        },
+        {
+          "id": "b",
+          "text": "불변 배열 갱신"
+        },
+        {
+          "id": "c",
+          "text": "제어 입력"
+        },
+        {
+          "id": "d",
+          "text": "useState"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다."
+    },
+    {
+      "id": "react-s02-q002",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 이전 대기 상태를 인자로 받아 다음 상태를 계산한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수형 업데이트"
+        },
+        {
+          "id": "b",
+          "text": "상태 끌어올리기"
+        },
+        {
+          "id": "c",
+          "text": "불변 배열 갱신"
+        },
+        {
+          "id": "d",
+          "text": "오래된 응답 무시"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다."
+    },
+    {
+      "id": "react-s02-q003",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? value와 onChange로 입력값을 상태에 동기화한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "오래된 응답 무시"
+        },
+        {
+          "id": "b",
+          "text": "불변 배열 갱신"
+        },
+        {
+          "id": "c",
+          "text": "정리 함수"
+        },
+        {
+          "id": "d",
+          "text": "제어 입력"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다."
+    },
+    {
+      "id": "react-s02-q004",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 형제의 공통 상태를 가장 가까운 부모로 옮긴다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "파생값"
+        },
+        {
+          "id": "b",
+          "text": "상태 끌어올리기"
+        },
+        {
+          "id": "c",
+          "text": "제어 입력"
+        },
+        {
+          "id": "d",
+          "text": "로딩 분기"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다."
+    },
+    {
+      "id": "react-s02-q005",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 기존 props와 상태에서 매 렌더마다 계산할 수 있다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제어 입력"
+        },
+        {
+          "id": "b",
+          "text": "useState"
+        },
+        {
+          "id": "c",
+          "text": "함수형 업데이트"
+        },
+        {
+          "id": "d",
+          "text": "파생값"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다."
+    },
+    {
+      "id": "react-s02-q006",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 커밋 후 외부 시스템에 상태를 동기화한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "파생값"
+        },
+        {
+          "id": "b",
+          "text": "useEffect"
+        },
+        {
+          "id": "c",
+          "text": "useState"
+        },
+        {
+          "id": "d",
+          "text": "함수형 업데이트"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다."
+    },
+    {
+      "id": "react-s02-q007",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? Effect 재실행 전이나 언마운트 시 구독을 해제한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수형 업데이트"
+        },
+        {
+          "id": "b",
+          "text": "정리 함수"
+        },
+        {
+          "id": "c",
+          "text": "파생값"
+        },
+        {
+          "id": "d",
+          "text": "useState"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다."
+    },
+    {
+      "id": "react-s02-q008",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 이전 요청이 최신 결과를 덮는 것을 방지한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "파생값"
+        },
+        {
+          "id": "b",
+          "text": "제어 입력"
+        },
+        {
+          "id": "c",
+          "text": "불변 배열 갱신"
+        },
+        {
+          "id": "d",
+          "text": "오래된 응답 무시"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다."
+    },
+    {
+      "id": "react-s02-q009",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 요청이 완료되기 전 대기 UI를 표시한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "로딩 분기"
+        },
+        {
+          "id": "b",
+          "text": "useEffect"
+        },
+        {
+          "id": "c",
+          "text": "제어 입력"
+        },
+        {
+          "id": "d",
+          "text": "정리 함수"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다."
+    },
+    {
+      "id": "react-s02-q010",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 기존 목록을 바꾸지 않고 새 목록을 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "오래된 응답 무시"
+        },
+        {
+          "id": "b",
+          "text": "상태 끌어올리기"
+        },
+        {
+          "id": "c",
+          "text": "파생값"
+        },
+        {
+          "id": "d",
+          "text": "불변 배열 갱신"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다."
+    },
+    {
+      "id": "react-s02-q011",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "React에서 ‘useState’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다"
+        },
+        {
+          "id": "b",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "c",
+          "text": "이전 요청이 최신 결과를 덮는 것을 방지한다"
+        },
+        {
+          "id": "d",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다."
+    },
+    {
+      "id": "react-s02-q012",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "React에서 ‘함수형 업데이트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이전 대기 상태를 인자로 받아 다음 상태를 계산한다"
+        },
+        {
+          "id": "b",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "c",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        },
+        {
+          "id": "d",
+          "text": "요청이 완료되기 전 대기 UI를 표시한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다."
+    },
+    {
+      "id": "react-s02-q013",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "React에서 ‘제어 입력’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이전 대기 상태를 인자로 받아 다음 상태를 계산한다"
+        },
+        {
+          "id": "b",
+          "text": "이전 요청이 최신 결과를 덮는 것을 방지한다"
+        },
+        {
+          "id": "c",
+          "text": "렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다"
+        },
+        {
+          "id": "d",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다."
+    },
+    {
+      "id": "react-s02-q014",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "React에서 ‘상태 끌어올리기’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이전 요청이 최신 결과를 덮는 것을 방지한다"
+        },
+        {
+          "id": "b",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "c",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        },
+        {
+          "id": "d",
+          "text": "기존 목록을 바꾸지 않고 새 목록을 만든다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다."
+    },
+    {
+      "id": "react-s02-q015",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "React에서 ‘파생값’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "기존 props와 상태에서 매 렌더마다 계산할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다"
+        },
+        {
+          "id": "c",
+          "text": "Effect 재실행 전이나 언마운트 시 구독을 해제한다"
+        },
+        {
+          "id": "d",
+          "text": "요청이 완료되기 전 대기 UI를 표시한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다."
+    },
+    {
+      "id": "react-s02-q016",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "React에서 ‘useEffect’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "커밋 후 외부 시스템에 상태를 동기화한다"
+        },
+        {
+          "id": "b",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "c",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        },
+        {
+          "id": "d",
+          "text": "이전 대기 상태를 인자로 받아 다음 상태를 계산한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다."
+    },
+    {
+      "id": "react-s02-q017",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "React에서 ‘정리 함수’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Effect 재실행 전이나 언마운트 시 구독을 해제한다"
+        },
+        {
+          "id": "b",
+          "text": "기존 목록을 바꾸지 않고 새 목록을 만든다"
+        },
+        {
+          "id": "c",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "d",
+          "text": "커밋 후 외부 시스템에 상태를 동기화한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다."
+    },
+    {
+      "id": "react-s02-q018",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "React에서 ‘오래된 응답 무시’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "b",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        },
+        {
+          "id": "c",
+          "text": "이전 요청이 최신 결과를 덮는 것을 방지한다"
+        },
+        {
+          "id": "d",
+          "text": "렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다."
+    },
+    {
+      "id": "react-s02-q019",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "React에서 ‘로딩 분기’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "형제의 공통 상태를 가장 가까운 부모로 옮긴다"
+        },
+        {
+          "id": "b",
+          "text": "value와 onChange로 입력값을 상태에 동기화한다"
+        },
+        {
+          "id": "c",
+          "text": "렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다"
+        },
+        {
+          "id": "d",
+          "text": "요청이 완료되기 전 대기 UI를 표시한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다."
+    },
+    {
+      "id": "react-s02-q020",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "React에서 ‘불변 배열 갱신’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "기존 props와 상태에서 매 렌더마다 계산할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "이전 요청이 최신 결과를 덮는 것을 방지한다"
+        },
+        {
+          "id": "c",
+          "text": "요청이 완료되기 전 대기 UI를 표시한다"
+        },
+        {
+          "id": "d",
+          "text": "기존 목록을 바꾸지 않고 새 목록을 만든다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다."
+    },
+    {
+      "id": "react-s02-q021",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 17 → 19, 20 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q022",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 9 → 12, 12 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q023",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "37"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q024",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 8 → 32, 11 → 44 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q025",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q026",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 7 → 13, 10 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q027",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "26"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 14 → 21, 17 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q028",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 6 → 6, 9 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q029",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "39"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 13 → 39, 16 → 48 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q030",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 5 → 6, 8 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q031",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 15 → 17, 18 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q032",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 7 → 10, 10 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q033",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "결과가 28일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 14 → 28, 17 → 34 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q034",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "결과가 24일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 6 → 24, 9 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q035",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 13 → 17, 16 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q036",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "결과가 11일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 5 → 11, 8 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q037",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 12 → 19, 15 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q038",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "결과가 4일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 4 → 4, 7 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q039",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "결과가 33일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 11 → 33, 14 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q040",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q041",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 17"
+        },
+        {
+          "id": "b",
+          "text": "16 → 21"
+        },
+        {
+          "id": "c",
+          "text": "14 → 16"
+        },
+        {
+          "id": "d",
+          "text": "15 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 13 → 15, 16 → 18 (입력 n → 결과). 올바른 대응은 14 → 16, 13 → 15, 16 → 18, 15 → 17이다."
+    },
+    {
+      "id": "react-s02-q042",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 11"
+        },
+        {
+          "id": "b",
+          "text": "5 → 8"
+        },
+        {
+          "id": "c",
+          "text": "7 → 14"
+        },
+        {
+          "id": "d",
+          "text": "8 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 5 → 8, 8 → 11 (입력 n → 결과). 올바른 대응은 5 → 8, 6 → 9, 8 → 11, 7 → 10이다."
+    },
+    {
+      "id": "react-s02-q043",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 28"
+        },
+        {
+          "id": "b",
+          "text": "14 → 31"
+        },
+        {
+          "id": "c",
+          "text": "15 → 34"
+        },
+        {
+          "id": "d",
+          "text": "12 → 24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 12 → 24, 15 → 30 (입력 n → 결과). 올바른 대응은 12 → 24, 13 → 26, 14 → 28, 15 → 30이다."
+    },
+    {
+      "id": "react-s02-q044",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 27"
+        },
+        {
+          "id": "b",
+          "text": "5 → 24"
+        },
+        {
+          "id": "c",
+          "text": "4 → 18"
+        },
+        {
+          "id": "d",
+          "text": "7 → 28"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 7 → 28, 4 → 16, 6 → 24, 5 → 20이다."
+    },
+    {
+      "id": "react-s02-q045",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 17"
+        },
+        {
+          "id": "b",
+          "text": "13 → 17"
+        },
+        {
+          "id": "c",
+          "text": "14 → 21"
+        },
+        {
+          "id": "d",
+          "text": "12 → 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 11 → 15, 14 → 18 (입력 n → 결과). 올바른 대응은 13 → 17, 11 → 15, 14 → 18, 12 → 16이다."
+    },
+    {
+      "id": "react-s02-q046",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 28"
+        },
+        {
+          "id": "b",
+          "text": "20 → 30"
+        },
+        {
+          "id": "c",
+          "text": "18 → 24"
+        },
+        {
+          "id": "d",
+          "text": "21 → 29"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 18 → 24, 21 → 27 (입력 n → 결과). 올바른 대응은 18 → 24, 21 → 27, 19 → 25, 20 → 26이다."
+    },
+    {
+      "id": "react-s02-q047",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 23"
+        },
+        {
+          "id": "b",
+          "text": "10 → 19"
+        },
+        {
+          "id": "c",
+          "text": "11 → 22"
+        },
+        {
+          "id": "d",
+          "text": "12 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 10 → 17, 13 → 20 (입력 n → 결과). 올바른 대응은 12 → 19, 10 → 17, 13 → 20, 11 → 18이다."
+    },
+    {
+      "id": "react-s02-q048",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 22"
+        },
+        {
+          "id": "b",
+          "text": "19 → 22"
+        },
+        {
+          "id": "c",
+          "text": "18 → 18"
+        },
+        {
+          "id": "d",
+          "text": "17 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 18 → 18, 20 → 20, 19 → 19, 17 → 17이다."
+    },
+    {
+      "id": "react-s02-q049",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 33"
+        },
+        {
+          "id": "b",
+          "text": "11 → 33"
+        },
+        {
+          "id": "c",
+          "text": "9 → 31"
+        },
+        {
+          "id": "d",
+          "text": "12 → 38"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 9 → 27, 12 → 36 (입력 n → 결과). 올바른 대응은 11 → 33, 12 → 36, 10 → 30, 9 → 27이다."
+    },
+    {
+      "id": "react-s02-q050",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 23"
+        },
+        {
+          "id": "b",
+          "text": "18 → 23"
+        },
+        {
+          "id": "c",
+          "text": "17 → 18"
+        },
+        {
+          "id": "d",
+          "text": "16 → 19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 16 → 17, 19 → 20 (입력 n → 결과). 올바른 대응은 17 → 18, 16 → 17, 19 → 20, 18 → 19이다."
+    },
+    {
+      "id": "react-s02-q051",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "13 → 15"
+        },
+        {
+          "id": "c",
+          "text": "11 → 13"
+        },
+        {
+          "id": "d",
+          "text": "14 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 11 → 13, 14 → 16 (입력 n → 결과). 올바른 대응은 14 → 16, 11 → 13, 13 → 15, 12 → 14이다."
+    },
+    {
+      "id": "react-s02-q052",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 24"
+        },
+        {
+          "id": "b",
+          "text": "20 → 23"
+        },
+        {
+          "id": "c",
+          "text": "19 → 23"
+        },
+        {
+          "id": "d",
+          "text": "18 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 18 → 21, 21 → 24 (입력 n → 결과). 올바른 대응은 19 → 22, 18 → 21, 20 → 23, 21 → 24이다."
+    },
+    {
+      "id": "react-s02-q053",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 26"
+        },
+        {
+          "id": "b",
+          "text": "11 → 23"
+        },
+        {
+          "id": "c",
+          "text": "10 → 20"
+        },
+        {
+          "id": "d",
+          "text": "12 → 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 10 → 20, 13 → 26 (입력 n → 결과). 올바른 대응은 11 → 22, 12 → 24, 13 → 26, 10 → 20이다."
+    },
+    {
+      "id": "react-s02-q054",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 77"
+        },
+        {
+          "id": "b",
+          "text": "17 → 68"
+        },
+        {
+          "id": "c",
+          "text": "18 → 72"
+        },
+        {
+          "id": "d",
+          "text": "20 → 80"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 17 → 68, 20 → 80 (입력 n → 결과). 올바른 대응은 19 → 76, 18 → 72, 17 → 68, 20 → 80이다."
+    },
+    {
+      "id": "react-s02-q055",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 14"
+        },
+        {
+          "id": "b",
+          "text": "10 → 14"
+        },
+        {
+          "id": "c",
+          "text": "12 → 16"
+        },
+        {
+          "id": "d",
+          "text": "11 → 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 9 → 13, 12 → 16 (입력 n → 결과). 올바른 대응은 9 → 13, 11 → 15, 10 → 14, 12 → 16이다."
+    },
+    {
+      "id": "react-s02-q056",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 25"
+        },
+        {
+          "id": "b",
+          "text": "17 → 23"
+        },
+        {
+          "id": "c",
+          "text": "16 → 22"
+        },
+        {
+          "id": "d",
+          "text": "19 → 25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 16 → 22, 19 → 25 (입력 n → 결과). 올바른 대응은 18 → 24, 17 → 23, 16 → 22, 19 → 25이다."
+    },
+    {
+      "id": "react-s02-q057",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 18"
+        },
+        {
+          "id": "b",
+          "text": "10 → 18"
+        },
+        {
+          "id": "c",
+          "text": "9 → 16"
+        },
+        {
+          "id": "d",
+          "text": "8 → 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 8 → 15, 11 → 18 (입력 n → 결과). 올바른 대응은 10 → 17, 9 → 16, 11 → 18, 8 → 15이다."
+    },
+    {
+      "id": "react-s02-q058",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 15"
+        },
+        {
+          "id": "b",
+          "text": "17 → 17"
+        },
+        {
+          "id": "c",
+          "text": "18 → 19"
+        },
+        {
+          "id": "d",
+          "text": "16 → 16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 18 → 18, 15 → 15, 17 → 17, 16 → 16이다."
+    },
+    {
+      "id": "react-s02-q059",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 24"
+        },
+        {
+          "id": "b",
+          "text": "9 → 27"
+        },
+        {
+          "id": "c",
+          "text": "10 → 31"
+        },
+        {
+          "id": "d",
+          "text": "7 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 7 → 21, 10 → 30 (입력 n → 결과). 올바른 대응은 10 → 30, 8 → 24, 9 → 27, 7 → 21이다."
+    },
+    {
+      "id": "react-s02-q060",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 18"
+        },
+        {
+          "id": "b",
+          "text": "14 → 15"
+        },
+        {
+          "id": "c",
+          "text": "15 → 16"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 14 → 15, 17 → 18 (입력 n → 결과). 올바른 대응은 16 → 17, 14 → 15, 17 → 18, 15 → 16이다."
+    },
+    {
+      "id": "react-s02-q061",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "11, 14"
+        },
+        {
+          "id": "c",
+          "text": "10, 15"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 9 → 11, 12 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q062",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 22"
+        },
+        {
+          "id": "b",
+          "text": "18, 23"
+        },
+        {
+          "id": "c",
+          "text": "19, 22"
+        },
+        {
+          "id": "d",
+          "text": "19, 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 16 → 19, 19 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q063",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 22"
+        },
+        {
+          "id": "b",
+          "text": "15, 23"
+        },
+        {
+          "id": "c",
+          "text": "16, 21"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q064",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "61, 72"
+        },
+        {
+          "id": "b",
+          "text": "59, 73"
+        },
+        {
+          "id": "c",
+          "text": "60, 71"
+        },
+        {
+          "id": "d",
+          "text": "60, 72"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 15 → 60, 18 → 72 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q065",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 15"
+        },
+        {
+          "id": "b",
+          "text": "11, 13"
+        },
+        {
+          "id": "c",
+          "text": "11, 14"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 7 → 11, 10 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q066",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 22"
+        },
+        {
+          "id": "b",
+          "text": "20, 23"
+        },
+        {
+          "id": "c",
+          "text": "19, 24"
+        },
+        {
+          "id": "d",
+          "text": "21, 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 14 → 20, 17 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q067",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "13, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 6 → 13, 9 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q068",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "13, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "14, 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q069",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 25"
+        },
+        {
+          "id": "b",
+          "text": "16, 24"
+        },
+        {
+          "id": "c",
+          "text": "15, 23"
+        },
+        {
+          "id": "d",
+          "text": "15, 24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 5 → 15, 8 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q070",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 12 → 13, 15 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s02-q071",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 7 → 9, 10 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "react-s02-q072",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 14 → 17, 17 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "react-s02-q073",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 6 → 12, 9 → 18 (입력 n → 결과). 18 − 12 = 6."
+    },
+    {
+      "id": "react-s02-q074",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 13 → 52, 16 → 64 (입력 n → 결과). 64 − 52 = 12."
+    },
+    {
+      "id": "react-s02-q075",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 5 → 9, 8 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "react-s02-q076",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 12 → 18, 15 → 21 (입력 n → 결과). 21 − 18 = 3."
+    },
+    {
+      "id": "react-s02-q077",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 4 → 11, 7 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s02-q078",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 11 → 11, 14 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s02-q079",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 18 → 54, 21 → 63 (입력 n → 결과). 63 − 54 = 9."
+    },
+    {
+      "id": "react-s02-q080",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 10 → 11, 13 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s02-q081",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 5일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 5 → 7, 8 → 10 (입력 n → 결과). 7 − (6) = 1."
+    },
+    {
+      "id": "react-s02-q082",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 12일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 12 → 15, 15 → 18 (입력 n → 결과). 15 − (17) = -2."
+    },
+    {
+      "id": "react-s02-q083",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 4일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 4 → 8, 7 → 14 (입력 n → 결과). 8 − (5) = 3."
+    },
+    {
+      "id": "react-s02-q084",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 11일 때 결과를 48로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 11 → 44, 14 → 56 (입력 n → 결과). 44 − (48) = -4."
+    },
+    {
+      "id": "react-s02-q085",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 18일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 18 → 22, 21 → 25 (입력 n → 결과). 22 − (17) = 5."
+    },
+    {
+      "id": "react-s02-q086",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 10일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 10 → 16, 13 → 19 (입력 n → 결과). 16 − (17) = -1."
+    },
+    {
+      "id": "react-s02-q087",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 17일 때 결과를 22로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 17 → 24, 20 → 27 (입력 n → 결과). 24 − (22) = 2."
+    },
+    {
+      "id": "react-s02-q088",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 9일 때 결과를 12로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 9 → 9, 12 → 12 (입력 n → 결과). 9 − (12) = -3."
+    },
+    {
+      "id": "react-s02-q089",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 16일 때 결과를 44로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 16 → 48, 19 → 57 (입력 n → 결과). 48 − (44) = 4."
+    },
+    {
+      "id": "react-s02-q090",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 8일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 8 → 9, 11 → 12 (입력 n → 결과). 9 − (14) = -5."
+    },
+    {
+      "id": "react-s02-q091",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [x]=useState(n+2);return <b>{x}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useState — 렌더 사이에 지역 상태를 유지하고 갱신 함수를 제공한다. 18 → 20, 21 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "react-s02-q092",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 같은 클릭 안에서 호출한 뒤 다음 화면의 x\nsetX(x=>x+1);setX(x=>x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "29"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수형 업데이트 — 이전 대기 상태를 인자로 받아 다음 상태를 계산한다. 10 → 13, 13 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "react-s02-q093",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input value={String(n*2)} onChange={edit}/> // 입력 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "77"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "76"
+        },
+        {
+          "id": "d",
+          "text": "75"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제어 입력 — value와 onChange로 입력값을 상태에 동기화한다. 17 → 34, 20 → 40 (입력 n → 결과). 34 + 40 = 74."
+    },
+    {
+      "id": "react-s02-q094",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [qty]=useState(n);return <output>{qty*4}</output>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "86"
+        },
+        {
+          "id": "b",
+          "text": "84"
+        },
+        {
+          "id": "c",
+          "text": "89"
+        },
+        {
+          "id": "d",
+          "text": "87"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "상태 끌어올리기 — 형제의 공통 상태를 가장 가까운 부모로 옮긴다. 9 → 36, 12 → 48 (입력 n → 결과). 36 + 48 = 84."
+    },
+    {
+      "id": "react-s02-q095",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst sum=[n,1,3].reduce((a,b)=>a+b);return <b>{sum}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "파생값 — 기존 props와 상태에서 매 렌더마다 계산할 수 있다. 16 → 20, 19 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "react-s02-q096",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>{document.title=String(n+6)},[n]) // 실행 직후 탭 제목",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useEffect — 커밋 후 외부 시스템에 상태를 동기화한다. 8 → 14, 11 → 17 (입력 n → 결과). 14 + 17 = 31."
+    },
+    {
+      "id": "react-s02-q097",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>()=>console.log(n+7),[]) // 최초 마운트 후 제거 시 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "47"
+        },
+        {
+          "id": "d",
+          "text": "49"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정리 함수 — Effect 재실행 전이나 언마운트 시 구독을 해제한다. 15 → 22, 18 → 25 (입력 n → 결과). 22 + 25 = 47."
+    },
+    {
+      "id": "react-s02-q098",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 초기 x=n, 이전 요청은 ignore=true\nif(!ignore)setX(0); // 처리 후 x",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "오래된 응답 무시 — 이전 요청이 최신 결과를 덮는 것을 방지한다. 7 → 7, 10 → 10 (입력 n → 결과). 7 + 10 = 17."
+    },
+    {
+      "id": "react-s02-q099",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst pending=false;return <b>{pending?0:n*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "94"
+        },
+        {
+          "id": "b",
+          "text": "92"
+        },
+        {
+          "id": "c",
+          "text": "93"
+        },
+        {
+          "id": "d",
+          "text": "98"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "로딩 분기 — 요청이 완료되기 전 대기 UI를 표시한다. 14 → 42, 17 → 51 (입력 n → 결과). 42 + 51 = 93."
+    },
+    {
+      "id": "react-s02-q100",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst list=Array(n).fill(0);return <b>{[...list,1].length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "불변 배열 갱신 — 기존 목록을 바꾸지 않고 새 목록을 만든다. 6 → 7, 9 → 10 (입력 n → 결과). 7 + 10 = 17."
+    }
+  ]
+}

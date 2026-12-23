@@ -1,0 +1,5607 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python",
+  "stage": 1,
+  "questions": [
+    {
+      "id": "python-s01-q001",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-0"
+        },
+        {
+          "id": "c",
+          "text": "Python-2"
+        },
+        {
+          "id": "d",
+          "text": "Python-3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-1이다.",
+      "code": "n = 1\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q002",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "int True"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 2\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q003",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "p"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "pyt"
+        },
+        {
+          "id": "d",
+          "text": "py"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 pyt이다.",
+      "code": "n = 3\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q004",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "1 1"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 1 1이다.",
+      "code": "n = 4\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q005",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 2이다.",
+      "code": "n = 0\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q006",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "재시험"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 재시험이다.",
+      "code": "n = 1\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q007",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True False"
+        },
+        {
+          "id": "b",
+          "text": "False False"
+        },
+        {
+          "id": "c",
+          "text": "False True"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 2\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q008",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 2이다.",
+      "code": "n = 3\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q009",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 6이다.",
+      "code": "n = 4\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q010",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2, 4]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 []이다.",
+      "code": "n = 0\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q011",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-0"
+        },
+        {
+          "id": "b",
+          "text": "Python-3"
+        },
+        {
+          "id": "c",
+          "text": "Python-1"
+        },
+        {
+          "id": "d",
+          "text": "Python-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-2이다.",
+      "code": "n = 2\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q012",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int True"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 3\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q013",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "pyth"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 pyth이다.",
+      "code": "n = 4\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q014",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "1 2"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 1 2이다.",
+      "code": "n = 5\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q015",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 3이다.",
+      "code": "n = 1\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q016",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "재시험"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "합격"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 재시험이다.",
+      "code": "n = 2\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q017",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "True True"
+        },
+        {
+          "id": "c",
+          "text": "True False"
+        },
+        {
+          "id": "d",
+          "text": "False True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False True이다.",
+      "code": "n = 3\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q018",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 2이다.",
+      "code": "n = 4\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q019",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 9이다.",
+      "code": "n = 5\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q020",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2, 4]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 []이다.",
+      "code": "n = 1\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q021",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-3"
+        },
+        {
+          "id": "c",
+          "text": "Python-0"
+        },
+        {
+          "id": "d",
+          "text": "Python-2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-3이다.",
+      "code": "n = 3\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q022",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "int False"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "int True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 4\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q023",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "pytho"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 pytho이다.",
+      "code": "n = 5\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q024",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 0"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 2 0이다.",
+      "code": "n = 6\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q025",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 4이다.",
+      "code": "n = 2\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q026",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "합격"
+        },
+        {
+          "id": "c",
+          "text": "재시험"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 재시험이다.",
+      "code": "n = 3\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q027",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "True False"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 4\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q028",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 6이다.",
+      "code": "n = 5\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q029",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 12이다.",
+      "code": "n = 6\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q030",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1]이다.",
+      "code": "n = 2\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q031",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-0"
+        },
+        {
+          "id": "c",
+          "text": "Python-4"
+        },
+        {
+          "id": "d",
+          "text": "Python-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-4이다.",
+      "code": "n = 4\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q032",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "int True"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 5\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q033",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "p"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "python"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 6\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q034",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "2 1"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 2 1이다.",
+      "code": "n = 7\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q035",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 5이다.",
+      "code": "n = 3\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q036",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "재시험"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "합격"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 재시험이다.",
+      "code": "n = 4\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q037",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True False"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "True True"
+        },
+        {
+          "id": "d",
+          "text": "False False"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 5\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q038",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 6이다.",
+      "code": "n = 6\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q039",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 16이다.",
+      "code": "n = 7\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q040",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[1]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 3\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q041",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-5"
+        },
+        {
+          "id": "c",
+          "text": "Python-0"
+        },
+        {
+          "id": "d",
+          "text": "Python-2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-5이다.",
+      "code": "n = 5\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q042",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int False"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "int True"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 6\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q043",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "p"
+        },
+        {
+          "id": "b",
+          "text": "python"
+        },
+        {
+          "id": "c",
+          "text": "py"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 7\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q044",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 2"
+        },
+        {
+          "id": "b",
+          "text": "0 2"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 2 2이다.",
+      "code": "n = 8\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q045",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 6이다.",
+      "code": "n = 4\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q046",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "합격"
+        },
+        {
+          "id": "d",
+          "text": "재시험"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 5\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q047",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True True"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True True이다.",
+      "code": "n = 6\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q048",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 12이다.",
+      "code": "n = 7\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q049",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 20이다.",
+      "code": "n = 8\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q050",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 4\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q051",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-2"
+        },
+        {
+          "id": "b",
+          "text": "Python-1"
+        },
+        {
+          "id": "c",
+          "text": "Python-6"
+        },
+        {
+          "id": "d",
+          "text": "Python-0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-6이다.",
+      "code": "n = 6\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q052",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "int True"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 7\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q053",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "python"
+        },
+        {
+          "id": "b",
+          "text": "p"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "py"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 8\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q054",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "3 0"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 3 0이다.",
+      "code": "n = 9\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q055",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 7이다.",
+      "code": "n = 5\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q056",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "재시험"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 6\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q057",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True True"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 7\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q058",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 12이다.",
+      "code": "n = 8\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q059",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 25이다.",
+      "code": "n = 9\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q060",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2, 4]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4]이다.",
+      "code": "n = 5\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q061",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-0"
+        },
+        {
+          "id": "b",
+          "text": "Python-2"
+        },
+        {
+          "id": "c",
+          "text": "Python-7"
+        },
+        {
+          "id": "d",
+          "text": "Python-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-7이다.",
+      "code": "n = 7\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q062",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "int True"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 8\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q063",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "python"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 9\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q064",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 2"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "3 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 3 1이다.",
+      "code": "n = 10\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q065",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 8이다.",
+      "code": "n = 6\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q066",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "합격"
+        },
+        {
+          "id": "d",
+          "text": "재시험"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 7\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q067",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "True False"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True False이다.",
+      "code": "n = 8\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q068",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 20이다.",
+      "code": "n = 9\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q069",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 30이다.",
+      "code": "n = 10\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q070",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4, 5]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5]이다.",
+      "code": "n = 6\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q071",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-8"
+        },
+        {
+          "id": "b",
+          "text": "Python-0"
+        },
+        {
+          "id": "c",
+          "text": "Python-1"
+        },
+        {
+          "id": "d",
+          "text": "Python-2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-8이다.",
+      "code": "n = 8\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q072",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int True"
+        },
+        {
+          "id": "b",
+          "text": "int False"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 9\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q073",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "p"
+        },
+        {
+          "id": "c",
+          "text": "python"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 10\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q074",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 2"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 3 2이다.",
+      "code": "n = 11\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q075",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 9이다.",
+      "code": "n = 7\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q076",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "재시험"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 8\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q077",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "True False"
+        },
+        {
+          "id": "c",
+          "text": "True True"
+        },
+        {
+          "id": "d",
+          "text": "False True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False True이다.",
+      "code": "n = 9\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q078",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 20이다.",
+      "code": "n = 10\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q079",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 36이다.",
+      "code": "n = 11\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q080",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4, 5]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5]이다.",
+      "code": "n = 7\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q081",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-2"
+        },
+        {
+          "id": "b",
+          "text": "Python-0"
+        },
+        {
+          "id": "c",
+          "text": "Python-9"
+        },
+        {
+          "id": "d",
+          "text": "Python-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-9이다.",
+      "code": "n = 9\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q082",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int True"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "int False"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 10\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q083",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "python"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 11\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q084",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "4 0"
+        },
+        {
+          "id": "d",
+          "text": "0 2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 4 0이다.",
+      "code": "n = 12\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q085",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 10이다.",
+      "code": "n = 8\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q086",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "합격"
+        },
+        {
+          "id": "d",
+          "text": "재시험"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 9\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q087",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True True"
+        },
+        {
+          "id": "b",
+          "text": "False False"
+        },
+        {
+          "id": "c",
+          "text": "True False"
+        },
+        {
+          "id": "d",
+          "text": "False True"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True False이다.",
+      "code": "n = 10\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q088",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 30이다.",
+      "code": "n = 11\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q089",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 42이다.",
+      "code": "n = 12\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q090",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2, 4, 5, 7]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7]이다.",
+      "code": "n = 8\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q091",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-10"
+        },
+        {
+          "id": "b",
+          "text": "Python-2"
+        },
+        {
+          "id": "c",
+          "text": "Python-0"
+        },
+        {
+          "id": "d",
+          "text": "Python-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-10이다.",
+      "code": "n = 10\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q092",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "int True"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 11\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q093",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "p"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "python"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 12\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q094",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "0 2"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "4 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 4 1이다.",
+      "code": "n = 13\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q095",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 11이다.",
+      "code": "n = 9\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q096",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "재시험"
+        },
+        {
+          "id": "d",
+          "text": "합격"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 10\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q097",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "True True"
+        },
+        {
+          "id": "c",
+          "text": "False True"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 11\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q098",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 30이다.",
+      "code": "n = 12\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q099",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 49이다.",
+      "code": "n = 13\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q100",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4, 5, 7, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8]이다.",
+      "code": "n = 9\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q101",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-11"
+        },
+        {
+          "id": "b",
+          "text": "Python-0"
+        },
+        {
+          "id": "c",
+          "text": "Python-2"
+        },
+        {
+          "id": "d",
+          "text": "Python-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-11이다.",
+      "code": "n = 11\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q102",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "int False"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "int True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 12\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q103",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "python"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 13\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q104",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 2"
+        },
+        {
+          "id": "b",
+          "text": "4 2"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 4 2이다.",
+      "code": "n = 14\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q105",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 12이다.",
+      "code": "n = 10\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q106",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "합격"
+        },
+        {
+          "id": "d",
+          "text": "재시험"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 11\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q107",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True False"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True True이다.",
+      "code": "n = 12\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q108",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 42이다.",
+      "code": "n = 13\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q109",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "56"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 56이다.",
+      "code": "n = 14\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q110",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2, 4, 5, 7, 8]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8]이다.",
+      "code": "n = 10\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q111",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-12"
+        },
+        {
+          "id": "c",
+          "text": "Python-2"
+        },
+        {
+          "id": "d",
+          "text": "Python-0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-12이다.",
+      "code": "n = 12\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q112",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "int True"
+        },
+        {
+          "id": "c",
+          "text": "int False"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 13\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q113",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "python"
+        },
+        {
+          "id": "b",
+          "text": "p"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "py"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 14\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q114",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 2"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "5 0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 5 0이다.",
+      "code": "n = 15\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q115",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 13이다.",
+      "code": "n = 11\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q116",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시험"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "합격"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 12\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q117",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True False"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 13\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q118",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 42이다.",
+      "code": "n = 14\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q119",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "64"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 64이다.",
+      "code": "n = 15\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q120",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2, 4, 5, 7, 8, 10]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10]이다.",
+      "code": "n = 11\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q121",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-13"
+        },
+        {
+          "id": "b",
+          "text": "Python-1"
+        },
+        {
+          "id": "c",
+          "text": "Python-0"
+        },
+        {
+          "id": "d",
+          "text": "Python-2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-13이다.",
+      "code": "n = 13\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q122",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "int False"
+        },
+        {
+          "id": "c",
+          "text": "int True"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 14\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q123",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "python"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 15\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q124",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 1"
+        },
+        {
+          "id": "b",
+          "text": "0 2"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 5 1이다.",
+      "code": "n = 16\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q125",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 14이다.",
+      "code": "n = 12\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q126",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "재시험"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 13\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q127",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False True"
+        },
+        {
+          "id": "b",
+          "text": "True True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True False이다.",
+      "code": "n = 14\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q128",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 56이다.",
+      "code": "n = 15\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q129",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "72"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 72이다.",
+      "code": "n = 16\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q130",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11]이다.",
+      "code": "n = 12\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q131",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-2"
+        },
+        {
+          "id": "c",
+          "text": "Python-0"
+        },
+        {
+          "id": "d",
+          "text": "Python-14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-14이다.",
+      "code": "n = 14\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q132",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "int False"
+        },
+        {
+          "id": "d",
+          "text": "int True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 15\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q133",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "python"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 16\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q134",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 0"
+        },
+        {
+          "id": "b",
+          "text": "5 2"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 5 2이다.",
+      "code": "n = 17\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q135",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 15이다.",
+      "code": "n = 13\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q136",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "합격"
+        },
+        {
+          "id": "c",
+          "text": "재시험"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 14\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q137",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "True False"
+        },
+        {
+          "id": "c",
+          "text": "False True"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False True이다.",
+      "code": "n = 15\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q138",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "56"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 56이다.",
+      "code": "n = 16\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q139",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "81"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 81이다.",
+      "code": "n = 17\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q140",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11]이다.",
+      "code": "n = 13\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q141",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-0"
+        },
+        {
+          "id": "b",
+          "text": "Python-1"
+        },
+        {
+          "id": "c",
+          "text": "Python-2"
+        },
+        {
+          "id": "d",
+          "text": "Python-15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-15이다.",
+      "code": "n = 15\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q142",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int True"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "int False"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 16\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q143",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "python"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "py"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 17\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q144",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 1"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "6 0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 6 0이다.",
+      "code": "n = 18\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q145",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 16이다.",
+      "code": "n = 14\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q146",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시험"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "합격"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 15\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q147",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "True True"
+        },
+        {
+          "id": "c",
+          "text": "True False"
+        },
+        {
+          "id": "d",
+          "text": "False True"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True False이다.",
+      "code": "n = 16\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q148",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "72"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 72이다.",
+      "code": "n = 17\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q149",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "90"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 90이다.",
+      "code": "n = 18\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q150",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11, 13]"
+        },
+        {
+          "id": "c",
+          "text": "[1]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11, 13]이다.",
+      "code": "n = 14\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q151",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-0"
+        },
+        {
+          "id": "b",
+          "text": "Python-2"
+        },
+        {
+          "id": "c",
+          "text": "Python-16"
+        },
+        {
+          "id": "d",
+          "text": "Python-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-16이다.",
+      "code": "n = 16\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q152",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "int True"
+        },
+        {
+          "id": "c",
+          "text": "int False"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 17\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q153",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "python"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 18\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q154",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 2"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "6 1"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 6 1이다.",
+      "code": "n = 19\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q155",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 17이다.",
+      "code": "n = 15\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q156",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "재시험"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 16\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q157",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False True"
+        },
+        {
+          "id": "b",
+          "text": "False False"
+        },
+        {
+          "id": "c",
+          "text": "True True"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 17\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q158",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 72이다.",
+      "code": "n = 18\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q159",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 100이다.",
+      "code": "n = 19\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q160",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11, 13, 14]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11, 13, 14]이다.",
+      "code": "n = 15\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q161",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-0"
+        },
+        {
+          "id": "c",
+          "text": "Python-2"
+        },
+        {
+          "id": "d",
+          "text": "Python-17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-17이다.",
+      "code": "n = 17\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q162",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "int True"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 18\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q163",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "py"
+        },
+        {
+          "id": "b",
+          "text": "python"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 19\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q164",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 2"
+        },
+        {
+          "id": "b",
+          "text": "6 2"
+        },
+        {
+          "id": "c",
+          "text": "0 1"
+        },
+        {
+          "id": "d",
+          "text": "0 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 6 2이다.",
+      "code": "n = 20\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q165",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 18이다.",
+      "code": "n = 16\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q166",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "재시험"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 17\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q167",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True True"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True True이다.",
+      "code": "n = 18\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q168",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "90"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 90이다.",
+      "code": "n = 19\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q169",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "110"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 110이다.",
+      "code": "n = 20\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q170",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11, 13, 14]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11, 13, 14]이다.",
+      "code": "n = 16\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q171",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-2"
+        },
+        {
+          "id": "b",
+          "text": "Python-18"
+        },
+        {
+          "id": "c",
+          "text": "Python-0"
+        },
+        {
+          "id": "d",
+          "text": "Python-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-18이다.",
+      "code": "n = 18\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q172",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "int True"
+        },
+        {
+          "id": "d",
+          "text": "int False"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 19\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q173",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "python"
+        },
+        {
+          "id": "c",
+          "text": "py"
+        },
+        {
+          "id": "d",
+          "text": "p"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 20\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q174",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 2"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "7 0"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 7 0이다.",
+      "code": "n = 21\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q175",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 19이다.",
+      "code": "n = 17\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q176",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "재시험"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "합격"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 18\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q177",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False True"
+        },
+        {
+          "id": "b",
+          "text": "True True"
+        },
+        {
+          "id": "c",
+          "text": "False False"
+        },
+        {
+          "id": "d",
+          "text": "True False"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False False이다.",
+      "code": "n = 19\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q178",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "90"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 90이다.",
+      "code": "n = 20\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q179",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "121"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 121이다.",
+      "code": "n = 21\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q180",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16]이다.",
+      "code": "n = 17\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q181",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-1"
+        },
+        {
+          "id": "b",
+          "text": "Python-19"
+        },
+        {
+          "id": "c",
+          "text": "Python-2"
+        },
+        {
+          "id": "d",
+          "text": "Python-0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-19이다.",
+      "code": "n = 19\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q182",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "int True"
+        },
+        {
+          "id": "c",
+          "text": "int False"
+        },
+        {
+          "id": "d",
+          "text": "예외가 발생한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 20\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q183",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "python"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 21\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q184",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 1"
+        },
+        {
+          "id": "b",
+          "text": "0 0"
+        },
+        {
+          "id": "c",
+          "text": "0 2"
+        },
+        {
+          "id": "d",
+          "text": "0 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 7 1이다.",
+      "code": "n = 22\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q185",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 20이다.",
+      "code": "n = 18\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q186",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합격"
+        },
+        {
+          "id": "b",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "재시험"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 19\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q187",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "True False"
+        },
+        {
+          "id": "b",
+          "text": "True True"
+        },
+        {
+          "id": "c",
+          "text": "False True"
+        },
+        {
+          "id": "d",
+          "text": "False False"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 True False이다.",
+      "code": "n = 20\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q188",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "110"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 110이다.",
+      "code": "n = 21\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q189",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "132"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 132이다.",
+      "code": "n = 22\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q190",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17]이다.",
+      "code": "n = 18\nprint([x for x in range(n) if x % 3 != 0])"
+    },
+    {
+      "id": "python-s01-q191",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "Day 1 · 개발 환경과 첫 출력. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Python-0"
+        },
+        {
+          "id": "b",
+          "text": "Python-2"
+        },
+        {
+          "id": "c",
+          "text": "Python-1"
+        },
+        {
+          "id": "d",
+          "text": "Python-20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sep는 출력 항목 사이에 들어간다. 이 입력에서 출력은 Python-20이다.",
+      "code": "n = 20\nprint('Python', n, sep='-')"
+    },
+    {
+      "id": "python-s01-q192",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "Day 2 · 변수와 기본 자료형. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "b",
+          "text": "int False"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "int True"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정수의 자료형은 int이고 0만 거짓으로 평가된다. 이 입력에서 출력은 int True이다.",
+      "code": "n = 21\nprint(type(n).__name__, bool(n))"
+    },
+    {
+      "id": "python-s01-q193",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "Day 3 · 문자열 다루기. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "python"
+        },
+        {
+          "id": "b",
+          "text": "py"
+        },
+        {
+          "id": "c",
+          "text": "p"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬라이스의 끝 인덱스는 포함되지 않는다. 이 입력에서 출력은 python이다.",
+      "code": "n = 22\nprint('python'[:n])"
+    },
+    {
+      "id": "python-s01-q194",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "Day 4 · 숫자와 연산자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 2"
+        },
+        {
+          "id": "b",
+          "text": "0 1"
+        },
+        {
+          "id": "c",
+          "text": "0 0"
+        },
+        {
+          "id": "d",
+          "text": "0 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "//는 내림 나눗셈이고 %는 나머지를 계산한다. 이 입력에서 출력은 7 2이다.",
+      "code": "n = 23\nprint(n // 3, n % 3)"
+    },
+    {
+      "id": "python-s01-q195",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "Day 5 · 입력과 형 변환. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 입력을 int로 변환하면 정수 덧셈을 할 수 있다. 이 입력에서 출력은 21이다.",
+      "code": "n = 19\nprint(int(str(n)) + 2)"
+    },
+    {
+      "id": "python-s01-q196",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "Day 6 · 조건문 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재시험"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "예외가 발생한다"
+        },
+        {
+          "id": "d",
+          "text": "합격"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "조건식은 경계값 5를 포함한다. 이 입력에서 출력은 합격이다.",
+      "code": "n = 20\nprint('합격' if n >= 5 else '재시험')"
+    },
+    {
+      "id": "python-s01-q197",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "Day 7 · 다중 조건과 논리 연산. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "False False"
+        },
+        {
+          "id": "b",
+          "text": "False True"
+        },
+        {
+          "id": "c",
+          "text": "True False"
+        },
+        {
+          "id": "d",
+          "text": "True True"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "and는 두 조건을, or는 하나 이상의 조건을 요구한다. 이 입력에서 출력은 False True이다.",
+      "code": "n = 21\nprint(n % 2 == 0 and n > 4, n % 3 == 0 or n == 1)"
+    },
+    {
+      "id": "python-s01-q198",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "Day 8 · for 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "110"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "range의 종료값은 포함되지 않으며 간격은 2다. 이 입력에서 출력은 110이다.",
+      "code": "n = 22\nprint(sum(range(0, n, 2)))"
+    },
+    {
+      "id": "python-s01-q199",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "Day 9 · while 반복문. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "144"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반복마다 n을 2씩 줄이며 양수인 동안만 합산한다. 이 입력에서 출력은 144이다.",
+      "code": "n = 23\ntotal = 0\nwhile n > 0:\n    total += n\n    n -= 2\nprint(total)"
+    },
+    {
+      "id": "python-s01-q200",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "Day 10 · 기초 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "종료값을 제외하고 3의 배수가 아닌 값만 남긴다. 이 입력에서 출력은 [1, 2, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17]이다.",
+      "code": "n = 19\nprint([x for x in range(n) if x % 3 != 0])"
+    }
+  ]
+}

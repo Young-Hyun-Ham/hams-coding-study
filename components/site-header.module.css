@@ -123,6 +123,26 @@
 }
 .userMenu {
   position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.aiStatus {
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 4px 8px;
+  background: var(--control-bg);
+  color: var(--muted-text);
+}
+.aiStatus[data-enabled="true"] {
+  color: #047857;
+  background: #d1fae5;
+}
+:global(html[data-theme-resolved="dark"]) .aiStatus[data-enabled="true"] {
+  color: #6ee7b7;
+  background: #064e3b;
 }
 .userButton {
   display: flex;
@@ -275,6 +295,12 @@
   }
 }
 @media (max-width: 390px) {
+  .inner, .userMenu {
+    gap: 5px;
+  }
+  .aiStatus {
+    padding: 4px 6px;
+  }
   .actions {
     gap: 7px;
   }

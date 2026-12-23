@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python-langgraph",
+  "stage": 4,
+  "questions": [
+    {
+      "id": "python-langgraph-s04-q001",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 각 단계의 전체 상태 스냅샷을 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "get_state_history"
+        },
+        {
+          "id": "b",
+          "text": "values"
+        },
+        {
+          "id": "c",
+          "text": "이벤트 필터링"
+        },
+        {
+          "id": "d",
+          "text": "astream"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다."
+    },
+    {
+      "id": "python-langgraph-s04-q002",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 노드별 상태 변경분을 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "updates"
+        },
+        {
+          "id": "b",
+          "text": "get_state_history"
+        },
+        {
+          "id": "c",
+          "text": "debug"
+        },
+        {
+          "id": "d",
+          "text": "custom"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다."
+    },
+    {
+      "id": "python-langgraph-s04-q003",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 모델의 메시지 조각과 메타데이터를 스트리밍한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "get_state"
+        },
+        {
+          "id": "b",
+          "text": "update_state"
+        },
+        {
+          "id": "c",
+          "text": "messages"
+        },
+        {
+          "id": "d",
+          "text": "custom"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다."
+    },
+    {
+      "id": "python-langgraph-s04-q004",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 노드가 직접 작성한 이벤트를 스트리밍한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "custom"
+        },
+        {
+          "id": "b",
+          "text": "update_state"
+        },
+        {
+          "id": "c",
+          "text": "debug"
+        },
+        {
+          "id": "d",
+          "text": "updates"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다."
+    },
+    {
+      "id": "python-langgraph-s04-q005",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 비동기 반복으로 그래프 출력을 소비한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "astream"
+        },
+        {
+          "id": "b",
+          "text": "get_state_history"
+        },
+        {
+          "id": "c",
+          "text": "values"
+        },
+        {
+          "id": "d",
+          "text": "이벤트 필터링"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다."
+    },
+    {
+      "id": "python-langgraph-s04-q006",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 작업 시작과 결과 등 상세 실행 정보를 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "update_state"
+        },
+        {
+          "id": "b",
+          "text": "values"
+        },
+        {
+          "id": "c",
+          "text": "debug"
+        },
+        {
+          "id": "d",
+          "text": "messages"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다."
+    },
+    {
+      "id": "python-langgraph-s04-q007",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 저장된 상태 이력을 조회한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "updates"
+        },
+        {
+          "id": "b",
+          "text": "get_state_history"
+        },
+        {
+          "id": "c",
+          "text": "이벤트 필터링"
+        },
+        {
+          "id": "d",
+          "text": "astream"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다."
+    },
+    {
+      "id": "python-langgraph-s04-q008",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 지정한 실행의 상태 스냅샷을 조회한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "astream"
+        },
+        {
+          "id": "b",
+          "text": "updates"
+        },
+        {
+          "id": "c",
+          "text": "values"
+        },
+        {
+          "id": "d",
+          "text": "get_state"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다."
+    },
+    {
+      "id": "python-langgraph-s04-q009",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 그래프를 실행하지 않고 상태 변경을 기록할 수 있다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "debug"
+        },
+        {
+          "id": "b",
+          "text": "update_state"
+        },
+        {
+          "id": "c",
+          "text": "이벤트 필터링"
+        },
+        {
+          "id": "d",
+          "text": "messages"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다."
+    },
+    {
+      "id": "python-langgraph-s04-q010",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 관심 있는 종류의 이벤트만 선택한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "get_state"
+        },
+        {
+          "id": "b",
+          "text": "custom"
+        },
+        {
+          "id": "c",
+          "text": "이벤트 필터링"
+        },
+        {
+          "id": "d",
+          "text": "messages"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다."
+    },
+    {
+      "id": "python-langgraph-s04-q011",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Python LangGraph에서 ‘values’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "노드가 직접 작성한 이벤트를 스트리밍한다"
+        },
+        {
+          "id": "b",
+          "text": "노드별 상태 변경분을 전달한다"
+        },
+        {
+          "id": "c",
+          "text": "각 단계의 전체 상태 스냅샷을 전달한다"
+        },
+        {
+          "id": "d",
+          "text": "저장된 상태 이력을 조회한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다."
+    },
+    {
+      "id": "python-langgraph-s04-q012",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Python LangGraph에서 ‘updates’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "작업 시작과 결과 등 상세 실행 정보를 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "비동기 반복으로 그래프 출력을 소비한다"
+        },
+        {
+          "id": "c",
+          "text": "그래프를 실행하지 않고 상태 변경을 기록할 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "노드별 상태 변경분을 전달한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다."
+    },
+    {
+      "id": "python-langgraph-s04-q013",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Python LangGraph에서 ‘messages’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "그래프를 실행하지 않고 상태 변경을 기록할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "각 단계의 전체 상태 스냅샷을 전달한다"
+        },
+        {
+          "id": "c",
+          "text": "모델의 메시지 조각과 메타데이터를 스트리밍한다"
+        },
+        {
+          "id": "d",
+          "text": "관심 있는 종류의 이벤트만 선택한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다."
+    },
+    {
+      "id": "python-langgraph-s04-q014",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Python LangGraph에서 ‘custom’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "지정한 실행의 상태 스냅샷을 조회한다"
+        },
+        {
+          "id": "b",
+          "text": "그래프를 실행하지 않고 상태 변경을 기록할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "관심 있는 종류의 이벤트만 선택한다"
+        },
+        {
+          "id": "d",
+          "text": "노드가 직접 작성한 이벤트를 스트리밍한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다."
+    },
+    {
+      "id": "python-langgraph-s04-q015",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Python LangGraph에서 ‘astream’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "관심 있는 종류의 이벤트만 선택한다"
+        },
+        {
+          "id": "b",
+          "text": "비동기 반복으로 그래프 출력을 소비한다"
+        },
+        {
+          "id": "c",
+          "text": "지정한 실행의 상태 스냅샷을 조회한다"
+        },
+        {
+          "id": "d",
+          "text": "노드별 상태 변경분을 전달한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다."
+    },
+    {
+      "id": "python-langgraph-s04-q016",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Python LangGraph에서 ‘debug’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "작업 시작과 결과 등 상세 실행 정보를 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "지정한 실행의 상태 스냅샷을 조회한다"
+        },
+        {
+          "id": "c",
+          "text": "모델의 메시지 조각과 메타데이터를 스트리밍한다"
+        },
+        {
+          "id": "d",
+          "text": "노드가 직접 작성한 이벤트를 스트리밍한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다."
+    },
+    {
+      "id": "python-langgraph-s04-q017",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Python LangGraph에서 ‘get_state_history’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "노드가 직접 작성한 이벤트를 스트리밍한다"
+        },
+        {
+          "id": "b",
+          "text": "각 단계의 전체 상태 스냅샷을 전달한다"
+        },
+        {
+          "id": "c",
+          "text": "저장된 상태 이력을 조회한다"
+        },
+        {
+          "id": "d",
+          "text": "지정한 실행의 상태 스냅샷을 조회한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다."
+    },
+    {
+      "id": "python-langgraph-s04-q018",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Python LangGraph에서 ‘get_state’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "그래프를 실행하지 않고 상태 변경을 기록할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "각 단계의 전체 상태 스냅샷을 전달한다"
+        },
+        {
+          "id": "c",
+          "text": "모델의 메시지 조각과 메타데이터를 스트리밍한다"
+        },
+        {
+          "id": "d",
+          "text": "지정한 실행의 상태 스냅샷을 조회한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다."
+    },
+    {
+      "id": "python-langgraph-s04-q019",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Python LangGraph에서 ‘update_state’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "그래프를 실행하지 않고 상태 변경을 기록할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "각 단계의 전체 상태 스냅샷을 전달한다"
+        },
+        {
+          "id": "c",
+          "text": "관심 있는 종류의 이벤트만 선택한다"
+        },
+        {
+          "id": "d",
+          "text": "노드가 직접 작성한 이벤트를 스트리밍한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다."
+    },
+    {
+      "id": "python-langgraph-s04-q020",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Python LangGraph에서 ‘이벤트 필터링’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "비동기 반복으로 그래프 출력을 소비한다"
+        },
+        {
+          "id": "b",
+          "text": "관심 있는 종류의 이벤트만 선택한다"
+        },
+        {
+          "id": "c",
+          "text": "노드가 직접 작성한 이벤트를 스트리밍한다"
+        },
+        {
+          "id": "d",
+          "text": "그래프를 실행하지 않고 상태 변경을 기록할 수 있다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다."
+    },
+    {
+      "id": "python-langgraph-s04-q021",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 4 → 3, 7 → 6 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q022",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 11일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 11 → 22, 14 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q023",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "41"
+        },
+        {
+          "id": "c",
+          "text": "38"
+        },
+        {
+          "id": "d",
+          "text": "39"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 18 → 36, 21 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q024",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "27"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 10 → 27, 13 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q025",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "139"
+        },
+        {
+          "id": "b",
+          "text": "137"
+        },
+        {
+          "id": "c",
+          "text": "138"
+        },
+        {
+          "id": "d",
+          "text": "136"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 17 → 136, 20 → 190 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q026",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q027",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 16 → 15, 19 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q028",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 8 → 11, 11 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q029",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 15 → 20, 18 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q030",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q031",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 17 → 16, 20 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q032",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q033",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "결과가 32일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q034",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "결과가 21일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 8 → 21, 11 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q035",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "결과가 105일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 15 → 105, 18 → 153 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q036",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q037",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "결과가 13일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 14 → 13, 17 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q038",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "결과가 9일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 6 → 9, 9 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q039",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 13 → 18, 16 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q040",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 5 → 10, 8 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q041",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "18 → 17"
+        },
+        {
+          "id": "c",
+          "text": "17 → 18"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 15 → 14, 18 → 17 (입력 n → 결과). 올바른 대응은 18 → 17, 17 → 16, 16 → 15, 15 → 14이다."
+    },
+    {
+      "id": "python-langgraph-s04-q042",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 22"
+        },
+        {
+          "id": "b",
+          "text": "7 → 16"
+        },
+        {
+          "id": "c",
+          "text": "8 → 16"
+        },
+        {
+          "id": "d",
+          "text": "10 → 23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 7 → 14, 10 → 20 (입력 n → 결과). 올바른 대응은 8 → 16, 7 → 14, 10 → 20, 9 → 18이다."
+    },
+    {
+      "id": "python-langgraph-s04-q043",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 38"
+        },
+        {
+          "id": "b",
+          "text": "15 → 32"
+        },
+        {
+          "id": "c",
+          "text": "14 → 28"
+        },
+        {
+          "id": "d",
+          "text": "16 → 35"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 14 → 28, 17 → 34 (입력 n → 결과). 올바른 대응은 14 → 28, 15 → 30, 16 → 32, 17 → 34이다."
+    },
+    {
+      "id": "python-langgraph-s04-q044",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 25"
+        },
+        {
+          "id": "b",
+          "text": "9 → 26"
+        },
+        {
+          "id": "c",
+          "text": "7 → 21"
+        },
+        {
+          "id": "d",
+          "text": "6 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 6 → 15, 9 → 24 (입력 n → 결과). 올바른 대응은 6 → 15, 9 → 24, 7 → 18, 8 → 21이다."
+    },
+    {
+      "id": "python-langgraph-s04-q045",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 123"
+        },
+        {
+          "id": "b",
+          "text": "13 → 78"
+        },
+        {
+          "id": "c",
+          "text": "14 → 95"
+        },
+        {
+          "id": "d",
+          "text": "15 → 107"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 13 → 78, 16 → 120 (입력 n → 결과). 올바른 대응은 13 → 78, 15 → 105, 16 → 120, 14 → 91이다."
+    },
+    {
+      "id": "python-langgraph-s04-q046",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 16"
+        },
+        {
+          "id": "b",
+          "text": "6 → 12"
+        },
+        {
+          "id": "c",
+          "text": "8 → 19"
+        },
+        {
+          "id": "d",
+          "text": "5 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 5 → 10, 8 → 16 (입력 n → 결과). 올바른 대응은 6 → 12, 7 → 14, 8 → 16, 5 → 10이다."
+    },
+    {
+      "id": "python-langgraph-s04-q047",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "14 → 13"
+        },
+        {
+          "id": "c",
+          "text": "13 → 15"
+        },
+        {
+          "id": "d",
+          "text": "12 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 12 → 11, 15 → 14 (입력 n → 결과). 올바른 대응은 14 → 13, 12 → 11, 13 → 12, 15 → 14이다."
+    },
+    {
+      "id": "python-langgraph-s04-q048",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 12"
+        },
+        {
+          "id": "b",
+          "text": "5 → 10"
+        },
+        {
+          "id": "c",
+          "text": "4 → 11"
+        },
+        {
+          "id": "d",
+          "text": "7 → 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 4 → 7, 7 → 10 (입력 n → 결과). 올바른 대응은 7 → 10, 5 → 8, 6 → 9, 4 → 7이다."
+    },
+    {
+      "id": "python-langgraph-s04-q049",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 18"
+        },
+        {
+          "id": "b",
+          "text": "13 → 22"
+        },
+        {
+          "id": "c",
+          "text": "12 → 20"
+        },
+        {
+          "id": "d",
+          "text": "14 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 11 → 16, 14 → 19 (입력 n → 결과). 올바른 대응은 14 → 19, 11 → 16, 12 → 17, 13 → 18이다."
+    },
+    {
+      "id": "python-langgraph-s04-q050",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 43"
+        },
+        {
+          "id": "b",
+          "text": "18 → 38"
+        },
+        {
+          "id": "c",
+          "text": "19 → 42"
+        },
+        {
+          "id": "d",
+          "text": "21 → 42"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 18 → 36, 21 → 42 (입력 n → 결과). 올바른 대응은 21 → 42, 18 → 36, 20 → 40, 19 → 38이다."
+    },
+    {
+      "id": "python-langgraph-s04-q051",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 15"
+        },
+        {
+          "id": "b",
+          "text": "15 → 14"
+        },
+        {
+          "id": "c",
+          "text": "14 → 14"
+        },
+        {
+          "id": "d",
+          "text": "13 → 12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 13 → 12, 16 → 15 (입력 n → 결과). 올바른 대응은 14 → 13, 15 → 14, 13 → 12, 16 → 15이다."
+    },
+    {
+      "id": "python-langgraph-s04-q052",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 10"
+        },
+        {
+          "id": "b",
+          "text": "6 → 12"
+        },
+        {
+          "id": "c",
+          "text": "8 → 17"
+        },
+        {
+          "id": "d",
+          "text": "7 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 5 → 10, 8 → 16 (입력 n → 결과). 올바른 대응은 8 → 16, 6 → 12, 5 → 10, 7 → 14이다."
+    },
+    {
+      "id": "python-langgraph-s04-q053",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 27"
+        },
+        {
+          "id": "b",
+          "text": "14 → 28"
+        },
+        {
+          "id": "c",
+          "text": "12 → 24"
+        },
+        {
+          "id": "d",
+          "text": "15 → 30"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 12 → 24, 15 → 30 (입력 n → 결과). 올바른 대응은 13 → 26, 15 → 30, 14 → 28, 12 → 24이다."
+    },
+    {
+      "id": "python-langgraph-s04-q054",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 15"
+        },
+        {
+          "id": "b",
+          "text": "7 → 18"
+        },
+        {
+          "id": "c",
+          "text": "4 → 9"
+        },
+        {
+          "id": "d",
+          "text": "5 → 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 4 → 9, 7 → 18 (입력 n → 결과). 올바른 대응은 5 → 12, 4 → 9, 6 → 15, 7 → 18이다."
+    },
+    {
+      "id": "python-langgraph-s04-q055",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 56"
+        },
+        {
+          "id": "b",
+          "text": "12 → 66"
+        },
+        {
+          "id": "c",
+          "text": "14 → 91"
+        },
+        {
+          "id": "d",
+          "text": "13 → 78"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 11 → 55, 14 → 91 (입력 n → 결과). 올바른 대응은 11 → 55, 13 → 78, 12 → 66, 14 → 91이다."
+    },
+    {
+      "id": "python-langgraph-s04-q056",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 42"
+        },
+        {
+          "id": "b",
+          "text": "19 → 39"
+        },
+        {
+          "id": "c",
+          "text": "20 → 40"
+        },
+        {
+          "id": "d",
+          "text": "18 → 36"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 18 → 36, 21 → 42 (입력 n → 결과). 올바른 대응은 19 → 38, 20 → 40, 21 → 42, 18 → 36이다."
+    },
+    {
+      "id": "python-langgraph-s04-q057",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 11"
+        },
+        {
+          "id": "b",
+          "text": "13 → 12"
+        },
+        {
+          "id": "c",
+          "text": "11 → 10"
+        },
+        {
+          "id": "d",
+          "text": "10 → 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 10 → 9, 13 → 12 (입력 n → 결과). 올바른 대응은 10 → 9, 11 → 10, 13 → 12, 12 → 11이다."
+    },
+    {
+      "id": "python-langgraph-s04-q058",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 22"
+        },
+        {
+          "id": "b",
+          "text": "20 → 23"
+        },
+        {
+          "id": "c",
+          "text": "17 → 20"
+        },
+        {
+          "id": "d",
+          "text": "19 → 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 17 → 20, 20 → 23 (입력 n → 결과). 올바른 대응은 18 → 21, 20 → 23, 17 → 20, 19 → 22이다."
+    },
+    {
+      "id": "python-langgraph-s04-q059",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 15"
+        },
+        {
+          "id": "b",
+          "text": "11 → 17"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "9 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 9 → 14, 12 → 17 (입력 n → 결과). 올바른 대응은 11 → 16, 9 → 14, 12 → 17, 10 → 15이다."
+    },
+    {
+      "id": "python-langgraph-s04-q060",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 38"
+        },
+        {
+          "id": "b",
+          "text": "16 → 33"
+        },
+        {
+          "id": "c",
+          "text": "18 → 36"
+        },
+        {
+          "id": "d",
+          "text": "17 → 34"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 16 → 32, 19 → 38 (입력 n → 결과). 올바른 대응은 16 → 32, 18 → 36, 17 → 34, 19 → 38이다."
+    },
+    {
+      "id": "python-langgraph-s04-q061",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 14"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "10, 13"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 11 → 10, 14 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q062",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35, 43"
+        },
+        {
+          "id": "b",
+          "text": "37, 42"
+        },
+        {
+          "id": "c",
+          "text": "36, 41"
+        },
+        {
+          "id": "d",
+          "text": "36, 42"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 18 → 36, 21 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q063",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 26"
+        },
+        {
+          "id": "b",
+          "text": "19, 27"
+        },
+        {
+          "id": "c",
+          "text": "21, 26"
+        },
+        {
+          "id": "d",
+          "text": "20, 25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 10 → 20, 13 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q064",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47, 58"
+        },
+        {
+          "id": "b",
+          "text": "48, 57"
+        },
+        {
+          "id": "c",
+          "text": "48, 56"
+        },
+        {
+          "id": "d",
+          "text": "49, 57"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 17 → 48, 20 → 57 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q065",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35, 67"
+        },
+        {
+          "id": "b",
+          "text": "36, 66"
+        },
+        {
+          "id": "c",
+          "text": "37, 66"
+        },
+        {
+          "id": "d",
+          "text": "36, 65"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 9 → 36, 12 → 66 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q066",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32, 38"
+        },
+        {
+          "id": "b",
+          "text": "33, 38"
+        },
+        {
+          "id": "c",
+          "text": "31, 39"
+        },
+        {
+          "id": "d",
+          "text": "32, 37"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q067",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 10"
+        },
+        {
+          "id": "b",
+          "text": "6, 11"
+        },
+        {
+          "id": "c",
+          "text": "7, 9"
+        },
+        {
+          "id": "d",
+          "text": "8, 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 8 → 7, 11 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q068",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 21"
+        },
+        {
+          "id": "b",
+          "text": "19, 21"
+        },
+        {
+          "id": "c",
+          "text": "18, 20"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 15 → 18, 18 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q069",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "12, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 7 → 12, 10 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q070",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "28, 34"
+        },
+        {
+          "id": "b",
+          "text": "27, 35"
+        },
+        {
+          "id": "c",
+          "text": "28, 33"
+        },
+        {
+          "id": "d",
+          "text": "29, 34"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 14 → 28, 17 → 34 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s04-q071",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 9 → 8, 12 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "python-langgraph-s04-q072",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 16 → 32, 19 → 38 (입력 n → 결과). 38 − 32 = 6."
+    },
+    {
+      "id": "python-langgraph-s04-q073",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 8 → 16, 11 → 22 (입력 n → 결과). 22 − 16 = 6."
+    },
+    {
+      "id": "python-langgraph-s04-q074",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 15 → 42, 18 → 51 (입력 n → 결과). 51 − 42 = 9."
+    },
+    {
+      "id": "python-langgraph-s04-q075",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 7 → 21, 10 → 45 (입력 n → 결과). 45 − 21 = 24."
+    },
+    {
+      "id": "python-langgraph-s04-q076",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 14 → 28, 17 → 34 (입력 n → 결과). 34 − 28 = 6."
+    },
+    {
+      "id": "python-langgraph-s04-q077",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 6 → 5, 9 → 8 (입력 n → 결과). 8 − 5 = 3."
+    },
+    {
+      "id": "python-langgraph-s04-q078",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 13 → 16, 16 → 19 (입력 n → 결과). 19 − 16 = 3."
+    },
+    {
+      "id": "python-langgraph-s04-q079",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 5 → 10, 8 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "python-langgraph-s04-q080",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 12 → 24, 15 → 30 (입력 n → 결과). 30 − 24 = 6."
+    },
+    {
+      "id": "python-langgraph-s04-q081",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 7일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 7 → 6, 10 → 9 (입력 n → 결과). 6 − (5) = 1."
+    },
+    {
+      "id": "python-langgraph-s04-q082",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 14일 때 결과를 30로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 14 → 28, 17 → 34 (입력 n → 결과). 28 − (30) = -2."
+    },
+    {
+      "id": "python-langgraph-s04-q083",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 6일 때 결과를 9로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 6 → 12, 9 → 18 (입력 n → 결과). 12 − (9) = 3."
+    },
+    {
+      "id": "python-langgraph-s04-q084",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 13일 때 결과를 40로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 13 → 36, 16 → 45 (입력 n → 결과). 36 − (40) = -4."
+    },
+    {
+      "id": "python-langgraph-s04-q085",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 5일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 5 → 10, 8 → 28 (입력 n → 결과). 10 − (5) = 5."
+    },
+    {
+      "id": "python-langgraph-s04-q086",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 12일 때 결과를 25로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 12 → 24, 15 → 30 (입력 n → 결과). 24 − (25) = -1."
+    },
+    {
+      "id": "python-langgraph-s04-q087",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 4일 때 결과를 1로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 4 → 3, 7 → 6 (입력 n → 결과). 3 − (1) = 2."
+    },
+    {
+      "id": "python-langgraph-s04-q088",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 11일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 11 → 14, 14 → 17 (입력 n → 결과). 14 − (17) = -3."
+    },
+    {
+      "id": "python-langgraph-s04-q089",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 18일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 18 → 23, 21 → 26 (입력 n → 결과). 23 − (19) = 4."
+    },
+    {
+      "id": "python-langgraph-s04-q090",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 10일 때 결과를 25로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 10 → 20, 13 → 26 (입력 n → 결과). 20 − (25) = -5."
+    },
+    {
+      "id": "python-langgraph-s04-q091",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 5 → 4, 8 → 7 (입력 n → 결과). 4 + 7 = 11."
+    },
+    {
+      "id": "python-langgraph-s04-q092",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 12일 때와 15일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "54"
+        },
+        {
+          "id": "b",
+          "text": "55"
+        },
+        {
+          "id": "c",
+          "text": "57"
+        },
+        {
+          "id": "d",
+          "text": "56"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 12 → 24, 15 → 30 (입력 n → 결과). 24 + 30 = 54."
+    },
+    {
+      "id": "python-langgraph-s04-q093",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 4 → 8, 7 → 14 (입력 n → 결과). 8 + 14 = 22."
+    },
+    {
+      "id": "python-langgraph-s04-q094",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "69"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "74"
+        },
+        {
+          "id": "d",
+          "text": "70"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 11 → 30, 14 → 39 (입력 n → 결과). 30 + 39 = 69."
+    },
+    {
+      "id": "python-langgraph-s04-q095",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "363"
+        },
+        {
+          "id": "b",
+          "text": "364"
+        },
+        {
+          "id": "c",
+          "text": "368"
+        },
+        {
+          "id": "d",
+          "text": "365"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 18 → 153, 21 → 210 (입력 n → 결과). 153 + 210 = 363."
+    },
+    {
+      "id": "python-langgraph-s04-q096",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "51"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 10 → 20, 13 → 26 (입력 n → 결과). 20 + 26 = 46."
+    },
+    {
+      "id": "python-langgraph-s04-q097",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "38"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 17 → 16, 20 → 19 (입력 n → 결과). 16 + 19 = 35."
+    },
+    {
+      "id": "python-langgraph-s04-q098",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 9 → 12, 12 → 15 (입력 n → 결과). 12 + 15 = 27."
+    },
+    {
+      "id": "python-langgraph-s04-q099",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "50"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 16 → 21, 19 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "python-langgraph-s04-q100",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "41"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "38"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 8 → 16, 11 → 22 (입력 n → 결과). 16 + 22 = 38."
+    }
+  ]
+}

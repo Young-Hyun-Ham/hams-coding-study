@@ -1,0 +1,2783 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python-langgraph",
+  "stage": 5,
+  "questions": [
+    {
+      "id": "python-langgraph-s05-q001",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 기존 항목 뒤에 새 항목들을 이어 붙인다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "감독 에이전트"
+        },
+        {
+          "id": "b",
+          "text": "Store"
+        },
+        {
+          "id": "c",
+          "text": "평가 데이터셋"
+        },
+        {
+          "id": "d",
+          "text": "목록 결합"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다."
+    },
+    {
+      "id": "python-langgraph-s05-q002",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 분기 기준을 평가해 경로 이름을 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "thread_id"
+        },
+        {
+          "id": "b",
+          "text": "ToolNode"
+        },
+        {
+          "id": "c",
+          "text": "서브그래프"
+        },
+        {
+          "id": "d",
+          "text": "라우터"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다."
+    },
+    {
+      "id": "python-langgraph-s05-q003",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 개별 작업에 넘긴 입력을 담는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서브그래프"
+        },
+        {
+          "id": "b",
+          "text": "Send.arg"
+        },
+        {
+          "id": "c",
+          "text": "interrupt"
+        },
+        {
+          "id": "d",
+          "text": "라우터"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다."
+    },
+    {
+      "id": "python-langgraph-s05-q004",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 입력별 변환 결과를 모아 집계한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Store"
+        },
+        {
+          "id": "b",
+          "text": "평가 데이터셋"
+        },
+        {
+          "id": "c",
+          "text": "Map-Reduce"
+        },
+        {
+          "id": "d",
+          "text": "감독 에이전트"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다."
+    },
+    {
+      "id": "python-langgraph-s05-q005",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 한 번에 전달되는 결과 조각이다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "평가 데이터셋"
+        },
+        {
+          "id": "b",
+          "text": "라우터"
+        },
+        {
+          "id": "c",
+          "text": "스트림 청크"
+        },
+        {
+          "id": "d",
+          "text": "서브그래프"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다."
+    },
+    {
+      "id": "python-langgraph-s05-q006",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 체크포인트를 대화 실행 흐름별로 구분한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "thread_id"
+        },
+        {
+          "id": "b",
+          "text": "Send.arg"
+        },
+        {
+          "id": "c",
+          "text": "목록 결합"
+        },
+        {
+          "id": "d",
+          "text": "평가 데이터셋"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다."
+    },
+    {
+      "id": "python-langgraph-s05-q007",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 여러 실행에서 공유할 장기 기억을 보관한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서브그래프"
+        },
+        {
+          "id": "b",
+          "text": "Store"
+        },
+        {
+          "id": "c",
+          "text": "스트림 청크"
+        },
+        {
+          "id": "d",
+          "text": "목록 결합"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다."
+    },
+    {
+      "id": "python-langgraph-s05-q008",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ToolNode"
+        },
+        {
+          "id": "b",
+          "text": "interrupt"
+        },
+        {
+          "id": "c",
+          "text": "서브그래프"
+        },
+        {
+          "id": "d",
+          "text": "Send.arg"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다."
+    },
+    {
+      "id": "python-langgraph-s05-q009",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 모델이 요청한 도구 호출을 실행한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서브그래프"
+        },
+        {
+          "id": "b",
+          "text": "ToolNode"
+        },
+        {
+          "id": "c",
+          "text": "목록 결합"
+        },
+        {
+          "id": "d",
+          "text": "Store"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다."
+    },
+    {
+      "id": "python-langgraph-s05-q010",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "interrupt"
+        },
+        {
+          "id": "b",
+          "text": "서브그래프"
+        },
+        {
+          "id": "c",
+          "text": "Store"
+        },
+        {
+          "id": "d",
+          "text": "평가 데이터셋"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다."
+    },
+    {
+      "id": "python-langgraph-s05-q011",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 실행 결과를 비교할 입력과 기준값을 담는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스트림 청크"
+        },
+        {
+          "id": "b",
+          "text": "평가 데이터셋"
+        },
+        {
+          "id": "c",
+          "text": "Send.arg"
+        },
+        {
+          "id": "d",
+          "text": "Map-Reduce"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다."
+    },
+    {
+      "id": "python-langgraph-s05-q012",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "다음 설명에 맞는 Python LangGraph 개념은? 여러 전문 에이전트에게 작업을 배정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "감독 에이전트"
+        },
+        {
+          "id": "b",
+          "text": "ToolNode"
+        },
+        {
+          "id": "c",
+          "text": "interrupt"
+        },
+        {
+          "id": "d",
+          "text": "Store"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다."
+    },
+    {
+      "id": "python-langgraph-s05-q013",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "Python LangGraph에서 ‘목록 결합’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 실행에서 공유할 장기 기억을 보관한다"
+        },
+        {
+          "id": "b",
+          "text": "기존 항목 뒤에 새 항목들을 이어 붙인다"
+        },
+        {
+          "id": "c",
+          "text": "외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다"
+        },
+        {
+          "id": "d",
+          "text": "모델이 요청한 도구 호출을 실행한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다."
+    },
+    {
+      "id": "python-langgraph-s05-q014",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "Python LangGraph에서 ‘라우터’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "실행 결과를 비교할 입력과 기준값을 담는다"
+        },
+        {
+          "id": "b",
+          "text": "분기 기준을 평가해 경로 이름을 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다"
+        },
+        {
+          "id": "d",
+          "text": "입력별 변환 결과를 모아 집계한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다."
+    },
+    {
+      "id": "python-langgraph-s05-q015",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "Python LangGraph에서 ‘Send.arg’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 전문 에이전트에게 작업을 배정한다"
+        },
+        {
+          "id": "b",
+          "text": "개별 작업에 넘긴 입력을 담는다"
+        },
+        {
+          "id": "c",
+          "text": "분기 기준을 평가해 경로 이름을 반환한다"
+        },
+        {
+          "id": "d",
+          "text": "체크포인트를 대화 실행 흐름별로 구분한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다."
+    },
+    {
+      "id": "python-langgraph-s05-q016",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "Python LangGraph에서 ‘Map-Reduce’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 전문 에이전트에게 작업을 배정한다"
+        },
+        {
+          "id": "b",
+          "text": "분기 기준을 평가해 경로 이름을 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "기존 항목 뒤에 새 항목들을 이어 붙인다"
+        },
+        {
+          "id": "d",
+          "text": "입력별 변환 결과를 모아 집계한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다."
+    },
+    {
+      "id": "python-langgraph-s05-q017",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "Python LangGraph에서 ‘스트림 청크’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력별 변환 결과를 모아 집계한다"
+        },
+        {
+          "id": "b",
+          "text": "한 번에 전달되는 결과 조각이다"
+        },
+        {
+          "id": "c",
+          "text": "외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다"
+        },
+        {
+          "id": "d",
+          "text": "개별 작업에 넘긴 입력을 담는다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다."
+    },
+    {
+      "id": "python-langgraph-s05-q018",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "Python LangGraph에서 ‘thread_id’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다"
+        },
+        {
+          "id": "b",
+          "text": "모델이 요청한 도구 호출을 실행한다"
+        },
+        {
+          "id": "c",
+          "text": "기존 항목 뒤에 새 항목들을 이어 붙인다"
+        },
+        {
+          "id": "d",
+          "text": "체크포인트를 대화 실행 흐름별로 구분한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다."
+    },
+    {
+      "id": "python-langgraph-s05-q019",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "Python LangGraph에서 ‘Store’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "분기 기준을 평가해 경로 이름을 반환한다"
+        },
+        {
+          "id": "b",
+          "text": "여러 실행에서 공유할 장기 기억을 보관한다"
+        },
+        {
+          "id": "c",
+          "text": "모델이 요청한 도구 호출을 실행한다"
+        },
+        {
+          "id": "d",
+          "text": "개별 작업에 넘긴 입력을 담는다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다."
+    },
+    {
+      "id": "python-langgraph-s05-q020",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "Python LangGraph에서 ‘interrupt’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "입력별 변환 결과를 모아 집계한다"
+        },
+        {
+          "id": "b",
+          "text": "여러 실행에서 공유할 장기 기억을 보관한다"
+        },
+        {
+          "id": "c",
+          "text": "외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다"
+        },
+        {
+          "id": "d",
+          "text": "분기 기준을 평가해 경로 이름을 반환한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다."
+    },
+    {
+      "id": "python-langgraph-s05-q021",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "Python LangGraph에서 ‘ToolNode’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "기존 항목 뒤에 새 항목들을 이어 붙인다"
+        },
+        {
+          "id": "b",
+          "text": "별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다"
+        },
+        {
+          "id": "c",
+          "text": "분기 기준을 평가해 경로 이름을 반환한다"
+        },
+        {
+          "id": "d",
+          "text": "모델이 요청한 도구 호출을 실행한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다."
+    },
+    {
+      "id": "python-langgraph-s05-q022",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "Python LangGraph에서 ‘서브그래프’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "개별 작업에 넘긴 입력을 담는다"
+        },
+        {
+          "id": "b",
+          "text": "여러 전문 에이전트에게 작업을 배정한다"
+        },
+        {
+          "id": "c",
+          "text": "별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다"
+        },
+        {
+          "id": "d",
+          "text": "체크포인트를 대화 실행 흐름별로 구분한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다."
+    },
+    {
+      "id": "python-langgraph-s05-q023",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "Python LangGraph에서 ‘평가 데이터셋’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "실행 결과를 비교할 입력과 기준값을 담는다"
+        },
+        {
+          "id": "b",
+          "text": "여러 실행에서 공유할 장기 기억을 보관한다"
+        },
+        {
+          "id": "c",
+          "text": "입력별 변환 결과를 모아 집계한다"
+        },
+        {
+          "id": "d",
+          "text": "체크포인트를 대화 실행 흐름별로 구분한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다."
+    },
+    {
+      "id": "python-langgraph-s05-q024",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "Python LangGraph에서 ‘감독 에이전트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 전문 에이전트에게 작업을 배정한다"
+        },
+        {
+          "id": "b",
+          "text": "모델이 요청한 도구 호출을 실행한다"
+        },
+        {
+          "id": "c",
+          "text": "기존 항목 뒤에 새 항목들을 이어 붙인다"
+        },
+        {
+          "id": "d",
+          "text": "개별 작업에 넘긴 입력을 담는다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다."
+    },
+    {
+      "id": "python-langgraph-s05-q025",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 18 → 20, 21 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q026",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 10 → 10, 13 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q027",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q028",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "72"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "73"
+        },
+        {
+          "id": "d",
+          "text": "71"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 9 → 72, 12 → 132 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q029",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "51"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 16 → 48, 19 → 57 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q030",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 8 → 8, 11 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q031",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "104"
+        },
+        {
+          "id": "b",
+          "text": "107"
+        },
+        {
+          "id": "c",
+          "text": "110"
+        },
+        {
+          "id": "d",
+          "text": "105"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 15 → 105, 18 → 153 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q032",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 7 → 0, 10 → 0 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q033",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 14 → 28, 17 → 34 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q034",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q035",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 13 → 26, 16 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q036",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 5 → 10, 8 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q037",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 15 → 17, 18 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q038",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 7 → 14, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q039",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 14 → 17, 17 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q040",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "결과가 30일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 6 → 30, 9 → 72 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q041",
+      "lessonDays": [
+        64
+      ],
+      "prompt": "결과가 39일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 13 → 39, 16 → 48 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q042",
+      "lessonDays": [
+        69
+      ],
+      "prompt": "결과가 5일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 5 → 5, 8 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q043",
+      "lessonDays": [
+        74
+      ],
+      "prompt": "결과가 66일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 12 → 66, 15 → 105 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q044",
+      "lessonDays": [
+        79
+      ],
+      "prompt": "결과가 0일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 4 → 0, 7 → 0 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q045",
+      "lessonDays": [
+        84
+      ],
+      "prompt": "결과가 22일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 11 → 22, 14 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q046",
+      "lessonDays": [
+        89
+      ],
+      "prompt": "결과가 22일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 18 → 22, 21 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q047",
+      "lessonDays": [
+        94
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 10 → 20, 13 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q048",
+      "lessonDays": [
+        99
+      ],
+      "prompt": "결과가 34일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q049",
+      "lessonDays": [
+        45
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 17"
+        },
+        {
+          "id": "b",
+          "text": "12 → 17"
+        },
+        {
+          "id": "c",
+          "text": "14 → 20"
+        },
+        {
+          "id": "d",
+          "text": "13 → 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 15 → 17, 13 → 15, 12 → 14, 14 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s05-q050",
+      "lessonDays": [
+        50
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 16"
+        },
+        {
+          "id": "b",
+          "text": "5 → 12"
+        },
+        {
+          "id": "c",
+          "text": "4 → 11"
+        },
+        {
+          "id": "d",
+          "text": "7 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 7 → 14, 5 → 10, 4 → 8, 6 → 12이다."
+    },
+    {
+      "id": "python-langgraph-s05-q051",
+      "lessonDays": [
+        55
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 20"
+        },
+        {
+          "id": "b",
+          "text": "13 → 20"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "11 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 11 → 14, 14 → 17 (입력 n → 결과). 올바른 대응은 11 → 14, 12 → 15, 14 → 17, 13 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s05-q052",
+      "lessonDays": [
+        60
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 345"
+        },
+        {
+          "id": "b",
+          "text": "20 → 380"
+        },
+        {
+          "id": "c",
+          "text": "18 → 308"
+        },
+        {
+          "id": "d",
+          "text": "21 → 424"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 18 → 306, 21 → 420 (입력 n → 결과). 올바른 대응은 20 → 380, 18 → 306, 19 → 342, 21 → 420이다."
+    },
+    {
+      "id": "python-langgraph-s05-q053",
+      "lessonDays": [
+        65
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 30"
+        },
+        {
+          "id": "b",
+          "text": "12 → 40"
+        },
+        {
+          "id": "c",
+          "text": "13 → 42"
+        },
+        {
+          "id": "d",
+          "text": "11 → 35"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 10 → 30, 13 → 39 (입력 n → 결과). 올바른 대응은 10 → 30, 11 → 33, 13 → 39, 12 → 36이다."
+    },
+    {
+      "id": "python-langgraph-s05-q054",
+      "lessonDays": [
+        70
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 20"
+        },
+        {
+          "id": "b",
+          "text": "19 → 23"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "20 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 20 → 20, 18 → 18, 17 → 17, 19 → 19이다."
+    },
+    {
+      "id": "python-langgraph-s05-q055",
+      "lessonDays": [
+        75
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 68"
+        },
+        {
+          "id": "b",
+          "text": "11 → 59"
+        },
+        {
+          "id": "c",
+          "text": "10 → 45"
+        },
+        {
+          "id": "d",
+          "text": "9 → 39"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 9 → 36, 12 → 66 (입력 n → 결과). 올바른 대응은 10 → 45, 12 → 66, 9 → 36, 11 → 55이다."
+    },
+    {
+      "id": "python-langgraph-s05-q056",
+      "lessonDays": [
+        80
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 7"
+        },
+        {
+          "id": "b",
+          "text": "16 → 6"
+        },
+        {
+          "id": "c",
+          "text": "17 → 8"
+        },
+        {
+          "id": "d",
+          "text": "18 → 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 16 → 4, 19 → 7 (입력 n → 결과). 올바른 대응은 19 → 7, 16 → 4, 17 → 5, 18 → 6이다."
+    },
+    {
+      "id": "python-langgraph-s05-q057",
+      "lessonDays": [
+        85
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 21"
+        },
+        {
+          "id": "b",
+          "text": "8 → 16"
+        },
+        {
+          "id": "c",
+          "text": "10 → 24"
+        },
+        {
+          "id": "d",
+          "text": "11 → 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 8 → 16, 11 → 22 (입력 n → 결과). 올바른 대응은 8 → 16, 11 → 22, 9 → 18, 10 → 20이다."
+    },
+    {
+      "id": "python-langgraph-s05-q058",
+      "lessonDays": [
+        90
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 22"
+        },
+        {
+          "id": "b",
+          "text": "16 → 23"
+        },
+        {
+          "id": "c",
+          "text": "15 → 23"
+        },
+        {
+          "id": "d",
+          "text": "17 → 23"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 15 → 19, 18 → 22 (입력 n → 결과). 올바른 대응은 18 → 22, 17 → 21, 16 → 20, 15 → 19이다."
+    },
+    {
+      "id": "python-langgraph-s05-q059",
+      "lessonDays": [
+        95
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 18"
+        },
+        {
+          "id": "b",
+          "text": "8 → 16"
+        },
+        {
+          "id": "c",
+          "text": "9 → 21"
+        },
+        {
+          "id": "d",
+          "text": "10 → 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 7 → 14, 10 → 20 (입력 n → 결과). 올바른 대응은 8 → 16, 10 → 20, 9 → 18, 7 → 14이다."
+    },
+    {
+      "id": "python-langgraph-s05-q060",
+      "lessonDays": [
+        100
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 34"
+        },
+        {
+          "id": "b",
+          "text": "17 → 38"
+        },
+        {
+          "id": "c",
+          "text": "15 → 33"
+        },
+        {
+          "id": "d",
+          "text": "14 → 28"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 14 → 28, 17 → 34 (입력 n → 결과). 올바른 대응은 14 → 28, 16 → 32, 15 → 30, 17 → 34이다."
+    },
+    {
+      "id": "python-langgraph-s05-q061",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 12"
+        },
+        {
+          "id": "b",
+          "text": "9 → 11"
+        },
+        {
+          "id": "c",
+          "text": "11 → 13"
+        },
+        {
+          "id": "d",
+          "text": "12 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 9 → 11, 12 → 14 (입력 n → 결과). 올바른 대응은 12 → 14, 10 → 12, 9 → 11, 11 → 13이다."
+    },
+    {
+      "id": "python-langgraph-s05-q062",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 19"
+        },
+        {
+          "id": "b",
+          "text": "16 → 16"
+        },
+        {
+          "id": "c",
+          "text": "17 → 17"
+        },
+        {
+          "id": "d",
+          "text": "18 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 16 → 16, 19 → 19 (입력 n → 결과). 올바른 대응은 18 → 18, 19 → 19, 17 → 17, 16 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s05-q063",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 14"
+        },
+        {
+          "id": "b",
+          "text": "9 → 12"
+        },
+        {
+          "id": "c",
+          "text": "8 → 12"
+        },
+        {
+          "id": "d",
+          "text": "10 → 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 8 → 11, 11 → 14 (입력 n → 결과). 올바른 대응은 8 → 11, 10 → 13, 11 → 14, 9 → 12이다."
+    },
+    {
+      "id": "python-langgraph-s05-q064",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 272"
+        },
+        {
+          "id": "b",
+          "text": "15 → 211"
+        },
+        {
+          "id": "c",
+          "text": "16 → 240"
+        },
+        {
+          "id": "d",
+          "text": "18 → 306"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 15 → 210, 18 → 306 (입력 n → 결과). 올바른 대응은 15 → 210, 16 → 240, 17 → 272, 18 → 306이다."
+    },
+    {
+      "id": "python-langgraph-s05-q065",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 21"
+        },
+        {
+          "id": "b",
+          "text": "9 → 27"
+        },
+        {
+          "id": "c",
+          "text": "8 → 24"
+        },
+        {
+          "id": "d",
+          "text": "10 → 31"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 7 → 21, 10 → 30 (입력 n → 결과). 올바른 대응은 10 → 30, 7 → 21, 9 → 27, 8 → 24이다."
+    },
+    {
+      "id": "python-langgraph-s05-q066",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 14"
+        },
+        {
+          "id": "c",
+          "text": "16 → 16"
+        },
+        {
+          "id": "d",
+          "text": "15 → 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 14 → 14, 17 → 17 (입력 n → 결과). 올바른 대응은 15 → 15, 14 → 14, 17 → 17, 16 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s05-q067",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 29"
+        },
+        {
+          "id": "b",
+          "text": "7 → 21"
+        },
+        {
+          "id": "c",
+          "text": "9 → 36"
+        },
+        {
+          "id": "d",
+          "text": "6 → 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 6 → 15, 9 → 36 (입력 n → 결과). 올바른 대응은 8 → 28, 9 → 36, 7 → 21, 6 → 15이다."
+    },
+    {
+      "id": "python-langgraph-s05-q068",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 2"
+        },
+        {
+          "id": "b",
+          "text": "15 → 4"
+        },
+        {
+          "id": "c",
+          "text": "13 → 1"
+        },
+        {
+          "id": "d",
+          "text": "16 → 4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 13 → 1, 16 → 4 (입력 n → 결과). 올바른 대응은 15 → 3, 14 → 2, 13 → 1, 16 → 4이다."
+    },
+    {
+      "id": "python-langgraph-s05-q069",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 16"
+        },
+        {
+          "id": "b",
+          "text": "7 → 14"
+        },
+        {
+          "id": "c",
+          "text": "5 → 10"
+        },
+        {
+          "id": "d",
+          "text": "6 → 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 5 → 10, 8 → 16 (입력 n → 결과). 올바른 대응은 6 → 12, 5 → 10, 7 → 14, 8 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s05-q070",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 17"
+        },
+        {
+          "id": "b",
+          "text": "15 → 19"
+        },
+        {
+          "id": "c",
+          "text": "12 → 16"
+        },
+        {
+          "id": "d",
+          "text": "14 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 12 → 16, 15 → 19 (입력 n → 결과). 올바른 대응은 14 → 18, 12 → 16, 13 → 17, 15 → 19이다."
+    },
+    {
+      "id": "python-langgraph-s05-q071",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 13"
+        },
+        {
+          "id": "b",
+          "text": "5 → 10"
+        },
+        {
+          "id": "c",
+          "text": "7 → 14"
+        },
+        {
+          "id": "d",
+          "text": "4 → 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 6 → 12, 7 → 14, 4 → 8, 5 → 10이다."
+    },
+    {
+      "id": "python-langgraph-s05-q072",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 24"
+        },
+        {
+          "id": "b",
+          "text": "13 → 26"
+        },
+        {
+          "id": "c",
+          "text": "11 → 23"
+        },
+        {
+          "id": "d",
+          "text": "14 → 28"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 11 → 22, 13 → 26, 12 → 24, 14 → 28이다."
+    },
+    {
+      "id": "python-langgraph-s05-q073",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 11"
+        },
+        {
+          "id": "b",
+          "text": "7, 12"
+        },
+        {
+          "id": "c",
+          "text": "8, 10"
+        },
+        {
+          "id": "d",
+          "text": "8, 11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 6 → 8, 9 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q074",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "14, 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q075",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8, 10"
+        },
+        {
+          "id": "b",
+          "text": "7, 12"
+        },
+        {
+          "id": "c",
+          "text": "8, 11"
+        },
+        {
+          "id": "d",
+          "text": "9, 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 5 → 8, 8 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q076",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "132, 209"
+        },
+        {
+          "id": "b",
+          "text": "131, 211"
+        },
+        {
+          "id": "c",
+          "text": "132, 210"
+        },
+        {
+          "id": "d",
+          "text": "133, 210"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 12 → 132, 15 → 210 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q077",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 21"
+        },
+        {
+          "id": "b",
+          "text": "12, 20"
+        },
+        {
+          "id": "c",
+          "text": "13, 21"
+        },
+        {
+          "id": "d",
+          "text": "11, 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 4 → 12, 7 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q078",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 15"
+        },
+        {
+          "id": "b",
+          "text": "11, 14"
+        },
+        {
+          "id": "c",
+          "text": "12, 14"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 11 → 11, 14 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q079",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "153, 209"
+        },
+        {
+          "id": "b",
+          "text": "154, 210"
+        },
+        {
+          "id": "c",
+          "text": "153, 210"
+        },
+        {
+          "id": "d",
+          "text": "152, 211"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 18 → 153, 21 → 210 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q080",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1, 2"
+        },
+        {
+          "id": "b",
+          "text": "1, 1"
+        },
+        {
+          "id": "c",
+          "text": "0, 1"
+        },
+        {
+          "id": "d",
+          "text": "0, 0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 10 → 0, 13 → 1 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q081",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35, 40"
+        },
+        {
+          "id": "b",
+          "text": "33, 41"
+        },
+        {
+          "id": "c",
+          "text": "34, 40"
+        },
+        {
+          "id": "d",
+          "text": "34, 39"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q082",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "12, 17"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 9 → 13, 12 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q083",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32, 38"
+        },
+        {
+          "id": "b",
+          "text": "32, 37"
+        },
+        {
+          "id": "c",
+          "text": "31, 39"
+        },
+        {
+          "id": "d",
+          "text": "33, 38"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q084",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 21"
+        },
+        {
+          "id": "b",
+          "text": "15, 23"
+        },
+        {
+          "id": "c",
+          "text": "16, 22"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s05-q085",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 18 → 20, 21 → 23 (입력 n → 결과). 23 − 20 = 3."
+    },
+    {
+      "id": "python-langgraph-s05-q086",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 10 → 10, 13 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "python-langgraph-s05-q087",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 17 → 20, 20 → 23 (입력 n → 결과). 23 − 20 = 3."
+    },
+    {
+      "id": "python-langgraph-s05-q088",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "61"
+        },
+        {
+          "id": "b",
+          "text": "60"
+        },
+        {
+          "id": "c",
+          "text": "59"
+        },
+        {
+          "id": "d",
+          "text": "62"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 9 → 72, 12 → 132 (입력 n → 결과). 132 − 72 = 60."
+    },
+    {
+      "id": "python-langgraph-s05-q089",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 16 → 48, 19 → 57 (입력 n → 결과). 57 − 48 = 9."
+    },
+    {
+      "id": "python-langgraph-s05-q090",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 8 → 8, 11 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "python-langgraph-s05-q091",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49"
+        },
+        {
+          "id": "b",
+          "text": "51"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 15 → 105, 18 → 153 (입력 n → 결과). 153 − 105 = 48."
+    },
+    {
+      "id": "python-langgraph-s05-q092",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 7 → 0, 10 → 0 (입력 n → 결과). 0 − 0 = 0."
+    },
+    {
+      "id": "python-langgraph-s05-q093",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 14 → 28, 17 → 34 (입력 n → 결과). 34 − 28 = 6."
+    },
+    {
+      "id": "python-langgraph-s05-q094",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 6 → 10, 9 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "python-langgraph-s05-q095",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "python-langgraph-s05-q096",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 5 → 10, 8 → 16 (입력 n → 결과). 16 − 10 = 6."
+    },
+    {
+      "id": "python-langgraph-s05-q097",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "n이 15일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 15 → 17, 18 → 20 (입력 n → 결과). 17 − (16) = 1."
+    },
+    {
+      "id": "python-langgraph-s05-q098",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "n이 7일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 7 → 14, 10 → 10 (입력 n → 결과). 14 − (16) = -2."
+    },
+    {
+      "id": "python-langgraph-s05-q099",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "n이 14일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 14 → 17, 17 → 20 (입력 n → 결과). 17 − (14) = 3."
+    },
+    {
+      "id": "python-langgraph-s05-q100",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "n이 6일 때 결과를 34로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 6 → 30, 9 → 72 (입력 n → 결과). 30 − (34) = -4."
+    }
+  ]
+}

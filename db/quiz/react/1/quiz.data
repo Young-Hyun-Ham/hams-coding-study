@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "react",
+  "stage": 1,
+  "questions": [
+    {
+      "id": "react-s01-q001",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? props를 받아 화면에 표시할 요소를 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Fragment"
+        },
+        {
+          "id": "b",
+          "text": "함수 컴포넌트"
+        },
+        {
+          "id": "c",
+          "text": "key"
+        },
+        {
+          "id": "d",
+          "text": "onClick"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다."
+    },
+    {
+      "id": "react-s01-q002",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 마크업 안에 자바스크립트 표현식 결과를 삽입한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "key"
+        },
+        {
+          "id": "b",
+          "text": "삼항 연산자"
+        },
+        {
+          "id": "c",
+          "text": "JSX 중괄호"
+        },
+        {
+          "id": "d",
+          "text": "함수 컴포넌트"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다."
+    },
+    {
+      "id": "react-s01-q003",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 부모가 자식에게 읽기 전용 입력을 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSX 중괄호"
+        },
+        {
+          "id": "b",
+          "text": "key"
+        },
+        {
+          "id": "c",
+          "text": "props"
+        },
+        {
+          "id": "d",
+          "text": "삼항 연산자"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다."
+    },
+    {
+      "id": "react-s01-q004",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 클릭 시 실행할 함수를 연결한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSX 중괄호"
+        },
+        {
+          "id": "b",
+          "text": "onClick"
+        },
+        {
+          "id": "c",
+          "text": "key"
+        },
+        {
+          "id": "d",
+          "text": "children"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다."
+    },
+    {
+      "id": "react-s01-q005",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 조건에 따라 두 렌더링 결과 중 하나를 고른다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Fragment"
+        },
+        {
+          "id": "b",
+          "text": "삼항 연산자"
+        },
+        {
+          "id": "c",
+          "text": "Profiler"
+        },
+        {
+          "id": "d",
+          "text": "JSX 중괄호"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다."
+    },
+    {
+      "id": "react-s01-q006",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 재정렬되는 형제 요소의 정체성을 구분한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "key"
+        },
+        {
+          "id": "b",
+          "text": "Profiler"
+        },
+        {
+          "id": "c",
+          "text": "JSX 중괄호"
+        },
+        {
+          "id": "d",
+          "text": "children"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다."
+    },
+    {
+      "id": "react-s01-q007",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 컴포넌트 태그 사이에 중첩한 내용을 받는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "style 객체"
+        },
+        {
+          "id": "b",
+          "text": "Profiler"
+        },
+        {
+          "id": "c",
+          "text": "onClick"
+        },
+        {
+          "id": "d",
+          "text": "children"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다."
+    },
+    {
+      "id": "react-s01-q008",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? JSX에서 인라인 CSS 속성을 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수 컴포넌트"
+        },
+        {
+          "id": "b",
+          "text": "style 객체"
+        },
+        {
+          "id": "c",
+          "text": "Profiler"
+        },
+        {
+          "id": "d",
+          "text": "Fragment"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다."
+    },
+    {
+      "id": "react-s01-q009",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 렌더 비용을 측정하는 콜백을 연결한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Profiler"
+        },
+        {
+          "id": "b",
+          "text": "style 객체"
+        },
+        {
+          "id": "c",
+          "text": "JSX 중괄호"
+        },
+        {
+          "id": "d",
+          "text": "Fragment"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다."
+    },
+    {
+      "id": "react-s01-q010",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Fragment"
+        },
+        {
+          "id": "b",
+          "text": "style 객체"
+        },
+        {
+          "id": "c",
+          "text": "props"
+        },
+        {
+          "id": "d",
+          "text": "onClick"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다."
+    },
+    {
+      "id": "react-s01-q011",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "React에서 ‘함수 컴포넌트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "JSX에서 인라인 CSS 속성을 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "props를 받아 화면에 표시할 요소를 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "재정렬되는 형제 요소의 정체성을 구분한다"
+        },
+        {
+          "id": "d",
+          "text": "마크업 안에 자바스크립트 표현식 결과를 삽입한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다."
+    },
+    {
+      "id": "react-s01-q012",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "React에서 ‘JSX 중괄호’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건에 따라 두 렌더링 결과 중 하나를 고른다"
+        },
+        {
+          "id": "b",
+          "text": "마크업 안에 자바스크립트 표현식 결과를 삽입한다"
+        },
+        {
+          "id": "c",
+          "text": "부모가 자식에게 읽기 전용 입력을 전달한다"
+        },
+        {
+          "id": "d",
+          "text": "컴포넌트 태그 사이에 중첩한 내용을 받는다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다."
+    },
+    {
+      "id": "react-s01-q013",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "React에서 ‘props’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "렌더 비용을 측정하는 콜백을 연결한다"
+        },
+        {
+          "id": "b",
+          "text": "부모가 자식에게 읽기 전용 입력을 전달한다"
+        },
+        {
+          "id": "c",
+          "text": "컴포넌트 태그 사이에 중첩한 내용을 받는다"
+        },
+        {
+          "id": "d",
+          "text": "JSX에서 인라인 CSS 속성을 지정한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다."
+    },
+    {
+      "id": "react-s01-q014",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "React에서 ‘onClick’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "부모가 자식에게 읽기 전용 입력을 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "조건에 따라 두 렌더링 결과 중 하나를 고른다"
+        },
+        {
+          "id": "c",
+          "text": "클릭 시 실행할 함수를 연결한다"
+        },
+        {
+          "id": "d",
+          "text": "JSX에서 인라인 CSS 속성을 지정한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다."
+    },
+    {
+      "id": "react-s01-q015",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "React에서 ‘삼항 연산자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "마크업 안에 자바스크립트 표현식 결과를 삽입한다"
+        },
+        {
+          "id": "c",
+          "text": "렌더 비용을 측정하는 콜백을 연결한다"
+        },
+        {
+          "id": "d",
+          "text": "조건에 따라 두 렌더링 결과 중 하나를 고른다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다."
+    },
+    {
+      "id": "react-s01-q016",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "React에서 ‘key’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재정렬되는 형제 요소의 정체성을 구분한다"
+        },
+        {
+          "id": "b",
+          "text": "컴포넌트 태그 사이에 중첩한 내용을 받는다"
+        },
+        {
+          "id": "c",
+          "text": "조건에 따라 두 렌더링 결과 중 하나를 고른다"
+        },
+        {
+          "id": "d",
+          "text": "부모가 자식에게 읽기 전용 입력을 전달한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다."
+    },
+    {
+      "id": "react-s01-q017",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "React에서 ‘children’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "컴포넌트 태그 사이에 중첩한 내용을 받는다"
+        },
+        {
+          "id": "b",
+          "text": "클릭 시 실행할 함수를 연결한다"
+        },
+        {
+          "id": "c",
+          "text": "JSX에서 인라인 CSS 속성을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "부모가 자식에게 읽기 전용 입력을 전달한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다."
+    },
+    {
+      "id": "react-s01-q018",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "React에서 ‘style 객체’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "렌더 비용을 측정하는 콜백을 연결한다"
+        },
+        {
+          "id": "b",
+          "text": "마크업 안에 자바스크립트 표현식 결과를 삽입한다"
+        },
+        {
+          "id": "c",
+          "text": "JSX에서 인라인 CSS 속성을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "props를 받아 화면에 표시할 요소를 반환한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다."
+    },
+    {
+      "id": "react-s01-q019",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "React에서 ‘Profiler’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "마크업 안에 자바스크립트 표현식 결과를 삽입한다"
+        },
+        {
+          "id": "b",
+          "text": "컴포넌트 태그 사이에 중첩한 내용을 받는다"
+        },
+        {
+          "id": "c",
+          "text": "클릭 시 실행할 함수를 연결한다"
+        },
+        {
+          "id": "d",
+          "text": "렌더 비용을 측정하는 콜백을 연결한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다."
+    },
+    {
+      "id": "react-s01-q020",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "React에서 ‘Fragment’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "마크업 안에 자바스크립트 표현식 결과를 삽입한다"
+        },
+        {
+          "id": "b",
+          "text": "렌더 비용을 측정하는 콜백을 연결한다"
+        },
+        {
+          "id": "c",
+          "text": "재정렬되는 형제 요소의 정체성을 구분한다"
+        },
+        {
+          "id": "d",
+          "text": "별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다."
+    },
+    {
+      "id": "react-s01-q021",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q022",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q023",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 15 → 45, 18 → 54 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q024",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q025",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 14 → 18, 17 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q026",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 6 → 6, 9 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q027",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 13 → 20, 16 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q028",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 5 → 20, 8 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q029",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 12일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 12 → 17, 15 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q030",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 4 → 7, 7 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q031",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 14 → 15, 17 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q032",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q033",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "결과가 39일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 13 → 39, 16 → 48 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q034",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "결과가 7일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 5 → 7, 8 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q035",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 12 → 16, 15 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q036",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "결과가 4일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 4 → 4, 7 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q037",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 11 → 18, 14 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q038",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "결과가 72일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 18 → 72, 21 → 84 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q039",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 10 → 15, 13 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q040",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q041",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 18"
+        },
+        {
+          "id": "b",
+          "text": "15 → 18"
+        },
+        {
+          "id": "c",
+          "text": "12 → 13"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 12 → 13, 15 → 16 (입력 n → 결과). 올바른 대응은 12 → 13, 15 → 16, 14 → 15, 13 → 14이다."
+    },
+    {
+      "id": "react-s01-q042",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 16"
+        },
+        {
+          "id": "b",
+          "text": "4 → 8"
+        },
+        {
+          "id": "c",
+          "text": "5 → 13"
+        },
+        {
+          "id": "d",
+          "text": "6 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 4 → 8, 7 → 14, 5 → 10, 6 → 12이다."
+    },
+    {
+      "id": "react-s01-q043",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 40"
+        },
+        {
+          "id": "b",
+          "text": "11 → 33"
+        },
+        {
+          "id": "c",
+          "text": "13 → 42"
+        },
+        {
+          "id": "d",
+          "text": "14 → 44"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 11 → 33, 14 → 42 (입력 n → 결과). 올바른 대응은 11 → 33, 14 → 42, 13 → 39, 12 → 36이다."
+    },
+    {
+      "id": "react-s01-q044",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 23"
+        },
+        {
+          "id": "b",
+          "text": "20 → 22"
+        },
+        {
+          "id": "c",
+          "text": "19 → 23"
+        },
+        {
+          "id": "d",
+          "text": "21 → 27"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 18 → 20, 21 → 23 (입력 n → 결과). 올바른 대응은 20 → 22, 19 → 21, 18 → 20, 21 → 23이다."
+    },
+    {
+      "id": "react-s01-q045",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 18"
+        },
+        {
+          "id": "b",
+          "text": "11 → 17"
+        },
+        {
+          "id": "c",
+          "text": "13 → 20"
+        },
+        {
+          "id": "d",
+          "text": "12 → 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 10 → 14, 13 → 17 (입력 n → 결과). 올바른 대응은 12 → 16, 11 → 15, 13 → 17, 10 → 14이다."
+    },
+    {
+      "id": "react-s01-q046",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 19"
+        },
+        {
+          "id": "b",
+          "text": "20 → 24"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "17 → 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 19 → 19, 18 → 18, 17 → 17, 20 → 20이다."
+    },
+    {
+      "id": "react-s01-q047",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 18"
+        },
+        {
+          "id": "b",
+          "text": "12 → 19"
+        },
+        {
+          "id": "c",
+          "text": "11 → 22"
+        },
+        {
+          "id": "d",
+          "text": "10 → 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 9 → 16, 12 → 19 (입력 n → 결과). 올바른 대응은 12 → 19, 9 → 16, 10 → 17, 11 → 18이다."
+    },
+    {
+      "id": "react-s01-q048",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 68"
+        },
+        {
+          "id": "b",
+          "text": "16 → 66"
+        },
+        {
+          "id": "c",
+          "text": "19 → 80"
+        },
+        {
+          "id": "d",
+          "text": "18 → 75"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 16 → 64, 19 → 76 (입력 n → 결과). 올바른 대응은 17 → 68, 16 → 64, 18 → 72, 19 → 76이다."
+    },
+    {
+      "id": "react-s01-q049",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 15"
+        },
+        {
+          "id": "b",
+          "text": "11 → 20"
+        },
+        {
+          "id": "c",
+          "text": "9 → 14"
+        },
+        {
+          "id": "d",
+          "text": "10 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 8 → 13, 11 → 16 (입력 n → 결과). 올바른 대응은 9 → 14, 8 → 13, 10 → 15, 11 → 16이다."
+    },
+    {
+      "id": "react-s01-q050",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 22"
+        },
+        {
+          "id": "b",
+          "text": "16 → 19"
+        },
+        {
+          "id": "c",
+          "text": "15 → 22"
+        },
+        {
+          "id": "d",
+          "text": "18 → 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 15 → 18, 18 → 21 (입력 n → 결과). 올바른 대응은 16 → 19, 17 → 20, 18 → 21, 15 → 18이다."
+    },
+    {
+      "id": "react-s01-q051",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 11"
+        },
+        {
+          "id": "b",
+          "text": "13 → 14"
+        },
+        {
+          "id": "c",
+          "text": "11 → 13"
+        },
+        {
+          "id": "d",
+          "text": "12 → 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 10 → 11, 13 → 14 (입력 n → 결과). 올바른 대응은 11 → 12, 12 → 13, 10 → 11, 13 → 14이다."
+    },
+    {
+      "id": "react-s01-q052",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 36"
+        },
+        {
+          "id": "b",
+          "text": "19 → 38"
+        },
+        {
+          "id": "c",
+          "text": "17 → 34"
+        },
+        {
+          "id": "d",
+          "text": "20 → 41"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 17 → 34, 20 → 40 (입력 n → 결과). 올바른 대응은 20 → 40, 18 → 36, 19 → 38, 17 → 34이다."
+    },
+    {
+      "id": "react-s01-q053",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 33"
+        },
+        {
+          "id": "b",
+          "text": "9 → 28"
+        },
+        {
+          "id": "c",
+          "text": "12 → 36"
+        },
+        {
+          "id": "d",
+          "text": "10 → 30"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 9 → 27, 12 → 36 (입력 n → 결과). 올바른 대응은 9 → 27, 12 → 36, 10 → 30, 11 → 33이다."
+    },
+    {
+      "id": "react-s01-q054",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 20"
+        },
+        {
+          "id": "b",
+          "text": "19 → 21"
+        },
+        {
+          "id": "c",
+          "text": "17 → 19"
+        },
+        {
+          "id": "d",
+          "text": "16 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 16 → 18, 19 → 21 (입력 n → 결과). 올바른 대응은 16 → 18, 19 → 21, 17 → 19, 18 → 20이다."
+    },
+    {
+      "id": "react-s01-q055",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 14"
+        },
+        {
+          "id": "b",
+          "text": "8 → 12"
+        },
+        {
+          "id": "c",
+          "text": "11 → 15"
+        },
+        {
+          "id": "d",
+          "text": "9 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 8 → 12, 11 → 15 (입력 n → 결과). 올바른 대응은 9 → 13, 8 → 12, 11 → 15, 10 → 14이다."
+    },
+    {
+      "id": "react-s01-q056",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 18"
+        },
+        {
+          "id": "b",
+          "text": "16 → 16"
+        },
+        {
+          "id": "c",
+          "text": "15 → 15"
+        },
+        {
+          "id": "d",
+          "text": "17 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 17 → 17, 16 → 16, 15 → 15, 18 → 18이다."
+    },
+    {
+      "id": "react-s01-q057",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 14"
+        },
+        {
+          "id": "b",
+          "text": "8 → 16"
+        },
+        {
+          "id": "c",
+          "text": "10 → 17"
+        },
+        {
+          "id": "d",
+          "text": "9 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 7 → 14, 10 → 17 (입력 n → 결과). 올바른 대응은 8 → 15, 9 → 16, 7 → 14, 10 → 17이다."
+    },
+    {
+      "id": "react-s01-q058",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 64"
+        },
+        {
+          "id": "b",
+          "text": "17 → 68"
+        },
+        {
+          "id": "c",
+          "text": "15 → 61"
+        },
+        {
+          "id": "d",
+          "text": "14 → 56"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 14 → 56, 17 → 68 (입력 n → 결과). 올바른 대응은 15 → 60, 17 → 68, 16 → 64, 14 → 56이다."
+    },
+    {
+      "id": "react-s01-q059",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 13"
+        },
+        {
+          "id": "b",
+          "text": "8 → 13"
+        },
+        {
+          "id": "c",
+          "text": "9 → 14"
+        },
+        {
+          "id": "d",
+          "text": "6 → 11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 6 → 11, 9 → 14 (입력 n → 결과). 올바른 대응은 7 → 12, 9 → 14, 8 → 13, 6 → 11이다."
+    },
+    {
+      "id": "react-s01-q060",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 17"
+        },
+        {
+          "id": "b",
+          "text": "13 → 16"
+        },
+        {
+          "id": "c",
+          "text": "16 → 20"
+        },
+        {
+          "id": "d",
+          "text": "15 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 13 → 16, 16 → 19 (입력 n → 결과). 올바른 대응은 16 → 19, 13 → 16, 14 → 17, 15 → 18이다."
+    },
+    {
+      "id": "react-s01-q061",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "9, 11"
+        },
+        {
+          "id": "c",
+          "text": "9, 12"
+        },
+        {
+          "id": "d",
+          "text": "8, 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 8 → 9, 11 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q062",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31, 36"
+        },
+        {
+          "id": "b",
+          "text": "29, 37"
+        },
+        {
+          "id": "c",
+          "text": "30, 35"
+        },
+        {
+          "id": "d",
+          "text": "30, 36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q063",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 31"
+        },
+        {
+          "id": "b",
+          "text": "21, 29"
+        },
+        {
+          "id": "c",
+          "text": "22, 30"
+        },
+        {
+          "id": "d",
+          "text": "21, 30"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 7 → 21, 10 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q064",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 19"
+        },
+        {
+          "id": "b",
+          "text": "16, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 18"
+        },
+        {
+          "id": "d",
+          "text": "15, 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q065",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6, 12"
+        },
+        {
+          "id": "b",
+          "text": "7, 13"
+        },
+        {
+          "id": "c",
+          "text": "5, 14"
+        },
+        {
+          "id": "d",
+          "text": "6, 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 6 → 6, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q066",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q067",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 14"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 5 → 12, 8 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q068",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49, 60"
+        },
+        {
+          "id": "b",
+          "text": "47, 61"
+        },
+        {
+          "id": "c",
+          "text": "48, 59"
+        },
+        {
+          "id": "d",
+          "text": "48, 60"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 12 → 48, 15 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q069",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 11"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "9, 12"
+        },
+        {
+          "id": "d",
+          "text": "8, 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 4 → 9, 7 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q070",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "13, 18"
+        },
+        {
+          "id": "d",
+          "text": "14, 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 11 → 14, 14 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s01-q071",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 6 → 7, 9 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "react-s01-q072",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "react-s01-q073",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 5 → 15, 8 → 24 (입력 n → 결과). 24 − 15 = 9."
+    },
+    {
+      "id": "react-s01-q074",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 12 → 14, 15 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "react-s01-q075",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 4 → 4, 7 → 11 (입력 n → 결과). 11 − 4 = 7."
+    },
+    {
+      "id": "react-s01-q076",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 11 → 11, 14 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s01-q077",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 18 → 25, 21 → 28 (입력 n → 결과). 28 − 25 = 3."
+    },
+    {
+      "id": "react-s01-q078",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 10 → 40, 13 → 52 (입력 n → 결과). 52 − 40 = 12."
+    },
+    {
+      "id": "react-s01-q079",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 17 → 22, 20 → 25 (입력 n → 결과). 25 − 22 = 3."
+    },
+    {
+      "id": "react-s01-q080",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 9 → 12, 12 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "react-s01-q081",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 4일 때 결과를 4로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 4 → 5, 7 → 8 (입력 n → 결과). 5 − (4) = 1."
+    },
+    {
+      "id": "react-s01-q082",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 11일 때 결과를 24로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 11 → 22, 14 → 28 (입력 n → 결과). 22 − (24) = -2."
+    },
+    {
+      "id": "react-s01-q083",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 18일 때 결과를 51로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 18 → 54, 21 → 63 (입력 n → 결과). 54 − (51) = 3."
+    },
+    {
+      "id": "react-s01-q084",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 10일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 10 → 12, 13 → 15 (입력 n → 결과). 12 − (16) = -4."
+    },
+    {
+      "id": "react-s01-q085",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 17일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 17 → 21, 20 → 24 (입력 n → 결과). 21 − (16) = 5."
+    },
+    {
+      "id": "react-s01-q086",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 9일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 9 → 9, 12 → 12 (입력 n → 결과). 9 − (10) = -1."
+    },
+    {
+      "id": "react-s01-q087",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 16일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 16 → 23, 19 → 26 (입력 n → 결과). 23 − (21) = 2."
+    },
+    {
+      "id": "react-s01-q088",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 8일 때 결과를 35로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 8 → 32, 11 → 44 (입력 n → 결과). 32 − (35) = -3."
+    },
+    {
+      "id": "react-s01-q089",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 15일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 15 → 20, 18 → 23 (입력 n → 결과). 20 − (16) = 4."
+    },
+    {
+      "id": "react-s01-q090",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 7일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 7 → 10, 10 → 13 (입력 n → 결과). 10 − (15) = -5."
+    },
+    {
+      "id": "react-s01-q091",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Count(){return <b>{n+1}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "39"
+        },
+        {
+          "id": "b",
+          "text": "38"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 컴포넌트 — props를 받아 화면에 표시할 요소를 반환한다. 17 → 18, 20 → 21 (입력 n → 결과). 18 + 21 = 39."
+    },
+    {
+      "id": "react-s01-q092",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<span>{n*2}</span>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "43"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSX 중괄호 — 마크업 안에 자바스크립트 표현식 결과를 삽입한다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "react-s01-q093",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Price({qty}){return <b>{qty*3}</b>}\n<Price qty={n}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "106"
+        },
+        {
+          "id": "b",
+          "text": "105"
+        },
+        {
+          "id": "c",
+          "text": "108"
+        },
+        {
+          "id": "d",
+          "text": "104"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "props — 부모가 자식에게 읽기 전용 입력을 전달한다. 16 → 48, 19 → 57 (입력 n → 결과). 48 + 57 = 105."
+    },
+    {
+      "id": "react-s01-q094",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst click=()=>console.log(n+2);\n<button onClick={click}>실행</button> // 한 번 클릭한 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "onClick — 클릭 시 실행할 함수를 연결한다. 8 → 10, 11 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "react-s01-q095",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<b>{n>6?n+4:n}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "41"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "삼항 연산자 — 조건에 따라 두 렌더링 결과 중 하나를 고른다. 15 → 19, 18 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "react-s01-q096",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nArray.from({length:n},(_,i)=><li key={i}>{i}</li>) // li 개수",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "key — 재정렬되는 형제 요소의 정체성을 구분한다. 7 → 7, 10 → 10 (입력 n → 결과). 7 + 10 = 17."
+    },
+    {
+      "id": "react-s01-q097",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Box({children}){return <i>{children}</i>}\n<Box>{n+7}</Box>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "children — 컴포넌트 태그 사이에 중첩한 내용을 받는다. 14 → 21, 17 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "react-s01-q098",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div style={{width:n*4}}/> // 너비(px)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "62"
+        },
+        {
+          "id": "b",
+          "text": "63"
+        },
+        {
+          "id": "c",
+          "text": "59"
+        },
+        {
+          "id": "d",
+          "text": "60"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "style 객체 — JSX에서 인라인 CSS 속성을 지정한다. 6 → 24, 9 → 36 (입력 n → 결과). 24 + 36 = 60."
+    },
+    {
+      "id": "react-s01-q099",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<Profiler id=\"list\" onRender={track}><p>{n+5}</p></Profiler> // p 안의 값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Profiler — 렌더 비용을 측정하는 콜백을 연결한다. 13 → 18, 16 → 21 (입력 n → 결과). 18 + 21 = 39."
+    },
+    {
+      "id": "react-s01-q100",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<><b>{n+3}</b></>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Fragment — 별도 DOM 요소를 추가하지 않고 여러 요소를 묶는다. 5 → 8, 8 → 11 (입력 n → 결과). 8 + 11 = 19."
+    }
+  ]
+}

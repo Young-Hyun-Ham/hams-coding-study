@@ -3,7 +3,7 @@
 import { useQuery } from "@tanstack/react-query";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { getCurrentUser } from "./auth-query";
+import { aiStatusLabel, getCurrentUser } from "./auth-query";
 import styles from "./site-header.module.css";
 
 type Theme = "light" | "dark" | "system";
@@ -29,6 +29,7 @@ export function SiteHeader() {
     queryKey: ["session-user"],
     queryFn: getCurrentUser,
     retry: false,
+    refetchOnWindowFocus: "always",
   });
 
   useEffect(() => {
@@ -116,6 +117,13 @@ export function SiteHeader() {
             />
           ) : user ? (
             <div className={styles.userMenu} ref={menuRef}>
+              <span
+                className={styles.aiStatus}
+                data-enabled={user.aiEnabled}
+                title={user.aiError || user.chatModel || aiStatusLabel(user)}
+              >
+                {aiStatusLabel(user)}
+              </span>
               <button
                 type="button"
                 className={styles.userButton}
@@ -141,6 +149,8 @@ export function SiteHeader() {
                     </div>
                   </div>
                   <dl className={styles.sessionDetails}>
+                    <div><dt>AI 사용</dt><dd>{aiStatusLabel(user)}</dd></div>
+                    {user.aiEnabled && <div><dt>AI 모델</dt><dd title={user.chatModel || undefined}>{user.chatModel || "미설정"}</dd></div>}
                     <div><dt>생년월일</dt><dd>{user.birthDate || "미등록"}</dd></div>
                     <div><dt>성별</dt><dd>{genderLabel}</dd></div>
                     <div><dt>서비스</dt><dd>{currentMembership?.serviceName || "가입정보 없음"}</dd></div>

@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "react",
+  "stage": 3,
+  "questions": [
+    {
+      "id": "react-s03-q001",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 렌더링을 유발하지 않고 변경 가능한 값을 보관한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useRef"
+        },
+        {
+          "id": "b",
+          "text": "createPortal"
+        },
+        {
+          "id": "c",
+          "text": "useReducer"
+        },
+        {
+          "id": "d",
+          "text": "에러 경계"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다."
+    },
+    {
+      "id": "react-s03-q002",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 가장 가까운 상위 Provider의 값을 읽는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "defaultValue"
+        },
+        {
+          "id": "b",
+          "text": "에러 경계"
+        },
+        {
+          "id": "c",
+          "text": "useContext"
+        },
+        {
+          "id": "d",
+          "text": "Hook 호출 순서"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다."
+    },
+    {
+      "id": "react-s03-q003",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useReducer"
+        },
+        {
+          "id": "b",
+          "text": "리마운트"
+        },
+        {
+          "id": "c",
+          "text": "에러 경계"
+        },
+        {
+          "id": "d",
+          "text": "커스텀 Hook"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다."
+    },
+    {
+      "id": "react-s03-q004",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useRef"
+        },
+        {
+          "id": "b",
+          "text": "커스텀 Hook"
+        },
+        {
+          "id": "c",
+          "text": "에러 경계"
+        },
+        {
+          "id": "d",
+          "text": "createPortal"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다."
+    },
+    {
+      "id": "react-s03-q005",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "단일 상태 원본"
+        },
+        {
+          "id": "b",
+          "text": "리마운트"
+        },
+        {
+          "id": "c",
+          "text": "createPortal"
+        },
+        {
+          "id": "d",
+          "text": "Hook 호출 순서"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다."
+    },
+    {
+      "id": "react-s03-q006",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 같은 위치에서 key가 바뀌면 새 상태로 시작한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "단일 상태 원본"
+        },
+        {
+          "id": "b",
+          "text": "리마운트"
+        },
+        {
+          "id": "c",
+          "text": "useReducer"
+        },
+        {
+          "id": "d",
+          "text": "커스텀 Hook"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다."
+    },
+    {
+      "id": "react-s03-q007",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 비제어 입력의 초기값을 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useContext"
+        },
+        {
+          "id": "b",
+          "text": "defaultValue"
+        },
+        {
+          "id": "c",
+          "text": "커스텀 Hook"
+        },
+        {
+          "id": "d",
+          "text": "useRef"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다."
+    },
+    {
+      "id": "react-s03-q008",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 다른 DOM 컨테이너에 자식 요소를 렌더링한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "리마운트"
+        },
+        {
+          "id": "b",
+          "text": "단일 상태 원본"
+        },
+        {
+          "id": "c",
+          "text": "에러 경계"
+        },
+        {
+          "id": "d",
+          "text": "createPortal"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다."
+    },
+    {
+      "id": "react-s03-q009",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useRef"
+        },
+        {
+          "id": "b",
+          "text": "useReducer"
+        },
+        {
+          "id": "c",
+          "text": "에러 경계"
+        },
+        {
+          "id": "d",
+          "text": "Hook 호출 순서"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다."
+    },
+    {
+      "id": "react-s03-q010",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hook 호출 순서"
+        },
+        {
+          "id": "b",
+          "text": "리마운트"
+        },
+        {
+          "id": "c",
+          "text": "에러 경계"
+        },
+        {
+          "id": "d",
+          "text": "단일 상태 원본"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다."
+    },
+    {
+      "id": "react-s03-q011",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "React에서 ‘useRef’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다"
+        },
+        {
+          "id": "b",
+          "text": "렌더링을 유발하지 않고 변경 가능한 값을 보관한다"
+        },
+        {
+          "id": "c",
+          "text": "다른 DOM 컨테이너에 자식 요소를 렌더링한다"
+        },
+        {
+          "id": "d",
+          "text": "조건 분기 밖에서 같은 순서로 상태를 읽어야 한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다."
+    },
+    {
+      "id": "react-s03-q012",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "React에서 ‘useContext’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "가장 가까운 상위 Provider의 값을 읽는다"
+        },
+        {
+          "id": "b",
+          "text": "현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다"
+        },
+        {
+          "id": "c",
+          "text": "비제어 입력의 초기값을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "다른 DOM 컨테이너에 자식 요소를 렌더링한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다."
+    },
+    {
+      "id": "react-s03-q013",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "React에서 ‘useReducer’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "가장 가까운 상위 Provider의 값을 읽는다"
+        },
+        {
+          "id": "b",
+          "text": "렌더링을 유발하지 않고 변경 가능한 값을 보관한다"
+        },
+        {
+          "id": "c",
+          "text": "현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다"
+        },
+        {
+          "id": "d",
+          "text": "중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다."
+    },
+    {
+      "id": "react-s03-q014",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "React에서 ‘커스텀 Hook’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "같은 위치에서 key가 바뀌면 새 상태로 시작한다"
+        },
+        {
+          "id": "b",
+          "text": "상태가 포함된 로직을 use로 시작하는 함수로 재사용한다"
+        },
+        {
+          "id": "c",
+          "text": "현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다"
+        },
+        {
+          "id": "d",
+          "text": "렌더링을 유발하지 않고 변경 가능한 값을 보관한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다."
+    },
+    {
+      "id": "react-s03-q015",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "React에서 ‘Hook 호출 순서’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "렌더링을 유발하지 않고 변경 가능한 값을 보관한다"
+        },
+        {
+          "id": "b",
+          "text": "비제어 입력의 초기값을 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "조건 분기 밖에서 같은 순서로 상태를 읽어야 한다"
+        },
+        {
+          "id": "d",
+          "text": "상태가 포함된 로직을 use로 시작하는 함수로 재사용한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다."
+    },
+    {
+      "id": "react-s03-q016",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "React에서 ‘리마운트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "같은 위치에서 key가 바뀌면 새 상태로 시작한다"
+        },
+        {
+          "id": "b",
+          "text": "중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다"
+        },
+        {
+          "id": "c",
+          "text": "렌더링을 유발하지 않고 변경 가능한 값을 보관한다"
+        },
+        {
+          "id": "d",
+          "text": "가장 가까운 상위 Provider의 값을 읽는다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다."
+    },
+    {
+      "id": "react-s03-q017",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "React에서 ‘defaultValue’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "가장 가까운 상위 Provider의 값을 읽는다"
+        },
+        {
+          "id": "b",
+          "text": "상태가 포함된 로직을 use로 시작하는 함수로 재사용한다"
+        },
+        {
+          "id": "c",
+          "text": "중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다"
+        },
+        {
+          "id": "d",
+          "text": "비제어 입력의 초기값을 지정한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다."
+    },
+    {
+      "id": "react-s03-q018",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "React에서 ‘createPortal’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다"
+        },
+        {
+          "id": "b",
+          "text": "하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다"
+        },
+        {
+          "id": "c",
+          "text": "비제어 입력의 초기값을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "다른 DOM 컨테이너에 자식 요소를 렌더링한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다."
+    },
+    {
+      "id": "react-s03-q019",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "React에서 ‘에러 경계’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다"
+        },
+        {
+          "id": "b",
+          "text": "하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다"
+        },
+        {
+          "id": "c",
+          "text": "렌더링을 유발하지 않고 변경 가능한 값을 보관한다"
+        },
+        {
+          "id": "d",
+          "text": "같은 위치에서 key가 바뀌면 새 상태로 시작한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다."
+    },
+    {
+      "id": "react-s03-q020",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "React에서 ‘단일 상태 원본’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다"
+        },
+        {
+          "id": "b",
+          "text": "중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다"
+        },
+        {
+          "id": "c",
+          "text": "비제어 입력의 초기값을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "다른 DOM 컨테이너에 자식 요소를 렌더링한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다."
+    },
+    {
+      "id": "react-s03-q021",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q022",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 10 → 30, 13 → 39 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q023",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 17 → 21, 20 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q024",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q025",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q026",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 8 → 13, 11 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q027",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 15 → 22, 18 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q028",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 7 → 28, 10 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q029",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 14 → 20, 17 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q030",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 6 → 6, 9 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q031",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q032",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "결과가 24일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 8 → 24, 11 → 33 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q033",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q034",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q035",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q036",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "결과가 11일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 6 → 11, 9 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q037",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 13 → 20, 16 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q038",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 5 → 20, 8 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q039",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 12 → 18, 15 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q040",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "결과가 4일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 4 → 4, 7 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q041",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 20"
+        },
+        {
+          "id": "b",
+          "text": "15 → 16"
+        },
+        {
+          "id": "c",
+          "text": "17 → 20"
+        },
+        {
+          "id": "d",
+          "text": "14 → 19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 14 → 15, 17 → 18 (입력 n → 결과). 올바른 대응은 15 → 16, 17 → 18, 16 → 17, 14 → 15이다."
+    },
+    {
+      "id": "react-s03-q042",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 31"
+        },
+        {
+          "id": "b",
+          "text": "6 → 21"
+        },
+        {
+          "id": "c",
+          "text": "8 → 26"
+        },
+        {
+          "id": "d",
+          "text": "7 → 21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 6 → 18, 9 → 27 (입력 n → 결과). 올바른 대응은 7 → 21, 8 → 24, 6 → 18, 9 → 27이다."
+    },
+    {
+      "id": "react-s03-q043",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 24"
+        },
+        {
+          "id": "b",
+          "text": "14 → 21"
+        },
+        {
+          "id": "c",
+          "text": "13 → 19"
+        },
+        {
+          "id": "d",
+          "text": "15 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 13 → 17, 16 → 20 (입력 n → 결과). 올바른 대응은 15 → 19, 13 → 17, 14 → 18, 16 → 20이다."
+    },
+    {
+      "id": "react-s03-q044",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 14"
+        },
+        {
+          "id": "b",
+          "text": "8 → 19"
+        },
+        {
+          "id": "c",
+          "text": "6 → 14"
+        },
+        {
+          "id": "d",
+          "text": "5 → 14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 5 → 10, 8 → 16 (입력 n → 결과). 올바른 대응은 7 → 14, 6 → 12, 8 → 16, 5 → 10이다."
+    },
+    {
+      "id": "react-s03-q045",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 16"
+        },
+        {
+          "id": "b",
+          "text": "13 → 15"
+        },
+        {
+          "id": "c",
+          "text": "14 → 20"
+        },
+        {
+          "id": "d",
+          "text": "15 → 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 13 → 15, 12 → 14, 15 → 17, 14 → 16이다."
+    },
+    {
+      "id": "react-s03-q046",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 10"
+        },
+        {
+          "id": "b",
+          "text": "7 → 15"
+        },
+        {
+          "id": "c",
+          "text": "4 → 11"
+        },
+        {
+          "id": "d",
+          "text": "6 → 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 4 → 9, 7 → 12 (입력 n → 결과). 올바른 대응은 5 → 10, 4 → 9, 7 → 12, 6 → 11이다."
+    },
+    {
+      "id": "react-s03-q047",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 23"
+        },
+        {
+          "id": "b",
+          "text": "13 → 20"
+        },
+        {
+          "id": "c",
+          "text": "11 → 21"
+        },
+        {
+          "id": "d",
+          "text": "14 → 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 11 → 18, 14 → 21 (입력 n → 결과). 올바른 대응은 13 → 20, 14 → 21, 11 → 18, 12 → 19이다."
+    },
+    {
+      "id": "react-s03-q048",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 80"
+        },
+        {
+          "id": "b",
+          "text": "21 → 87"
+        },
+        {
+          "id": "c",
+          "text": "20 → 82"
+        },
+        {
+          "id": "d",
+          "text": "18 → 72"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 18 → 72, 21 → 84 (입력 n → 결과). 올바른 대응은 18 → 72, 20 → 80, 21 → 84, 19 → 76이다."
+    },
+    {
+      "id": "react-s03-q049",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 22"
+        },
+        {
+          "id": "b",
+          "text": "11 → 21"
+        },
+        {
+          "id": "c",
+          "text": "12 → 20"
+        },
+        {
+          "id": "d",
+          "text": "10 → 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 10 → 16, 13 → 19 (입력 n → 결과). 올바른 대응은 10 → 16, 12 → 18, 13 → 19, 11 → 17이다."
+    },
+    {
+      "id": "react-s03-q050",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 18"
+        },
+        {
+          "id": "b",
+          "text": "17 → 20"
+        },
+        {
+          "id": "c",
+          "text": "20 → 22"
+        },
+        {
+          "id": "d",
+          "text": "19 → 23"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 18 → 18, 20 → 20, 17 → 17, 19 → 19이다."
+    },
+    {
+      "id": "react-s03-q051",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 13"
+        },
+        {
+          "id": "b",
+          "text": "13 → 14"
+        },
+        {
+          "id": "c",
+          "text": "15 → 17"
+        },
+        {
+          "id": "d",
+          "text": "14 → 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 12 → 13, 15 → 16 (입력 n → 결과). 올바른 대응은 15 → 16, 14 → 15, 12 → 13, 13 → 14이다."
+    },
+    {
+      "id": "react-s03-q052",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 12"
+        },
+        {
+          "id": "b",
+          "text": "7 → 21"
+        },
+        {
+          "id": "c",
+          "text": "6 → 19"
+        },
+        {
+          "id": "d",
+          "text": "5 → 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 4 → 12, 7 → 21 (입력 n → 결과). 올바른 대응은 6 → 18, 7 → 21, 4 → 12, 5 → 15이다."
+    },
+    {
+      "id": "react-s03-q053",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 19"
+        },
+        {
+          "id": "b",
+          "text": "12 → 16"
+        },
+        {
+          "id": "c",
+          "text": "11 → 15"
+        },
+        {
+          "id": "d",
+          "text": "13 → 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 11 → 15, 14 → 18 (입력 n → 결과). 올바른 대응은 14 → 18, 12 → 16, 11 → 15, 13 → 17이다."
+    },
+    {
+      "id": "react-s03-q054",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 40"
+        },
+        {
+          "id": "b",
+          "text": "19 → 39"
+        },
+        {
+          "id": "c",
+          "text": "18 → 36"
+        },
+        {
+          "id": "d",
+          "text": "21 → 42"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 18 → 36, 21 → 42 (입력 n → 결과). 올바른 대응은 19 → 38, 21 → 42, 18 → 36, 20 → 40이다."
+    },
+    {
+      "id": "react-s03-q055",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "11 → 13"
+        },
+        {
+          "id": "c",
+          "text": "13 → 15"
+        },
+        {
+          "id": "d",
+          "text": "10 → 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 10 → 12, 13 → 15 (입력 n → 결과). 올바른 대응은 10 → 12, 11 → 13, 13 → 15, 12 → 14이다."
+    },
+    {
+      "id": "react-s03-q056",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 22"
+        },
+        {
+          "id": "b",
+          "text": "19 → 25"
+        },
+        {
+          "id": "c",
+          "text": "18 → 23"
+        },
+        {
+          "id": "d",
+          "text": "20 → 25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 17 → 22, 20 → 25 (입력 n → 결과). 올바른 대응은 19 → 24, 17 → 22, 18 → 23, 20 → 25이다."
+    },
+    {
+      "id": "react-s03-q057",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 18"
+        },
+        {
+          "id": "b",
+          "text": "9 → 16"
+        },
+        {
+          "id": "c",
+          "text": "12 → 20"
+        },
+        {
+          "id": "d",
+          "text": "10 → 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 9 → 16, 12 → 19 (입력 n → 결과). 올바른 대응은 12 → 19, 10 → 17, 11 → 18, 9 → 16이다."
+    },
+    {
+      "id": "react-s03-q058",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 64"
+        },
+        {
+          "id": "b",
+          "text": "17 → 68"
+        },
+        {
+          "id": "c",
+          "text": "18 → 72"
+        },
+        {
+          "id": "d",
+          "text": "19 → 77"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 16 → 64, 19 → 76 (입력 n → 결과). 올바른 대응은 19 → 76, 17 → 68, 16 → 64, 18 → 72이다."
+    },
+    {
+      "id": "react-s03-q059",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 15"
+        },
+        {
+          "id": "b",
+          "text": "11 → 18"
+        },
+        {
+          "id": "c",
+          "text": "8 → 14"
+        },
+        {
+          "id": "d",
+          "text": "10 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 8 → 14, 11 → 17 (입력 n → 결과). 올바른 대응은 11 → 17, 8 → 14, 10 → 16, 9 → 15이다."
+    },
+    {
+      "id": "react-s03-q060",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 16"
+        },
+        {
+          "id": "b",
+          "text": "17 → 18"
+        },
+        {
+          "id": "c",
+          "text": "15 → 15"
+        },
+        {
+          "id": "d",
+          "text": "18 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 17 → 17, 15 → 15, 16 → 16, 18 → 18이다."
+    },
+    {
+      "id": "react-s03-q061",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 14"
+        },
+        {
+          "id": "b",
+          "text": "11, 13"
+        },
+        {
+          "id": "c",
+          "text": "11, 14"
+        },
+        {
+          "id": "d",
+          "text": "10, 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 10 → 11, 13 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q062",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "52, 60"
+        },
+        {
+          "id": "b",
+          "text": "51, 60"
+        },
+        {
+          "id": "c",
+          "text": "51, 59"
+        },
+        {
+          "id": "d",
+          "text": "50, 61"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 17 → 51, 20 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q063",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "12, 17"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 9 → 13, 12 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q064",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31, 39"
+        },
+        {
+          "id": "b",
+          "text": "32, 37"
+        },
+        {
+          "id": "c",
+          "text": "33, 38"
+        },
+        {
+          "id": "d",
+          "text": "32, 38"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 16 → 32, 19 → 38 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q065",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 14"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "11, 13"
+        },
+        {
+          "id": "d",
+          "text": "10, 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 8 → 10, 11 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q066",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 23"
+        },
+        {
+          "id": "b",
+          "text": "21, 23"
+        },
+        {
+          "id": "c",
+          "text": "20, 22"
+        },
+        {
+          "id": "d",
+          "text": "19, 24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 15 → 20, 18 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q067",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 16"
+        },
+        {
+          "id": "b",
+          "text": "15, 17"
+        },
+        {
+          "id": "c",
+          "text": "13, 18"
+        },
+        {
+          "id": "d",
+          "text": "14, 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 7 → 14, 10 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q068",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "55, 69"
+        },
+        {
+          "id": "b",
+          "text": "57, 68"
+        },
+        {
+          "id": "c",
+          "text": "56, 68"
+        },
+        {
+          "id": "d",
+          "text": "56, 67"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 14 → 56, 17 → 68 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q069",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 15"
+        },
+        {
+          "id": "b",
+          "text": "11, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 14"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 6 → 12, 9 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q070",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "13, 16"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s03-q071",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 8 → 9, 11 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "react-s03-q072",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 15 → 45, 18 → 54 (입력 n → 결과). 54 − 45 = 9."
+    },
+    {
+      "id": "react-s03-q073",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 7 → 11, 10 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s03-q074",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 14 → 28, 17 → 34 (입력 n → 결과). 34 − 28 = 6."
+    },
+    {
+      "id": "react-s03-q075",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 6 → 8, 9 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "react-s03-q076",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 13 → 18, 16 → 21 (입력 n → 결과). 21 − 18 = 3."
+    },
+    {
+      "id": "react-s03-q077",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 5 → 12, 8 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "react-s03-q078",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 12 → 48, 15 → 60 (입력 n → 결과). 60 − 48 = 12."
+    },
+    {
+      "id": "react-s03-q079",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 4 → 10, 7 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "react-s03-q080",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 11 → 11, 14 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s03-q081",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 6일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 6 → 7, 9 → 10 (입력 n → 결과). 7 − (6) = 1."
+    },
+    {
+      "id": "react-s03-q082",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 13일 때 결과를 41로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 13 → 39, 16 → 48 (입력 n → 결과). 39 − (41) = -2."
+    },
+    {
+      "id": "react-s03-q083",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 5일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 5 → 9, 8 → 12 (입력 n → 결과). 9 − (6) = 3."
+    },
+    {
+      "id": "react-s03-q084",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 12일 때 결과를 28로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 12 → 24, 15 → 30 (입력 n → 결과). 24 − (28) = -4."
+    },
+    {
+      "id": "react-s03-q085",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 4일 때 결과를 1로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 4 → 6, 7 → 9 (입력 n → 결과). 6 − (1) = 5."
+    },
+    {
+      "id": "react-s03-q086",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 11일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 11 → 16, 14 → 19 (입력 n → 결과). 16 − (17) = -1."
+    },
+    {
+      "id": "react-s03-q087",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 18일 때 결과를 23로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 18 → 25, 21 → 28 (입력 n → 결과). 25 − (23) = 2."
+    },
+    {
+      "id": "react-s03-q088",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 10일 때 결과를 43로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 10 → 40, 13 → 52 (입력 n → 결과). 40 − (43) = -3."
+    },
+    {
+      "id": "react-s03-q089",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 17일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 17 → 23, 20 → 26 (입력 n → 결과). 23 − (19) = 4."
+    },
+    {
+      "id": "react-s03-q090",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 9일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 9 → 9, 12 → 12 (입력 n → 결과). 9 − (14) = -5."
+    },
+    {
+      "id": "react-s03-q091",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst r=useRef(n); // 클릭 한 번의 로그\nconst click=()=>console.log(++r.current)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useRef — 렌더링을 유발하지 않고 변경 가능한 값을 보관한다. 4 → 5, 7 → 8 (입력 n → 결과). 5 + 8 = 13."
+    },
+    {
+      "id": "react-s03-q092",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// C의 가장 가까운 Provider 값은 n\nconst x=useContext(C);return <b>{x*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "76"
+        },
+        {
+          "id": "b",
+          "text": "77"
+        },
+        {
+          "id": "c",
+          "text": "80"
+        },
+        {
+          "id": "d",
+          "text": "75"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useContext — 가장 가까운 상위 Provider의 값을 읽는다. 11 → 33, 14 → 42 (입력 n → 결과). 33 + 42 = 75."
+    },
+    {
+      "id": "react-s03-q093",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [v,dispatch]=useReducer((s,a)=>s+a,n); // dispatch(4) 후 v",
+      "choices": [
+        {
+          "id": "a",
+          "text": "46"
+        },
+        {
+          "id": "b",
+          "text": "52"
+        },
+        {
+          "id": "c",
+          "text": "49"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useReducer — 현재 상태와 액션을 리듀서에 전달해 다음 상태를 결정한다. 18 → 22, 21 → 25 (입력 n → 결과). 22 + 25 = 47."
+    },
+    {
+      "id": "react-s03-q094",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useTotal(x){return useState(x*2)[0]}\nconst v=useTotal(n);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "47"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "49"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "커스텀 Hook — 상태가 포함된 로직을 use로 시작하는 함수로 재사용한다. 10 → 20, 13 → 26 (입력 n → 결과). 20 + 26 = 46."
+    },
+    {
+      "id": "react-s03-q095",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [a]=useState(n);const [b]=useState(2);return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Hook 호출 순서 — 조건 분기 밖에서 같은 순서로 상태를 읽어야 한다. 17 → 19, 20 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "react-s03-q096",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// key 변경 직후 첫 렌더\nconst [v]=useState(n+5);return <i>{v}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "리마운트 — 같은 위치에서 key가 바뀌면 새 상태로 시작한다. 9 → 14, 12 → 17 (입력 n → 결과). 14 + 17 = 31."
+    },
+    {
+      "id": "react-s03-q097",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<input defaultValue={n+7}/> // 편집 전 표시값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "51"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "54"
+        },
+        {
+          "id": "d",
+          "text": "52"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "defaultValue — 비제어 입력의 초기값을 지정한다. 16 → 23, 19 → 26 (입력 n → 결과). 23 + 26 = 49."
+    },
+    {
+      "id": "react-s03-q098",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\ncreatePortal(<b>{n*4}</b>,document.body)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "77"
+        },
+        {
+          "id": "b",
+          "text": "75"
+        },
+        {
+          "id": "c",
+          "text": "79"
+        },
+        {
+          "id": "d",
+          "text": "76"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "createPortal — 다른 DOM 컨테이너에 자식 요소를 렌더링한다. 8 → 32, 11 → 44 (입력 n → 결과). 32 + 44 = 76."
+    },
+    {
+      "id": "react-s03-q099",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 오류 경계의 render, hasError=true\nreturn this.state.hasError?<b>{n+6}</b>:null",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "에러 경계 — 하위 트리의 렌더 오류가 발생하면 대체 UI를 표시한다. 15 → 21, 18 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "react-s03-q100",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst [items]=useState(Array(n).fill(1));return <b>{items.length}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "단일 상태 원본 — 중복 저장을 피하고 하나의 값으로 여러 표시를 계산한다. 7 → 7, 10 → 10 (입력 n → 결과). 7 + 10 = 17."
+    }
+  ]
+}

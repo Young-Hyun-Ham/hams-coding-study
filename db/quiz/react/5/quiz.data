@@ -1,0 +1,2783 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "react",
+  "stage": 5,
+  "questions": [
+    {
+      "id": "react-s05-q001",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useMemo"
+        },
+        {
+          "id": "b",
+          "text": "슬롯 패턴"
+        },
+        {
+          "id": "c",
+          "text": "렌더 결과 검증"
+        },
+        {
+          "id": "d",
+          "text": "URL 상태 복원"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다."
+    },
+    {
+      "id": "react-s05-q002",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 식별자로 연결해 같은 항목의 중복 저장을 줄인다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "aria-valuemax"
+        },
+        {
+          "id": "b",
+          "text": "유효성 검사"
+        },
+        {
+          "id": "c",
+          "text": "캐시 선택 함수"
+        },
+        {
+          "id": "d",
+          "text": "정규화된 상태"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다."
+    },
+    {
+      "id": "react-s05-q003",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "캐시 선택 함수"
+        },
+        {
+          "id": "b",
+          "text": "정규화된 상태"
+        },
+        {
+          "id": "c",
+          "text": "서버 컴포넌트"
+        },
+        {
+          "id": "d",
+          "text": "의존성 배열"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다."
+    },
+    {
+      "id": "react-s05-q004",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서버 컴포넌트"
+        },
+        {
+          "id": "b",
+          "text": "의존성 배열"
+        },
+        {
+          "id": "c",
+          "text": "useMemo"
+        },
+        {
+          "id": "d",
+          "text": "Hook 인스턴스 분리"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다."
+    },
+    {
+      "id": "react-s05-q005",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 대응하는 Provider가 없을 때 읽는 값이다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "슬롯 패턴"
+        },
+        {
+          "id": "b",
+          "text": "Context 기본값"
+        },
+        {
+          "id": "c",
+          "text": "URL 상태 복원"
+        },
+        {
+          "id": "d",
+          "text": "정규화된 상태"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다."
+    },
+    {
+      "id": "react-s05-q006",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? select로 원본 캐시를 유지하며 관찰할 값을 변환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "aria-valuemax"
+        },
+        {
+          "id": "b",
+          "text": "캐시 선택 함수"
+        },
+        {
+          "id": "c",
+          "text": "Hook 인스턴스 분리"
+        },
+        {
+          "id": "d",
+          "text": "useMemo"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다."
+    },
+    {
+      "id": "react-s05-q007",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 허용 범위를 벗어난 폼 데이터를 감지한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Hook 인스턴스 분리"
+        },
+        {
+          "id": "b",
+          "text": "의존성 배열"
+        },
+        {
+          "id": "c",
+          "text": "렌더 결과 검증"
+        },
+        {
+          "id": "d",
+          "text": "유효성 검사"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다."
+    },
+    {
+      "id": "react-s05-q008",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 주소에서 화면의 필터나 페이지를 재구성한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "렌더 결과 검증"
+        },
+        {
+          "id": "b",
+          "text": "URL 상태 복원"
+        },
+        {
+          "id": "c",
+          "text": "서버 컴포넌트"
+        },
+        {
+          "id": "d",
+          "text": "Hook 인스턴스 분리"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다."
+    },
+    {
+      "id": "react-s05-q009",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 범위 위젯의 최댓값을 보조 기술에 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "useMemo"
+        },
+        {
+          "id": "b",
+          "text": "URL 상태 복원"
+        },
+        {
+          "id": "c",
+          "text": "aria-valuemax"
+        },
+        {
+          "id": "d",
+          "text": "렌더 결과 검증"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다."
+    },
+    {
+      "id": "react-s05-q010",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 사용자에게 나타나는 DOM 내용을 기대값과 비교한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "캐시 선택 함수"
+        },
+        {
+          "id": "b",
+          "text": "렌더 결과 검증"
+        },
+        {
+          "id": "c",
+          "text": "서버 컴포넌트"
+        },
+        {
+          "id": "d",
+          "text": "Context 기본값"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다."
+    },
+    {
+      "id": "react-s05-q011",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Context 기본값"
+        },
+        {
+          "id": "b",
+          "text": "aria-valuemax"
+        },
+        {
+          "id": "c",
+          "text": "useMemo"
+        },
+        {
+          "id": "d",
+          "text": "슬롯 패턴"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다."
+    },
+    {
+      "id": "react-s05-q012",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "다음 설명에 맞는 React 개념은? 서버에서 데이터를 읽고 렌더링 결과를 전달한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서버 컴포넌트"
+        },
+        {
+          "id": "b",
+          "text": "슬롯 패턴"
+        },
+        {
+          "id": "c",
+          "text": "렌더 결과 검증"
+        },
+        {
+          "id": "d",
+          "text": "URL 상태 복원"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다."
+    },
+    {
+      "id": "react-s05-q013",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "React에서 ‘슬롯 패턴’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서버에서 데이터를 읽고 렌더링 결과를 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다"
+        },
+        {
+          "id": "c",
+          "text": "대응하는 Provider가 없을 때 읽는 값이다"
+        },
+        {
+          "id": "d",
+          "text": "부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다."
+    },
+    {
+      "id": "react-s05-q014",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "React에서 ‘정규화된 상태’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "사용자에게 나타나는 DOM 내용을 기대값과 비교한다"
+        },
+        {
+          "id": "b",
+          "text": "식별자로 연결해 같은 항목의 중복 저장을 줄인다"
+        },
+        {
+          "id": "c",
+          "text": "부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다"
+        },
+        {
+          "id": "d",
+          "text": "범위 위젯의 최댓값을 보조 기술에 전달한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다."
+    },
+    {
+      "id": "react-s05-q015",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "React에서 ‘의존성 배열’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "범위 위젯의 최댓값을 보조 기술에 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "대응하는 Provider가 없을 때 읽는 값이다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다."
+    },
+    {
+      "id": "react-s05-q016",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "React에서 ‘Hook 인스턴스 분리’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다"
+        },
+        {
+          "id": "b",
+          "text": "select로 원본 캐시를 유지하며 관찰할 값을 변환한다"
+        },
+        {
+          "id": "c",
+          "text": "주소에서 화면의 필터나 페이지를 재구성한다"
+        },
+        {
+          "id": "d",
+          "text": "허용 범위를 벗어난 폼 데이터를 감지한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다."
+    },
+    {
+      "id": "react-s05-q017",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "React에서 ‘Context 기본값’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "대응하는 Provider가 없을 때 읽는 값이다"
+        },
+        {
+          "id": "d",
+          "text": "식별자로 연결해 같은 항목의 중복 저장을 줄인다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다."
+    },
+    {
+      "id": "react-s05-q018",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "React에서 ‘캐시 선택 함수’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다"
+        },
+        {
+          "id": "b",
+          "text": "의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다"
+        },
+        {
+          "id": "d",
+          "text": "select로 원본 캐시를 유지하며 관찰할 값을 변환한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다."
+    },
+    {
+      "id": "react-s05-q019",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "React에서 ‘유효성 검사’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다"
+        },
+        {
+          "id": "b",
+          "text": "허용 범위를 벗어난 폼 데이터를 감지한다"
+        },
+        {
+          "id": "c",
+          "text": "서버에서 데이터를 읽고 렌더링 결과를 전달한다"
+        },
+        {
+          "id": "d",
+          "text": "사용자에게 나타나는 DOM 내용을 기대값과 비교한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다."
+    },
+    {
+      "id": "react-s05-q020",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "React에서 ‘URL 상태 복원’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다"
+        },
+        {
+          "id": "b",
+          "text": "주소에서 화면의 필터나 페이지를 재구성한다"
+        },
+        {
+          "id": "c",
+          "text": "서버에서 데이터를 읽고 렌더링 결과를 전달한다"
+        },
+        {
+          "id": "d",
+          "text": "의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다."
+    },
+    {
+      "id": "react-s05-q021",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "React에서 ‘aria-valuemax’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "범위 위젯의 최댓값을 보조 기술에 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "select로 원본 캐시를 유지하며 관찰할 값을 변환한다"
+        },
+        {
+          "id": "c",
+          "text": "서버에서 데이터를 읽고 렌더링 결과를 전달한다"
+        },
+        {
+          "id": "d",
+          "text": "같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다."
+    },
+    {
+      "id": "react-s05-q022",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "React에서 ‘렌더 결과 검증’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "서버에서 데이터를 읽고 렌더링 결과를 전달한다"
+        },
+        {
+          "id": "b",
+          "text": "식별자로 연결해 같은 항목의 중복 저장을 줄인다"
+        },
+        {
+          "id": "c",
+          "text": "같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다"
+        },
+        {
+          "id": "d",
+          "text": "사용자에게 나타나는 DOM 내용을 기대값과 비교한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다."
+    },
+    {
+      "id": "react-s05-q023",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "React에서 ‘useMemo’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "식별자로 연결해 같은 항목의 중복 저장을 줄인다"
+        },
+        {
+          "id": "b",
+          "text": "의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "주소에서 화면의 필터나 페이지를 재구성한다"
+        },
+        {
+          "id": "d",
+          "text": "대응하는 Provider가 없을 때 읽는 값이다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다."
+    },
+    {
+      "id": "react-s05-q024",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "React에서 ‘서버 컴포넌트’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "주소에서 화면의 필터나 페이지를 재구성한다"
+        },
+        {
+          "id": "b",
+          "text": "의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "서버에서 데이터를 읽고 렌더링 결과를 전달한다"
+        },
+        {
+          "id": "d",
+          "text": "Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다."
+    },
+    {
+      "id": "react-s05-q025",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 18 → 22, 21 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q026",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 10 → 11, 13 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q027",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "37"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "34"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q028",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q029",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "26"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 16 → 23, 19 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q030",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 8 → 8, 11 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q031",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 15 → 17, 18 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q032",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "26"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 7 → 21, 10 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q033",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 14 → 22, 17 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q034",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 6 → 11, 9 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q035",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "55"
+        },
+        {
+          "id": "b",
+          "text": "52"
+        },
+        {
+          "id": "c",
+          "text": "54"
+        },
+        {
+          "id": "d",
+          "text": "51"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 13 → 52, 16 → 64 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q036",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 5 → 14, 8 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q037",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q038",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "결과가 8일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 7 → 8, 10 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q039",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "결과가 28일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 14 → 28, 17 → 34 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q040",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q041",
+      "lessonDays": [
+        64
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 13 → 20, 16 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q042",
+      "lessonDays": [
+        69
+      ],
+      "prompt": "결과가 5일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 5 → 5, 8 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q043",
+      "lessonDays": [
+        74
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 12 → 14, 15 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q044",
+      "lessonDays": [
+        79
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 4 → 12, 7 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q045",
+      "lessonDays": [
+        84
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 11 → 19, 14 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q046",
+      "lessonDays": [
+        89
+      ],
+      "prompt": "결과가 23일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 18 → 23, 21 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q047",
+      "lessonDays": [
+        94
+      ],
+      "prompt": "결과가 40일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 10 → 40, 13 → 52 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q048",
+      "lessonDays": [
+        99
+      ],
+      "prompt": "결과가 26일 때 가능한 n은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 17 → 26, 20 → 29 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q049",
+      "lessonDays": [
+        45
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 19"
+        },
+        {
+          "id": "b",
+          "text": "12 → 19"
+        },
+        {
+          "id": "c",
+          "text": "14 → 22"
+        },
+        {
+          "id": "d",
+          "text": "15 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 12 → 16, 15 → 19 (입력 n → 결과). 올바른 대응은 15 → 19, 13 → 17, 12 → 16, 14 → 18이다."
+    },
+    {
+      "id": "react-s05-q050",
+      "lessonDays": [
+        50
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 9"
+        },
+        {
+          "id": "b",
+          "text": "7 → 11"
+        },
+        {
+          "id": "c",
+          "text": "4 → 9"
+        },
+        {
+          "id": "d",
+          "text": "5 → 6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 4 → 5, 7 → 8 (입력 n → 결과). 올바른 대응은 5 → 6, 6 → 7, 7 → 8, 4 → 5이다."
+    },
+    {
+      "id": "react-s05-q051",
+      "lessonDays": [
+        55
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 31"
+        },
+        {
+          "id": "b",
+          "text": "12 → 26"
+        },
+        {
+          "id": "c",
+          "text": "11 → 22"
+        },
+        {
+          "id": "d",
+          "text": "13 → 30"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 11 → 22, 12 → 24, 14 → 28, 13 → 26이다."
+    },
+    {
+      "id": "react-s05-q052",
+      "lessonDays": [
+        60
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 36"
+        },
+        {
+          "id": "b",
+          "text": "20 → 44"
+        },
+        {
+          "id": "c",
+          "text": "21 → 45"
+        },
+        {
+          "id": "d",
+          "text": "19 → 40"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 18 → 36, 21 → 42 (입력 n → 결과). 올바른 대응은 18 → 36, 19 → 38, 21 → 42, 20 → 40이다."
+    },
+    {
+      "id": "react-s05-q053",
+      "lessonDays": [
+        65
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 20"
+        },
+        {
+          "id": "b",
+          "text": "13 → 20"
+        },
+        {
+          "id": "c",
+          "text": "12 → 23"
+        },
+        {
+          "id": "d",
+          "text": "10 → 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 10 → 17, 13 → 20 (입력 n → 결과). 올바른 대응은 13 → 20, 11 → 18, 10 → 17, 12 → 19이다."
+    },
+    {
+      "id": "react-s05-q054",
+      "lessonDays": [
+        70
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 21"
+        },
+        {
+          "id": "b",
+          "text": "17 → 19"
+        },
+        {
+          "id": "c",
+          "text": "19 → 19"
+        },
+        {
+          "id": "d",
+          "text": "20 → 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 19 → 19, 17 → 17, 18 → 18, 20 → 20이다."
+    },
+    {
+      "id": "react-s05-q055",
+      "lessonDays": [
+        75
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 16"
+        },
+        {
+          "id": "b",
+          "text": "11 → 13"
+        },
+        {
+          "id": "c",
+          "text": "9 → 14"
+        },
+        {
+          "id": "d",
+          "text": "10 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 9 → 11, 12 → 14 (입력 n → 결과). 올바른 대응은 11 → 13, 12 → 14, 9 → 11, 10 → 12이다."
+    },
+    {
+      "id": "react-s05-q056",
+      "lessonDays": [
+        80
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 51"
+        },
+        {
+          "id": "b",
+          "text": "16 → 52"
+        },
+        {
+          "id": "c",
+          "text": "19 → 60"
+        },
+        {
+          "id": "d",
+          "text": "18 → 56"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 16 → 48, 19 → 57 (입력 n → 결과). 올바른 대응은 17 → 51, 18 → 54, 19 → 57, 16 → 48이다."
+    },
+    {
+      "id": "react-s05-q057",
+      "lessonDays": [
+        85
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 23"
+        },
+        {
+          "id": "b",
+          "text": "10 → 21"
+        },
+        {
+          "id": "c",
+          "text": "9 → 17"
+        },
+        {
+          "id": "d",
+          "text": "8 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 8 → 16, 11 → 19 (입력 n → 결과). 올바른 대응은 9 → 17, 8 → 16, 10 → 18, 11 → 19이다."
+    },
+    {
+      "id": "react-s05-q058",
+      "lessonDays": [
+        90
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 25"
+        },
+        {
+          "id": "b",
+          "text": "18 → 23"
+        },
+        {
+          "id": "c",
+          "text": "17 → 24"
+        },
+        {
+          "id": "d",
+          "text": "15 → 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 15 → 20, 18 → 23 (입력 n → 결과). 올바른 대응은 18 → 23, 17 → 22, 15 → 20, 16 → 21이다."
+    },
+    {
+      "id": "react-s05-q059",
+      "lessonDays": [
+        95
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 42"
+        },
+        {
+          "id": "b",
+          "text": "8 → 36"
+        },
+        {
+          "id": "c",
+          "text": "9 → 36"
+        },
+        {
+          "id": "d",
+          "text": "7 → 31"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 7 → 28, 10 → 40 (입력 n → 결과). 올바른 대응은 9 → 36, 10 → 40, 7 → 28, 8 → 32이다."
+    },
+    {
+      "id": "react-s05-q060",
+      "lessonDays": [
+        100
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 27"
+        },
+        {
+          "id": "b",
+          "text": "16 → 27"
+        },
+        {
+          "id": "c",
+          "text": "17 → 26"
+        },
+        {
+          "id": "d",
+          "text": "14 → 27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 14 → 23, 17 → 26 (입력 n → 결과). 올바른 대응은 17 → 26, 16 → 25, 15 → 24, 14 → 23이다."
+    },
+    {
+      "id": "react-s05-q061",
+      "lessonDays": [
+        41
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 13"
+        },
+        {
+          "id": "b",
+          "text": "12 → 17"
+        },
+        {
+          "id": "c",
+          "text": "10 → 14"
+        },
+        {
+          "id": "d",
+          "text": "11 → 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 9 → 13, 12 → 16 (입력 n → 결과). 올바른 대응은 12 → 16, 9 → 13, 11 → 15, 10 → 14이다."
+    },
+    {
+      "id": "react-s05-q062",
+      "lessonDays": [
+        46
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 18"
+        },
+        {
+          "id": "b",
+          "text": "18 → 19"
+        },
+        {
+          "id": "c",
+          "text": "19 → 20"
+        },
+        {
+          "id": "d",
+          "text": "17 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 16 → 17, 19 → 20 (입력 n → 결과). 올바른 대응은 16 → 17, 18 → 19, 19 → 20, 17 → 18이다."
+    },
+    {
+      "id": "react-s05-q063",
+      "lessonDays": [
+        51
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 17"
+        },
+        {
+          "id": "b",
+          "text": "11 → 22"
+        },
+        {
+          "id": "c",
+          "text": "10 → 20"
+        },
+        {
+          "id": "d",
+          "text": "9 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 8 → 16, 11 → 22 (입력 n → 결과). 올바른 대응은 8 → 16, 10 → 20, 11 → 22, 9 → 18이다."
+    },
+    {
+      "id": "react-s05-q064",
+      "lessonDays": [
+        56
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 30"
+        },
+        {
+          "id": "b",
+          "text": "18 → 37"
+        },
+        {
+          "id": "c",
+          "text": "16 → 32"
+        },
+        {
+          "id": "d",
+          "text": "17 → 34"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 15 → 30, 18 → 36 (입력 n → 결과). 올바른 대응은 18 → 36, 15 → 30, 16 → 32, 17 → 34이다."
+    },
+    {
+      "id": "react-s05-q065",
+      "lessonDays": [
+        61
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 14"
+        },
+        {
+          "id": "b",
+          "text": "10 → 17"
+        },
+        {
+          "id": "c",
+          "text": "8 → 15"
+        },
+        {
+          "id": "d",
+          "text": "9 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 7 → 14, 10 → 17 (입력 n → 결과). 올바른 대응은 9 → 16, 7 → 14, 10 → 17, 8 → 15이다."
+    },
+    {
+      "id": "react-s05-q066",
+      "lessonDays": [
+        66
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 14"
+        },
+        {
+          "id": "c",
+          "text": "16 → 17"
+        },
+        {
+          "id": "d",
+          "text": "15 → 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 14 → 14, 17 → 17 (입력 n → 결과). 올바른 대응은 16 → 16, 14 → 14, 15 → 15, 17 → 17이다."
+    },
+    {
+      "id": "react-s05-q067",
+      "lessonDays": [
+        71
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 11"
+        },
+        {
+          "id": "b",
+          "text": "6 → 8"
+        },
+        {
+          "id": "c",
+          "text": "7 → 9"
+        },
+        {
+          "id": "d",
+          "text": "9 → 11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 6 → 8, 9 → 11 (입력 n → 결과). 올바른 대응은 8 → 10, 7 → 9, 6 → 8, 9 → 11이다."
+    },
+    {
+      "id": "react-s05-q068",
+      "lessonDays": [
+        76
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 42"
+        },
+        {
+          "id": "b",
+          "text": "16 → 48"
+        },
+        {
+          "id": "c",
+          "text": "13 → 40"
+        },
+        {
+          "id": "d",
+          "text": "15 → 45"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 13 → 39, 16 → 48 (입력 n → 결과). 올바른 대응은 13 → 39, 14 → 42, 16 → 48, 15 → 45이다."
+    },
+    {
+      "id": "react-s05-q069",
+      "lessonDays": [
+        81
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 15"
+        },
+        {
+          "id": "b",
+          "text": "5 → 13"
+        },
+        {
+          "id": "c",
+          "text": "8 → 16"
+        },
+        {
+          "id": "d",
+          "text": "6 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 5 → 13, 8 → 16 (입력 n → 결과). 올바른 대응은 6 → 14, 7 → 15, 5 → 13, 8 → 16이다."
+    },
+    {
+      "id": "react-s05-q070",
+      "lessonDays": [
+        86
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 18"
+        },
+        {
+          "id": "b",
+          "text": "14 → 19"
+        },
+        {
+          "id": "c",
+          "text": "15 → 20"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 12 → 17, 15 → 20 (입력 n → 결과). 올바른 대응은 12 → 17, 14 → 19, 13 → 18, 15 → 20이다."
+    },
+    {
+      "id": "react-s05-q071",
+      "lessonDays": [
+        91
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 28"
+        },
+        {
+          "id": "b",
+          "text": "6 → 24"
+        },
+        {
+          "id": "c",
+          "text": "4 → 16"
+        },
+        {
+          "id": "d",
+          "text": "5 → 21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 5 → 20, 6 → 24, 4 → 16, 7 → 28이다."
+    },
+    {
+      "id": "react-s05-q072",
+      "lessonDays": [
+        96
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 23"
+        },
+        {
+          "id": "b",
+          "text": "11 → 20"
+        },
+        {
+          "id": "c",
+          "text": "13 → 22"
+        },
+        {
+          "id": "d",
+          "text": "12 → 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 11 → 20, 14 → 23 (입력 n → 결과). 올바른 대응은 12 → 21, 11 → 20, 13 → 22, 14 → 23이다."
+    },
+    {
+      "id": "react-s05-q073",
+      "lessonDays": [
+        42
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "10, 13"
+        },
+        {
+          "id": "c",
+          "text": "9, 14"
+        },
+        {
+          "id": "d",
+          "text": "10, 12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q074",
+      "lessonDays": [
+        47
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 16"
+        },
+        {
+          "id": "b",
+          "text": "15, 17"
+        },
+        {
+          "id": "c",
+          "text": "13, 18"
+        },
+        {
+          "id": "d",
+          "text": "14, 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 13 → 14, 16 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q075",
+      "lessonDays": [
+        52
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 15"
+        },
+        {
+          "id": "b",
+          "text": "11, 16"
+        },
+        {
+          "id": "c",
+          "text": "9, 17"
+        },
+        {
+          "id": "d",
+          "text": "10, 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 5 → 10, 8 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q076",
+      "lessonDays": [
+        57
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24, 29"
+        },
+        {
+          "id": "b",
+          "text": "23, 31"
+        },
+        {
+          "id": "c",
+          "text": "24, 30"
+        },
+        {
+          "id": "d",
+          "text": "25, 30"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 12 → 24, 15 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q077",
+      "lessonDays": [
+        62
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 15"
+        },
+        {
+          "id": "b",
+          "text": "12, 14"
+        },
+        {
+          "id": "c",
+          "text": "11, 14"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 4 → 11, 7 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q078",
+      "lessonDays": [
+        67
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 15"
+        },
+        {
+          "id": "b",
+          "text": "12, 14"
+        },
+        {
+          "id": "c",
+          "text": "11, 13"
+        },
+        {
+          "id": "d",
+          "text": "11, 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 11 → 11, 14 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q079",
+      "lessonDays": [
+        72
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 24"
+        },
+        {
+          "id": "b",
+          "text": "20, 23"
+        },
+        {
+          "id": "c",
+          "text": "21, 23"
+        },
+        {
+          "id": "d",
+          "text": "20, 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 18 → 20, 21 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q080",
+      "lessonDays": [
+        77
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29, 40"
+        },
+        {
+          "id": "b",
+          "text": "31, 39"
+        },
+        {
+          "id": "c",
+          "text": "30, 39"
+        },
+        {
+          "id": "d",
+          "text": "30, 38"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 10 → 30, 13 → 39 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q081",
+      "lessonDays": [
+        82
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25, 28"
+        },
+        {
+          "id": "b",
+          "text": "24, 29"
+        },
+        {
+          "id": "c",
+          "text": "25, 27"
+        },
+        {
+          "id": "d",
+          "text": "26, 28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 17 → 25, 20 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q082",
+      "lessonDays": [
+        87
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "14, 17"
+        },
+        {
+          "id": "c",
+          "text": "13, 18"
+        },
+        {
+          "id": "d",
+          "text": "14, 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 9 → 14, 12 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q083",
+      "lessonDays": [
+        92
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "65, 76"
+        },
+        {
+          "id": "b",
+          "text": "64, 76"
+        },
+        {
+          "id": "c",
+          "text": "63, 77"
+        },
+        {
+          "id": "d",
+          "text": "64, 75"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 16 → 64, 19 → 76 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q084",
+      "lessonDays": [
+        97
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 19"
+        },
+        {
+          "id": "b",
+          "text": "18, 20"
+        },
+        {
+          "id": "c",
+          "text": "17, 20"
+        },
+        {
+          "id": "d",
+          "text": "16, 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 8 → 17, 11 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "react-s05-q085",
+      "lessonDays": [
+        43
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 18 → 22, 21 → 25 (입력 n → 결과). 25 − 22 = 3."
+    },
+    {
+      "id": "react-s05-q086",
+      "lessonDays": [
+        48
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 10 → 11, 13 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s05-q087",
+      "lessonDays": [
+        53
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 17 → 34, 20 → 40 (입력 n → 결과). 40 − 34 = 6."
+    },
+    {
+      "id": "react-s05-q088",
+      "lessonDays": [
+        58
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 9 → 18, 12 → 24 (입력 n → 결과). 24 − 18 = 6."
+    },
+    {
+      "id": "react-s05-q089",
+      "lessonDays": [
+        63
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n// 상위 Provider 없음\nconst C=createContext(n+7); // useContext(C)의 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Context 기본값 — 대응하는 Provider가 없을 때 읽는 값이다. 16 → 23, 19 → 26 (입력 n → 결과). 26 − 23 = 3."
+    },
+    {
+      "id": "react-s05-q090",
+      "lessonDays": [
+        68
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst select=data=>data.length; // select(Array(n)) 결과",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "캐시 선택 함수 — select로 원본 캐시를 유지하며 관찰할 값을 변환한다. 8 → 8, 11 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "react-s05-q091",
+      "lessonDays": [
+        73
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst errors=Array(n).fill(\"필수\");return <b>{errors.length+2}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "유효성 검사 — 허용 범위를 벗어난 폼 데이터를 감지한다. 15 → 17, 18 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "react-s05-q092",
+      "lessonDays": [
+        78
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst p=new URLSearchParams({size:String(n)});return <b>{Number(p.get(\"size\"))*3}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "URL 상태 복원 — 주소에서 화면의 필터나 페이지를 재구성한다. 7 → 21, 10 → 30 (입력 n → 결과). 30 − 21 = 9."
+    },
+    {
+      "id": "react-s05-q093",
+      "lessonDays": [
+        83
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\n<div role=\"slider\" aria-valuenow={1} aria-valuemax={n+8}/> // 최댓값",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "aria-valuemax — 범위 위젯의 최댓값을 보조 기술에 전달한다. 14 → 22, 17 → 25 (입력 n → 결과). 25 − 22 = 3."
+    },
+    {
+      "id": "react-s05-q094",
+      "lessonDays": [
+        88
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nrender(<output>{n+5}</output>) // output의 텍스트",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "렌더 결과 검증 — 사용자에게 나타나는 DOM 내용을 기대값과 비교한다. 6 → 11, 9 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "react-s05-q095",
+      "lessonDays": [
+        93
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst v=useMemo(()=>n*4,[n]);return <b>{v}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "useMemo — 의존성이 유지되면 앞선 계산 결과를 재사용할 수 있다. 13 → 52, 16 → 64 (입력 n → 결과). 64 − 52 = 12."
+    },
+    {
+      "id": "react-s05-q096",
+      "lessonDays": [
+        98
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nasync function Page(){const v=await Promise.resolve(n+9);return <b>{v}</b>}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "서버 컴포넌트 — 서버에서 데이터를 읽고 렌더링 결과를 전달한다. 5 → 14, 8 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "react-s05-q097",
+      "lessonDays": [
+        44
+      ],
+      "prompt": "n이 15일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction Bar({end}){return end}\n<Bar end={<b>{n+4}</b>}/>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "슬롯 패턴 — 부모가 원하는 위치에 넣을 JSX를 별도 속성으로 받는다. 15 → 19, 18 → 22 (입력 n → 결과). 19 − (18) = 1."
+    },
+    {
+      "id": "react-s05-q098",
+      "lessonDays": [
+        49
+      ],
+      "prompt": "n이 7일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nconst byId={a:{v:n}};return <i>{byId.a.v+1}</i>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "정규화된 상태 — 식별자로 연결해 같은 항목의 중복 저장을 줄인다. 7 → 8, 10 → 11 (입력 n → 결과). 8 − (10) = -2."
+    },
+    {
+      "id": "react-s05-q099",
+      "lessonDays": [
+        54
+      ],
+      "prompt": "n이 14일 때 결과를 25로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nuseEffect(()=>console.log(n*2),[n]) // 첫 실행 로그",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "의존성 배열 — Effect가 다시 동기화되어야 하는 반응형 입력을 지정한다. 14 → 28, 17 → 34 (입력 n → 결과). 28 − (25) = 3."
+    },
+    {
+      "id": "react-s05-q100",
+      "lessonDays": [
+        59
+      ],
+      "prompt": "n이 6일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 주석이 없으면 처음 렌더링된 숫자를 읽는다.\nfunction useX(){return useState(n)[0]}\nconst a=useX(),b=useX();return <b>{a+b}</b>",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Hook 인스턴스 분리 — 같은 Hook을 두 번 호출해도 각 호출은 독립적인 상태를 가진다. 6 → 12, 9 → 18 (입력 n → 결과). 12 − (16) = -4."
+    }
+  ]
+}

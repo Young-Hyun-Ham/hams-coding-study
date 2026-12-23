@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "javascript",
+  "stage": 4,
+  "questions": [
+    {
+      "id": "javascript-s04-q001",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 노드의 텍스트 내용을 읽거나 설정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "then"
+        },
+        {
+          "id": "b",
+          "text": "textContent"
+        },
+        {
+          "id": "c",
+          "text": "await"
+        },
+        {
+          "id": "d",
+          "text": "AbortController"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다."
+    },
+    {
+      "id": "javascript-s04-q002",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 이벤트를 받을 함수를 등록한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "addEventListener"
+        },
+        {
+          "id": "b",
+          "text": "then"
+        },
+        {
+          "id": "c",
+          "text": "JSON.parse"
+        },
+        {
+          "id": "d",
+          "text": "AbortController"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다."
+    },
+    {
+      "id": "javascript-s04-q003",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 같은 필드 이름의 모든 값을 얻는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "addEventListener"
+        },
+        {
+          "id": "b",
+          "text": "await"
+        },
+        {
+          "id": "c",
+          "text": "FormData.getAll"
+        },
+        {
+          "id": "d",
+          "text": "AbortController"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다."
+    },
+    {
+      "id": "javascript-s04-q004",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 저장된 JSON 문자열을 값으로 복원한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "AbortController"
+        },
+        {
+          "id": "b",
+          "text": "includes"
+        },
+        {
+          "id": "c",
+          "text": "Response.json 인스턴스 메서드"
+        },
+        {
+          "id": "d",
+          "text": "JSON.parse"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다."
+    },
+    {
+      "id": "javascript-s04-q005",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 응답 본문을 JSON으로 읽는 Promise를 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "then"
+        },
+        {
+          "id": "b",
+          "text": "JSON.parse"
+        },
+        {
+          "id": "c",
+          "text": "Response.json 인스턴스 메서드"
+        },
+        {
+          "id": "d",
+          "text": "includes"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다."
+    },
+    {
+      "id": "javascript-s04-q006",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? Promise 이행 후 후속 연산을 연결한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "includes"
+        },
+        {
+          "id": "b",
+          "text": "Promise.all"
+        },
+        {
+          "id": "c",
+          "text": "addEventListener"
+        },
+        {
+          "id": "d",
+          "text": "then"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다."
+    },
+    {
+      "id": "javascript-s04-q007",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? async 함수에서 Promise의 처리 결과를 기다린다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "then"
+        },
+        {
+          "id": "b",
+          "text": "await"
+        },
+        {
+          "id": "c",
+          "text": "addEventListener"
+        },
+        {
+          "id": "d",
+          "text": "Response.json 인스턴스 메서드"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다."
+    },
+    {
+      "id": "javascript-s04-q008",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 모든 입력이 이행되면 입력 순서대로 값을 모은다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Response.json 인스턴스 메서드"
+        },
+        {
+          "id": "b",
+          "text": "Promise.all"
+        },
+        {
+          "id": "c",
+          "text": "JSON.parse"
+        },
+        {
+          "id": "d",
+          "text": "addEventListener"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다."
+    },
+    {
+      "id": "javascript-s04-q009",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 연결된 작업에 취소 신호를 보낸다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "includes"
+        },
+        {
+          "id": "b",
+          "text": "AbortController"
+        },
+        {
+          "id": "c",
+          "text": "Promise.all"
+        },
+        {
+          "id": "d",
+          "text": "FormData.getAll"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다."
+    },
+    {
+      "id": "javascript-s04-q010",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 문자열이 특정 부분 문자열을 포함하는지 검사한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "includes"
+        },
+        {
+          "id": "b",
+          "text": "textContent"
+        },
+        {
+          "id": "c",
+          "text": "Promise.all"
+        },
+        {
+          "id": "d",
+          "text": "JSON.parse"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다."
+    },
+    {
+      "id": "javascript-s04-q011",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "JavaScript에서 ‘textContent’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "노드의 텍스트 내용을 읽거나 설정한다"
+        },
+        {
+          "id": "b",
+          "text": "Promise 이행 후 후속 연산을 연결한다"
+        },
+        {
+          "id": "c",
+          "text": "저장된 JSON 문자열을 값으로 복원한다"
+        },
+        {
+          "id": "d",
+          "text": "연결된 작업에 취소 신호를 보낸다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다."
+    },
+    {
+      "id": "javascript-s04-q012",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "JavaScript에서 ‘addEventListener’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이벤트를 받을 함수를 등록한다"
+        },
+        {
+          "id": "b",
+          "text": "응답 본문을 JSON으로 읽는 Promise를 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "async 함수에서 Promise의 처리 결과를 기다린다"
+        },
+        {
+          "id": "d",
+          "text": "저장된 JSON 문자열을 값으로 복원한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다."
+    },
+    {
+      "id": "javascript-s04-q013",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "JavaScript에서 ‘FormData.getAll’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "노드의 텍스트 내용을 읽거나 설정한다"
+        },
+        {
+          "id": "b",
+          "text": "문자열이 특정 부분 문자열을 포함하는지 검사한다"
+        },
+        {
+          "id": "c",
+          "text": "연결된 작업에 취소 신호를 보낸다"
+        },
+        {
+          "id": "d",
+          "text": "같은 필드 이름의 모든 값을 얻는다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다."
+    },
+    {
+      "id": "javascript-s04-q014",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "JavaScript에서 ‘JSON.parse’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "async 함수에서 Promise의 처리 결과를 기다린다"
+        },
+        {
+          "id": "b",
+          "text": "노드의 텍스트 내용을 읽거나 설정한다"
+        },
+        {
+          "id": "c",
+          "text": "저장된 JSON 문자열을 값으로 복원한다"
+        },
+        {
+          "id": "d",
+          "text": "모든 입력이 이행되면 입력 순서대로 값을 모은다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다."
+    },
+    {
+      "id": "javascript-s04-q015",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "JavaScript에서 ‘Response.json 인스턴스 메서드’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "응답 본문을 JSON으로 읽는 Promise를 반환한다"
+        },
+        {
+          "id": "b",
+          "text": "저장된 JSON 문자열을 값으로 복원한다"
+        },
+        {
+          "id": "c",
+          "text": "async 함수에서 Promise의 처리 결과를 기다린다"
+        },
+        {
+          "id": "d",
+          "text": "Promise 이행 후 후속 연산을 연결한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다."
+    },
+    {
+      "id": "javascript-s04-q016",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "JavaScript에서 ‘then’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "async 함수에서 Promise의 처리 결과를 기다린다"
+        },
+        {
+          "id": "b",
+          "text": "Promise 이행 후 후속 연산을 연결한다"
+        },
+        {
+          "id": "c",
+          "text": "노드의 텍스트 내용을 읽거나 설정한다"
+        },
+        {
+          "id": "d",
+          "text": "응답 본문을 JSON으로 읽는 Promise를 반환한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다."
+    },
+    {
+      "id": "javascript-s04-q017",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "JavaScript에서 ‘await’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이벤트를 받을 함수를 등록한다"
+        },
+        {
+          "id": "b",
+          "text": "같은 필드 이름의 모든 값을 얻는다"
+        },
+        {
+          "id": "c",
+          "text": "모든 입력이 이행되면 입력 순서대로 값을 모은다"
+        },
+        {
+          "id": "d",
+          "text": "async 함수에서 Promise의 처리 결과를 기다린다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다."
+    },
+    {
+      "id": "javascript-s04-q018",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "JavaScript에서 ‘Promise.all’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 입력이 이행되면 입력 순서대로 값을 모은다"
+        },
+        {
+          "id": "b",
+          "text": "같은 필드 이름의 모든 값을 얻는다"
+        },
+        {
+          "id": "c",
+          "text": "저장된 JSON 문자열을 값으로 복원한다"
+        },
+        {
+          "id": "d",
+          "text": "이벤트를 받을 함수를 등록한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다."
+    },
+    {
+      "id": "javascript-s04-q019",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "JavaScript에서 ‘AbortController’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모든 입력이 이행되면 입력 순서대로 값을 모은다"
+        },
+        {
+          "id": "b",
+          "text": "응답 본문을 JSON으로 읽는 Promise를 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "async 함수에서 Promise의 처리 결과를 기다린다"
+        },
+        {
+          "id": "d",
+          "text": "연결된 작업에 취소 신호를 보낸다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다."
+    },
+    {
+      "id": "javascript-s04-q020",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "JavaScript에서 ‘includes’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "저장된 JSON 문자열을 값으로 복원한다"
+        },
+        {
+          "id": "b",
+          "text": "이벤트를 받을 함수를 등록한다"
+        },
+        {
+          "id": "c",
+          "text": "문자열이 특정 부분 문자열을 포함하는지 검사한다"
+        },
+        {
+          "id": "d",
+          "text": "모든 입력이 이행되면 입력 순서대로 값을 모은다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다."
+    },
+    {
+      "id": "javascript-s04-q021",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 4 → 12, 7 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q022",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 11일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 11 → 12, 14 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q023",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 18 → 18, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q024",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 10 → 14, 13 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q025",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "36"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "39"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q026",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 9 → 12, 12 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q027",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "82"
+        },
+        {
+          "id": "b",
+          "text": "79"
+        },
+        {
+          "id": "c",
+          "text": "85"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 16 → 80, 19 → 95 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q028",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 8 → 16, 11 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q029",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 15 → 22, 18 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q030",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q031",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "결과가 51일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 17 → 51, 20 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q032",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 9 → 10, 12 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q033",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 16 → 16, 19 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q034",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 8 → 12, 11 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q035",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "결과가 30일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q036",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 7 → 10, 10 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q037",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "결과가 70일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 14 → 70, 17 → 85 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q038",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "결과가 14일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 6 → 14, 9 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q039",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 13 → 20, 16 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q040",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "결과가 7일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 5 → 7, 8 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q041",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 48"
+        },
+        {
+          "id": "b",
+          "text": "16 → 50"
+        },
+        {
+          "id": "c",
+          "text": "17 → 55"
+        },
+        {
+          "id": "d",
+          "text": "18 → 54"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 15 → 45, 18 → 54 (입력 n → 결과). 올바른 대응은 18 → 54, 16 → 48, 15 → 45, 17 → 51이다."
+    },
+    {
+      "id": "javascript-s04-q042",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 12"
+        },
+        {
+          "id": "b",
+          "text": "9 → 10"
+        },
+        {
+          "id": "c",
+          "text": "10 → 13"
+        },
+        {
+          "id": "d",
+          "text": "8 → 12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 7 → 8, 10 → 11 (입력 n → 결과). 올바른 대응은 9 → 10, 10 → 11, 8 → 9, 7 → 8이다."
+    },
+    {
+      "id": "javascript-s04-q043",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 21"
+        },
+        {
+          "id": "b",
+          "text": "16 → 16"
+        },
+        {
+          "id": "c",
+          "text": "14 → 16"
+        },
+        {
+          "id": "d",
+          "text": "15 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 14 → 14, 17 → 17 (입력 n → 결과). 올바른 대응은 16 → 16, 14 → 14, 15 → 15, 17 → 17이다."
+    },
+    {
+      "id": "javascript-s04-q044",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 10"
+        },
+        {
+          "id": "b",
+          "text": "7 → 13"
+        },
+        {
+          "id": "c",
+          "text": "9 → 17"
+        },
+        {
+          "id": "d",
+          "text": "8 → 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 6 → 10, 9 → 13 (입력 n → 결과). 올바른 대응은 6 → 10, 7 → 11, 8 → 12, 9 → 13이다."
+    },
+    {
+      "id": "javascript-s04-q045",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 33"
+        },
+        {
+          "id": "b",
+          "text": "14 → 30"
+        },
+        {
+          "id": "c",
+          "text": "13 → 30"
+        },
+        {
+          "id": "d",
+          "text": "16 → 32"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 13 → 26, 16 → 32 (입력 n → 결과). 올바른 대응은 16 → 32, 14 → 28, 15 → 30, 13 → 26이다."
+    },
+    {
+      "id": "javascript-s04-q046",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 13"
+        },
+        {
+          "id": "b",
+          "text": "6 → 12"
+        },
+        {
+          "id": "c",
+          "text": "5 → 12"
+        },
+        {
+          "id": "d",
+          "text": "7 → 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 5 → 8, 8 → 11 (입력 n → 결과). 올바른 대응은 7 → 10, 8 → 11, 6 → 9, 5 → 8이다."
+    },
+    {
+      "id": "javascript-s04-q047",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 75"
+        },
+        {
+          "id": "b",
+          "text": "14 → 73"
+        },
+        {
+          "id": "c",
+          "text": "12 → 64"
+        },
+        {
+          "id": "d",
+          "text": "13 → 67"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 12 → 60, 15 → 75 (입력 n → 결과). 올바른 대응은 15 → 75, 13 → 65, 14 → 70, 12 → 60이다."
+    },
+    {
+      "id": "javascript-s04-q048",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 19"
+        },
+        {
+          "id": "b",
+          "text": "6 → 16"
+        },
+        {
+          "id": "c",
+          "text": "5 → 13"
+        },
+        {
+          "id": "d",
+          "text": "4 → 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 4 → 12, 7 → 15 (입력 n → 결과). 올바른 대응은 5 → 13, 6 → 14, 4 → 12, 7 → 15이다."
+    },
+    {
+      "id": "javascript-s04-q049",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 23"
+        },
+        {
+          "id": "b",
+          "text": "14 → 21"
+        },
+        {
+          "id": "c",
+          "text": "11 → 20"
+        },
+        {
+          "id": "d",
+          "text": "12 → 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 11 → 18, 14 → 21 (입력 n → 결과). 올바른 대응은 14 → 21, 11 → 18, 13 → 20, 12 → 19이다."
+    },
+    {
+      "id": "javascript-s04-q050",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 23"
+        },
+        {
+          "id": "b",
+          "text": "20 → 25"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "21 → 27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 18 → 20, 21 → 23 (입력 n → 결과). 올바른 대응은 18 → 20, 19 → 21, 20 → 22, 21 → 23이다."
+    },
+    {
+      "id": "javascript-s04-q051",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 43"
+        },
+        {
+          "id": "b",
+          "text": "16 → 48"
+        },
+        {
+          "id": "c",
+          "text": "13 → 39"
+        },
+        {
+          "id": "d",
+          "text": "15 → 45"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 13 → 39, 16 → 48 (입력 n → 결과). 올바른 대응은 14 → 42, 16 → 48, 15 → 45, 13 → 39이다."
+    },
+    {
+      "id": "javascript-s04-q052",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 8"
+        },
+        {
+          "id": "b",
+          "text": "6 → 7"
+        },
+        {
+          "id": "c",
+          "text": "5 → 6"
+        },
+        {
+          "id": "d",
+          "text": "8 → 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 5 → 6, 8 → 9 (입력 n → 결과). 올바른 대응은 8 → 9, 6 → 7, 7 → 8, 5 → 6이다."
+    },
+    {
+      "id": "javascript-s04-q053",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 12"
+        },
+        {
+          "id": "b",
+          "text": "13 → 14"
+        },
+        {
+          "id": "c",
+          "text": "15 → 15"
+        },
+        {
+          "id": "d",
+          "text": "14 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 12 → 12, 15 → 15 (입력 n → 결과). 올바른 대응은 13 → 13, 15 → 15, 14 → 14, 12 → 12이다."
+    },
+    {
+      "id": "javascript-s04-q054",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 8"
+        },
+        {
+          "id": "b",
+          "text": "7 → 11"
+        },
+        {
+          "id": "c",
+          "text": "6 → 11"
+        },
+        {
+          "id": "d",
+          "text": "5 → 9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 4 → 8, 7 → 11 (입력 n → 결과). 올바른 대응은 6 → 10, 4 → 8, 5 → 9, 7 → 11이다."
+    },
+    {
+      "id": "javascript-s04-q055",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 24"
+        },
+        {
+          "id": "b",
+          "text": "13 → 26"
+        },
+        {
+          "id": "c",
+          "text": "11 → 22"
+        },
+        {
+          "id": "d",
+          "text": "14 → 29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 14 → 28, 13 → 26, 12 → 24, 11 → 22이다."
+    },
+    {
+      "id": "javascript-s04-q056",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 22"
+        },
+        {
+          "id": "b",
+          "text": "18 → 21"
+        },
+        {
+          "id": "c",
+          "text": "20 → 24"
+        },
+        {
+          "id": "d",
+          "text": "21 → 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 18 → 21, 21 → 24 (입력 n → 결과). 올바른 대응은 20 → 23, 18 → 21, 19 → 22, 21 → 24이다."
+    },
+    {
+      "id": "javascript-s04-q057",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 61"
+        },
+        {
+          "id": "b",
+          "text": "13 → 65"
+        },
+        {
+          "id": "c",
+          "text": "10 → 50"
+        },
+        {
+          "id": "d",
+          "text": "11 → 55"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 10 → 50, 13 → 65 (입력 n → 결과). 올바른 대응은 12 → 60, 13 → 65, 10 → 50, 11 → 55이다."
+    },
+    {
+      "id": "javascript-s04-q058",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 27"
+        },
+        {
+          "id": "b",
+          "text": "17 → 25"
+        },
+        {
+          "id": "c",
+          "text": "18 → 27"
+        },
+        {
+          "id": "d",
+          "text": "20 → 28"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 17 → 25, 20 → 28 (입력 n → 결과). 올바른 대응은 18 → 26, 19 → 27, 17 → 25, 20 → 28이다."
+    },
+    {
+      "id": "javascript-s04-q059",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 16"
+        },
+        {
+          "id": "b",
+          "text": "10 → 17"
+        },
+        {
+          "id": "c",
+          "text": "11 → 18"
+        },
+        {
+          "id": "d",
+          "text": "12 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 9 → 16, 12 → 19 (입력 n → 결과). 올바른 대응은 12 → 19, 10 → 17, 9 → 16, 11 → 18이다."
+    },
+    {
+      "id": "javascript-s04-q060",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 20"
+        },
+        {
+          "id": "b",
+          "text": "17 → 19"
+        },
+        {
+          "id": "c",
+          "text": "16 → 19"
+        },
+        {
+          "id": "d",
+          "text": "19 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 16 → 18, 19 → 21 (입력 n → 결과). 올바른 대응은 16 → 18, 17 → 19, 19 → 21, 18 → 20이다."
+    },
+    {
+      "id": "javascript-s04-q061",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "34, 42"
+        },
+        {
+          "id": "b",
+          "text": "32, 43"
+        },
+        {
+          "id": "c",
+          "text": "33, 42"
+        },
+        {
+          "id": "d",
+          "text": "33, 41"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 11 → 33, 14 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q062",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 23"
+        },
+        {
+          "id": "b",
+          "text": "20, 22"
+        },
+        {
+          "id": "c",
+          "text": "19, 21"
+        },
+        {
+          "id": "d",
+          "text": "19, 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q063",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "10, 13"
+        },
+        {
+          "id": "c",
+          "text": "9, 14"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 10 → 10, 13 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q064",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21, 24"
+        },
+        {
+          "id": "b",
+          "text": "21, 23"
+        },
+        {
+          "id": "c",
+          "text": "20, 25"
+        },
+        {
+          "id": "d",
+          "text": "22, 24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 17 → 21, 20 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q065",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 24"
+        },
+        {
+          "id": "b",
+          "text": "19, 24"
+        },
+        {
+          "id": "c",
+          "text": "18, 23"
+        },
+        {
+          "id": "d",
+          "text": "17, 25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q066",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 21"
+        },
+        {
+          "id": "b",
+          "text": "19, 22"
+        },
+        {
+          "id": "c",
+          "text": "18, 23"
+        },
+        {
+          "id": "d",
+          "text": "20, 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 16 → 19, 19 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q067",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40, 55"
+        },
+        {
+          "id": "b",
+          "text": "40, 54"
+        },
+        {
+          "id": "c",
+          "text": "41, 55"
+        },
+        {
+          "id": "d",
+          "text": "39, 56"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 8 → 40, 11 → 55 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q068",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23, 26"
+        },
+        {
+          "id": "b",
+          "text": "23, 25"
+        },
+        {
+          "id": "c",
+          "text": "24, 26"
+        },
+        {
+          "id": "d",
+          "text": "22, 27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 15 → 23, 18 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q069",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "13, 18"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "14, 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 7 → 14, 10 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q070",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 18"
+        },
+        {
+          "id": "b",
+          "text": "17, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 19"
+        },
+        {
+          "id": "d",
+          "text": "15, 20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s04-q071",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 9 → 27, 12 → 36 (입력 n → 결과). 36 − 27 = 9."
+    },
+    {
+      "id": "javascript-s04-q072",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 16 → 17, 19 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "javascript-s04-q073",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 8 → 8, 11 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "javascript-s04-q074",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 15 → 19, 18 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "javascript-s04-q075",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 7 → 14, 10 → 20 (입력 n → 결과). 20 − 14 = 6."
+    },
+    {
+      "id": "javascript-s04-q076",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 14 → 17, 17 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "javascript-s04-q077",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 6 → 30, 9 → 45 (입력 n → 결과). 45 − 30 = 15."
+    },
+    {
+      "id": "javascript-s04-q078",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 13 → 21, 16 → 24 (입력 n → 결과). 24 − 21 = 3."
+    },
+    {
+      "id": "javascript-s04-q079",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 5 → 12, 8 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "javascript-s04-q080",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 12 → 14, 15 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "javascript-s04-q081",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 7일 때 결과를 20로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 7 → 21, 10 → 30 (입력 n → 결과). 21 − (20) = 1."
+    },
+    {
+      "id": "javascript-s04-q082",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 14일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 14 → 15, 17 → 18 (입력 n → 결과). 15 − (17) = -2."
+    },
+    {
+      "id": "javascript-s04-q083",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 6일 때 결과를 3로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 6 → 6, 9 → 9 (입력 n → 결과). 6 − (3) = 3."
+    },
+    {
+      "id": "javascript-s04-q084",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 13일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 13 → 17, 16 → 20 (입력 n → 결과). 17 − (21) = -4."
+    },
+    {
+      "id": "javascript-s04-q085",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 5일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 5 → 10, 8 → 16 (입력 n → 결과). 10 − (5) = 5."
+    },
+    {
+      "id": "javascript-s04-q086",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 12일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 12 → 15, 15 → 18 (입력 n → 결과). 15 − (16) = -1."
+    },
+    {
+      "id": "javascript-s04-q087",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 4일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 4 → 20, 7 → 35 (입력 n → 결과). 20 − (18) = 2."
+    },
+    {
+      "id": "javascript-s04-q088",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 11일 때 결과를 22로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 11 → 19, 14 → 22 (입력 n → 결과). 19 − (22) = -3."
+    },
+    {
+      "id": "javascript-s04-q089",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 18일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 18 → 25, 21 → 28 (입력 n → 결과). 25 − (21) = 4."
+    },
+    {
+      "id": "javascript-s04-q090",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 10일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 10 → 12, 13 → 15 (입력 n → 결과). 12 − (17) = -5."
+    },
+    {
+      "id": "javascript-s04-q091",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 5 → 15, 8 → 24 (입력 n → 결과). 15 + 24 = 39."
+    },
+    {
+      "id": "javascript-s04-q092",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 12일 때와 15일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "29"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 12 → 13, 15 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "javascript-s04-q093",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 4 → 4, 7 → 7 (입력 n → 결과). 4 + 7 = 11."
+    },
+    {
+      "id": "javascript-s04-q094",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33"
+        },
+        {
+          "id": "b",
+          "text": "32"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 11 → 15, 14 → 18 (입력 n → 결과). 15 + 18 = 33."
+    },
+    {
+      "id": "javascript-s04-q095",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "79"
+        },
+        {
+          "id": "b",
+          "text": "78"
+        },
+        {
+          "id": "c",
+          "text": "81"
+        },
+        {
+          "id": "d",
+          "text": "77"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 18 → 36, 21 → 42 (입력 n → 결과). 36 + 42 = 78."
+    },
+    {
+      "id": "javascript-s04-q096",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 10 → 13, 13 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "javascript-s04-q097",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "187"
+        },
+        {
+          "id": "b",
+          "text": "186"
+        },
+        {
+          "id": "c",
+          "text": "185"
+        },
+        {
+          "id": "d",
+          "text": "190"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 17 → 85, 20 → 100 (입력 n → 결과). 85 + 100 = 185."
+    },
+    {
+      "id": "javascript-s04-q098",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "38"
+        },
+        {
+          "id": "c",
+          "text": "42"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 9 → 17, 12 → 20 (입력 n → 결과). 17 + 20 = 37."
+    },
+    {
+      "id": "javascript-s04-q099",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "54"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 16 → 23, 19 → 26 (입력 n → 결과). 23 + 26 = 49."
+    },
+    {
+      "id": "javascript-s04-q100",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 8 → 10, 11 → 13 (입력 n → 결과). 10 + 13 = 23."
+    }
+  ]
+}

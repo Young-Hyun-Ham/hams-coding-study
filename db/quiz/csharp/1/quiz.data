@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "csharp",
+  "stage": 1,
+  "questions": [
+    {
+      "id": "csharp-s01-q001",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 값과 줄바꿈을 출력한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "WriteLine"
+        },
+        {
+          "id": "b",
+          "text": "while"
+        },
+        {
+          "id": "c",
+          "text": "조건식"
+        },
+        {
+          "id": "d",
+          "text": "int.Parse"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다."
+    },
+    {
+      "id": "csharp-s01-q002",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 초기식에서 지역 변수의 정적 타입을 추론한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건식"
+        },
+        {
+          "id": "b",
+          "text": "var"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "switch 식"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다."
+    },
+    {
+      "id": "csharp-s01-q003",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 문자열에 식의 결과를 삽입한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "나머지 연산"
+        },
+        {
+          "id": "b",
+          "text": "문자열 보간"
+        },
+        {
+          "id": "c",
+          "text": "switch 식"
+        },
+        {
+          "id": "d",
+          "text": "var"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다."
+    },
+    {
+      "id": "csharp-s01-q004",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 정수 나눗셈의 나머지를 구한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "var"
+        },
+        {
+          "id": "b",
+          "text": "switch 식"
+        },
+        {
+          "id": "c",
+          "text": "Math.Min"
+        },
+        {
+          "id": "d",
+          "text": "나머지 연산"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다."
+    },
+    {
+      "id": "csharp-s01-q005",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 숫자 문자열을 정수로 변환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "문자열 보간"
+        },
+        {
+          "id": "b",
+          "text": "int.Parse"
+        },
+        {
+          "id": "c",
+          "text": "var"
+        },
+        {
+          "id": "d",
+          "text": "for"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다."
+    },
+    {
+      "id": "csharp-s01-q006",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 조건에 따라 둘 중 한 식을 평가한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "문자열 보간"
+        },
+        {
+          "id": "b",
+          "text": "조건식"
+        },
+        {
+          "id": "c",
+          "text": "int.Parse"
+        },
+        {
+          "id": "d",
+          "text": "switch 식"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다."
+    },
+    {
+      "id": "csharp-s01-q007",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 첫 번째 일치 패턴의 값을 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "int.Parse"
+        },
+        {
+          "id": "b",
+          "text": "나머지 연산"
+        },
+        {
+          "id": "c",
+          "text": "switch 식"
+        },
+        {
+          "id": "d",
+          "text": "Math.Min"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다."
+    },
+    {
+      "id": "csharp-s01-q008",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 초기식과 조건식과 증감식을 묶는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "var"
+        },
+        {
+          "id": "b",
+          "text": "while"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "WriteLine"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다."
+    },
+    {
+      "id": "csharp-s01-q009",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 본문 실행 전 조건을 검사한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "나머지 연산"
+        },
+        {
+          "id": "b",
+          "text": "switch 식"
+        },
+        {
+          "id": "c",
+          "text": "while"
+        },
+        {
+          "id": "d",
+          "text": "int.Parse"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "while — 본문 실행 전 조건을 검사한다."
+    },
+    {
+      "id": "csharp-s01-q010",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "다음 설명에 맞는 C# 개념은? 두 값 중 작은 값을 구한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "나머지 연산"
+        },
+        {
+          "id": "b",
+          "text": "Math.Min"
+        },
+        {
+          "id": "c",
+          "text": "for"
+        },
+        {
+          "id": "d",
+          "text": "var"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다."
+    },
+    {
+      "id": "csharp-s01-q011",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "C#에서 ‘WriteLine’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "정수 나눗셈의 나머지를 구한다"
+        },
+        {
+          "id": "b",
+          "text": "숫자 문자열을 정수로 변환한다"
+        },
+        {
+          "id": "c",
+          "text": "값과 줄바꿈을 출력한다"
+        },
+        {
+          "id": "d",
+          "text": "두 값 중 작은 값을 구한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다."
+    },
+    {
+      "id": "csharp-s01-q012",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "C#에서 ‘var’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "정수 나눗셈의 나머지를 구한다"
+        },
+        {
+          "id": "b",
+          "text": "본문 실행 전 조건을 검사한다"
+        },
+        {
+          "id": "c",
+          "text": "초기식에서 지역 변수의 정적 타입을 추론한다"
+        },
+        {
+          "id": "d",
+          "text": "값과 줄바꿈을 출력한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다."
+    },
+    {
+      "id": "csharp-s01-q013",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "C#에서 ‘문자열 보간’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "초기식과 조건식과 증감식을 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "문자열에 식의 결과를 삽입한다"
+        },
+        {
+          "id": "c",
+          "text": "초기식에서 지역 변수의 정적 타입을 추론한다"
+        },
+        {
+          "id": "d",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다."
+    },
+    {
+      "id": "csharp-s01-q014",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "C#에서 ‘나머지 연산’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        },
+        {
+          "id": "b",
+          "text": "문자열에 식의 결과를 삽입한다"
+        },
+        {
+          "id": "c",
+          "text": "정수 나눗셈의 나머지를 구한다"
+        },
+        {
+          "id": "d",
+          "text": "두 값 중 작은 값을 구한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다."
+    },
+    {
+      "id": "csharp-s01-q015",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "C#에서 ‘int.Parse’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건에 따라 둘 중 한 식을 평가한다"
+        },
+        {
+          "id": "b",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "값과 줄바꿈을 출력한다"
+        },
+        {
+          "id": "d",
+          "text": "숫자 문자열을 정수로 변환한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다."
+    },
+    {
+      "id": "csharp-s01-q016",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "C#에서 ‘조건식’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건에 따라 둘 중 한 식을 평가한다"
+        },
+        {
+          "id": "b",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "정수 나눗셈의 나머지를 구한다"
+        },
+        {
+          "id": "d",
+          "text": "초기식과 조건식과 증감식을 묶는다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다."
+    },
+    {
+      "id": "csharp-s01-q017",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "C#에서 ‘switch 식’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "초기식과 조건식과 증감식을 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "값과 줄바꿈을 출력한다"
+        },
+        {
+          "id": "c",
+          "text": "문자열에 식의 결과를 삽입한다"
+        },
+        {
+          "id": "d",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다."
+    },
+    {
+      "id": "csharp-s01-q018",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "C#에서 ‘for’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "정수 나눗셈의 나머지를 구한다"
+        },
+        {
+          "id": "b",
+          "text": "문자열에 식의 결과를 삽입한다"
+        },
+        {
+          "id": "c",
+          "text": "초기식과 조건식과 증감식을 묶는다"
+        },
+        {
+          "id": "d",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다."
+    },
+    {
+      "id": "csharp-s01-q019",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "C#에서 ‘while’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "본문 실행 전 조건을 검사한다"
+        },
+        {
+          "id": "b",
+          "text": "값과 줄바꿈을 출력한다"
+        },
+        {
+          "id": "c",
+          "text": "두 값 중 작은 값을 구한다"
+        },
+        {
+          "id": "d",
+          "text": "초기식에서 지역 변수의 정적 타입을 추론한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "while — 본문 실행 전 조건을 검사한다."
+    },
+    {
+      "id": "csharp-s01-q020",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "C#에서 ‘Math.Min’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "값과 줄바꿈을 출력한다"
+        },
+        {
+          "id": "b",
+          "text": "첫 번째 일치 패턴의 값을 반환한다"
+        },
+        {
+          "id": "c",
+          "text": "본문 실행 전 조건을 검사한다"
+        },
+        {
+          "id": "d",
+          "text": "두 값 중 작은 값을 구한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다."
+    },
+    {
+      "id": "csharp-s01-q021",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q022",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q023",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "155"
+        },
+        {
+          "id": "b",
+          "text": "158"
+        },
+        {
+          "id": "c",
+          "text": "156"
+        },
+        {
+          "id": "d",
+          "text": "153"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 15 → 153, 18 → 183 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q024",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 7 → 1, 10 → 1 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q025",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 14 → 18, 17 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q026",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 6 → 8, 9 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q027",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q028",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 5 → 10, 8 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q029",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 12일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 12 → 0, 15 → 3 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q030",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 4 → 4, 7 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q031",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q032",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q033",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "결과가 133일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 13 → 133, 16 → 163 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q034",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "결과가 2일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 5 → 2, 8 → 2 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q035",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 12 → 16, 15 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q036",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "결과가 8일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 4 → 8, 7 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q037",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "결과가 11일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 11 → 11, 14 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q038",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "결과가 153일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 18 → 153, 21 → 210 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q039",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "결과가 2일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 10 → 2, 13 → 1 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q040",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 17 → 12, 20 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q041",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 16"
+        },
+        {
+          "id": "b",
+          "text": "15 → 19"
+        },
+        {
+          "id": "c",
+          "text": "13 → 18"
+        },
+        {
+          "id": "d",
+          "text": "12 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 14 → 16, 15 → 17, 13 → 15, 12 → 14이다."
+    },
+    {
+      "id": "csharp-s01-q042",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 12"
+        },
+        {
+          "id": "b",
+          "text": "7 → 14"
+        },
+        {
+          "id": "c",
+          "text": "5 → 12"
+        },
+        {
+          "id": "d",
+          "text": "6 → 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 7 → 14, 5 → 10, 6 → 12, 4 → 8이다."
+    },
+    {
+      "id": "csharp-s01-q043",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 133"
+        },
+        {
+          "id": "b",
+          "text": "12 → 125"
+        },
+        {
+          "id": "c",
+          "text": "11 → 116"
+        },
+        {
+          "id": "d",
+          "text": "14 → 147"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 11 → 113, 14 → 143 (입력 n → 결과). 올바른 대응은 13 → 133, 12 → 123, 11 → 113, 14 → 143이다."
+    },
+    {
+      "id": "csharp-s01-q044",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 3"
+        },
+        {
+          "id": "b",
+          "text": "18 → 2"
+        },
+        {
+          "id": "c",
+          "text": "19 → 1"
+        },
+        {
+          "id": "d",
+          "text": "20 → 6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 18 → 0, 21 → 0 (입력 n → 결과). 올바른 대응은 19 → 1, 18 → 0, 21 → 0, 20 → 2이다."
+    },
+    {
+      "id": "csharp-s01-q045",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 16"
+        },
+        {
+          "id": "b",
+          "text": "13 → 21"
+        },
+        {
+          "id": "c",
+          "text": "11 → 15"
+        },
+        {
+          "id": "d",
+          "text": "12 → 19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 10 → 14, 13 → 17 (입력 n → 결과). 올바른 대응은 11 → 15, 10 → 14, 12 → 16, 13 → 17이다."
+    },
+    {
+      "id": "csharp-s01-q046",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 21"
+        },
+        {
+          "id": "b",
+          "text": "20 → 20"
+        },
+        {
+          "id": "c",
+          "text": "19 → 21"
+        },
+        {
+          "id": "d",
+          "text": "17 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 20 → 20, 19 → 19, 18 → 18, 17 → 17이다."
+    },
+    {
+      "id": "csharp-s01-q047",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 14"
+        },
+        {
+          "id": "b",
+          "text": "10 → 10"
+        },
+        {
+          "id": "c",
+          "text": "12 → 14"
+        },
+        {
+          "id": "d",
+          "text": "11 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 9 → 10, 12 → 12 (입력 n → 결과). 올바른 대응은 10 → 10, 12 → 12, 11 → 11, 9 → 10이다."
+    },
+    {
+      "id": "csharp-s01-q048",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 139"
+        },
+        {
+          "id": "b",
+          "text": "19 → 173"
+        },
+        {
+          "id": "c",
+          "text": "16 → 120"
+        },
+        {
+          "id": "d",
+          "text": "18 → 157"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 16 → 120, 19 → 171 (입력 n → 결과). 올바른 대응은 16 → 120, 19 → 171, 17 → 136, 18 → 153이다."
+    },
+    {
+      "id": "csharp-s01-q049",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 7"
+        },
+        {
+          "id": "b",
+          "text": "9 → 1"
+        },
+        {
+          "id": "c",
+          "text": "8 → 2"
+        },
+        {
+          "id": "d",
+          "text": "10 → 5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 8 → 0, 11 → 3 (입력 n → 결과). 올바른 대응은 9 → 1, 8 → 0, 10 → 2, 11 → 3이다."
+    },
+    {
+      "id": "csharp-s01-q050",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 14"
+        },
+        {
+          "id": "b",
+          "text": "18 → 12"
+        },
+        {
+          "id": "c",
+          "text": "16 → 16"
+        },
+        {
+          "id": "d",
+          "text": "17 → 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 15 → 12, 18 → 12 (입력 n → 결과). 올바른 대응은 18 → 12, 15 → 12, 17 → 12, 16 → 12이다."
+    },
+    {
+      "id": "csharp-s01-q051",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 13"
+        },
+        {
+          "id": "b",
+          "text": "12 → 14"
+        },
+        {
+          "id": "c",
+          "text": "11 → 13"
+        },
+        {
+          "id": "d",
+          "text": "13 → 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 10 → 12, 13 → 15 (입력 n → 결과). 올바른 대응은 10 → 12, 13 → 15, 12 → 14, 11 → 13이다."
+    },
+    {
+      "id": "csharp-s01-q052",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 34"
+        },
+        {
+          "id": "b",
+          "text": "20 → 41"
+        },
+        {
+          "id": "c",
+          "text": "19 → 38"
+        },
+        {
+          "id": "d",
+          "text": "18 → 36"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 17 → 34, 20 → 40 (입력 n → 결과). 올바른 대응은 20 → 40, 17 → 34, 18 → 36, 19 → 38이다."
+    },
+    {
+      "id": "csharp-s01-q053",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 114"
+        },
+        {
+          "id": "b",
+          "text": "10 → 103"
+        },
+        {
+          "id": "c",
+          "text": "9 → 93"
+        },
+        {
+          "id": "d",
+          "text": "12 → 123"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 9 → 93, 12 → 123 (입력 n → 결과). 올바른 대응은 11 → 113, 9 → 93, 10 → 103, 12 → 123이다."
+    },
+    {
+      "id": "csharp-s01-q054",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 1"
+        },
+        {
+          "id": "b",
+          "text": "17 → 2"
+        },
+        {
+          "id": "c",
+          "text": "19 → 1"
+        },
+        {
+          "id": "d",
+          "text": "18 → 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 16 → 1, 19 → 1 (입력 n → 결과). 올바른 대응은 18 → 0, 19 → 1, 16 → 1, 17 → 2이다."
+    },
+    {
+      "id": "csharp-s01-q055",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 16"
+        },
+        {
+          "id": "b",
+          "text": "10 → 14"
+        },
+        {
+          "id": "c",
+          "text": "9 → 13"
+        },
+        {
+          "id": "d",
+          "text": "8 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 8 → 12, 11 → 15 (입력 n → 결과). 올바른 대응은 11 → 15, 8 → 12, 9 → 13, 10 → 14이다."
+    },
+    {
+      "id": "csharp-s01-q056",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 15"
+        },
+        {
+          "id": "b",
+          "text": "17 → 17"
+        },
+        {
+          "id": "c",
+          "text": "16 → 16"
+        },
+        {
+          "id": "d",
+          "text": "18 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 18 → 18, 17 → 17, 15 → 15, 16 → 16이다."
+    },
+    {
+      "id": "csharp-s01-q057",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 8"
+        },
+        {
+          "id": "b",
+          "text": "8 → 9"
+        },
+        {
+          "id": "c",
+          "text": "9 → 11"
+        },
+        {
+          "id": "d",
+          "text": "10 → 10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 7 → 8, 10 → 10 (입력 n → 결과). 올바른 대응은 9 → 10, 8 → 9, 10 → 10, 7 → 8이다."
+    },
+    {
+      "id": "csharp-s01-q058",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 91"
+        },
+        {
+          "id": "b",
+          "text": "17 → 137"
+        },
+        {
+          "id": "c",
+          "text": "15 → 105"
+        },
+        {
+          "id": "d",
+          "text": "16 → 120"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 14 → 91, 17 → 136 (입력 n → 결과). 올바른 대응은 17 → 136, 15 → 105, 16 → 120, 14 → 91이다."
+    },
+    {
+      "id": "csharp-s01-q059",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 1"
+        },
+        {
+          "id": "b",
+          "text": "7 → 3"
+        },
+        {
+          "id": "c",
+          "text": "6 → 2"
+        },
+        {
+          "id": "d",
+          "text": "9 → 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 6 → 2, 9 → 1 (입력 n → 결과). 올바른 대응은 8 → 0, 9 → 1, 6 → 2, 7 → 3이다."
+    },
+    {
+      "id": "csharp-s01-q060",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 12"
+        },
+        {
+          "id": "b",
+          "text": "15 → 12"
+        },
+        {
+          "id": "c",
+          "text": "16 → 13"
+        },
+        {
+          "id": "d",
+          "text": "13 → 12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 13 → 12, 16 → 12 (입력 n → 결과). 올바른 대응은 16 → 12, 15 → 12, 14 → 12, 13 → 12이다."
+    },
+    {
+      "id": "csharp-s01-q061",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 14"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "11, 13"
+        },
+        {
+          "id": "d",
+          "text": "10, 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 8 → 10, 11 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q062",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30, 35"
+        },
+        {
+          "id": "b",
+          "text": "29, 37"
+        },
+        {
+          "id": "c",
+          "text": "31, 36"
+        },
+        {
+          "id": "d",
+          "text": "30, 36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q063",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "74, 103"
+        },
+        {
+          "id": "b",
+          "text": "72, 104"
+        },
+        {
+          "id": "c",
+          "text": "73, 102"
+        },
+        {
+          "id": "d",
+          "text": "73, 103"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 7 → 73, 10 → 103 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q064",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3, 2"
+        },
+        {
+          "id": "b",
+          "text": "2, 2"
+        },
+        {
+          "id": "c",
+          "text": "2, 1"
+        },
+        {
+          "id": "d",
+          "text": "1, 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 14 → 2, 17 → 2 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q065",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "10, 13"
+        },
+        {
+          "id": "c",
+          "text": "9, 14"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q066",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "13, 15"
+        },
+        {
+          "id": "d",
+          "text": "12, 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q067",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 9"
+        },
+        {
+          "id": "b",
+          "text": "5, 10"
+        },
+        {
+          "id": "c",
+          "text": "6, 8"
+        },
+        {
+          "id": "d",
+          "text": "6, 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 5 → 6, 8 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q068",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "65, 106"
+        },
+        {
+          "id": "b",
+          "text": "67, 105"
+        },
+        {
+          "id": "c",
+          "text": "66, 104"
+        },
+        {
+          "id": "d",
+          "text": "66, 105"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 12 → 66, 15 → 105 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q069",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n에 4, 7을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1, 3"
+        },
+        {
+          "id": "b",
+          "text": "-1, 4"
+        },
+        {
+          "id": "c",
+          "text": "0, 2"
+        },
+        {
+          "id": "d",
+          "text": "0, 3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 4 → 0, 7 → 3 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q070",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 13"
+        },
+        {
+          "id": "b",
+          "text": "11, 11"
+        },
+        {
+          "id": "c",
+          "text": "12, 12"
+        },
+        {
+          "id": "d",
+          "text": "11, 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 11 → 11, 14 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s01-q071",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 6 → 8, 9 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "csharp-s01-q072",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "csharp-s01-q073",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "29"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 5 → 53, 8 → 83 (입력 n → 결과). 83 − 53 = 30."
+    },
+    {
+      "id": "csharp-s01-q074",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 12 → 0, 15 → 0 (입력 n → 결과). 0 − 0 = 0."
+    },
+    {
+      "id": "csharp-s01-q075",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 4 → 8, 7 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "csharp-s01-q076",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 11 → 11, 14 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "csharp-s01-q077",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 18 → 18, 21 → 21 (입력 n → 결과). 21 − 18 = 3."
+    },
+    {
+      "id": "csharp-s01-q078",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "38"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 10 → 45, 13 → 78 (입력 n → 결과). 78 − 45 = 33."
+    },
+    {
+      "id": "csharp-s01-q079",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 17 → 1, 20 → 0 (입력 n → 결과). 0 − 1 = -1."
+    },
+    {
+      "id": "csharp-s01-q080",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 9 → 9, 12 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "csharp-s01-q081",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 4일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 4 → 6, 7 → 9 (입력 n → 결과). 6 − (5) = 1."
+    },
+    {
+      "id": "csharp-s01-q082",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 11일 때 결과를 24로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 11 → 22, 14 → 28 (입력 n → 결과). 22 − (24) = -2."
+    },
+    {
+      "id": "csharp-s01-q083",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 18일 때 결과를 180로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 18 → 183, 21 → 213 (입력 n → 결과). 183 − (180) = 3."
+    },
+    {
+      "id": "csharp-s01-q084",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 10일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 10 → 1, 13 → 1 (입력 n → 결과). 1 − (5) = -4."
+    },
+    {
+      "id": "csharp-s01-q085",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 17일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 17 → 21, 20 → 24 (입력 n → 결과). 21 − (16) = 5."
+    },
+    {
+      "id": "csharp-s01-q086",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 9일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 9 → 9, 12 → 12 (입력 n → 결과). 9 − (10) = -1."
+    },
+    {
+      "id": "csharp-s01-q087",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 16일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 16 → 16, 19 → 19 (입력 n → 결과). 16 − (14) = 2."
+    },
+    {
+      "id": "csharp-s01-q088",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 8일 때 결과를 31로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 8 → 28, 11 → 55 (입력 n → 결과). 28 − (31) = -3."
+    },
+    {
+      "id": "csharp-s01-q089",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 15일 때 결과를 -1로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 15 → 3, 18 → 2 (입력 n → 결과). 3 − (-1) = 4."
+    },
+    {
+      "id": "csharp-s01-q090",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 7일 때 결과를 12로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 7 → 7, 10 → 10 (입력 n → 결과). 7 − (12) = -5."
+    },
+    {
+      "id": "csharp-s01-q091",
+      "lessonDays": [
+        1
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 17 → 19, 20 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "csharp-s01-q092",
+      "lessonDays": [
+        2
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "42"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "csharp-s01-q093",
+      "lessonDays": [
+        3
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "359"
+        },
+        {
+          "id": "b",
+          "text": "355"
+        },
+        {
+          "id": "c",
+          "text": "357"
+        },
+        {
+          "id": "d",
+          "text": "356"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 16 → 163, 19 → 193 (입력 n → 결과). 163 + 193 = 356."
+    },
+    {
+      "id": "csharp-s01-q094",
+      "lessonDays": [
+        4
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 8 → 2, 11 → 2 (입력 n → 결과). 2 + 2 = 4."
+    },
+    {
+      "id": "csharp-s01-q095",
+      "lessonDays": [
+        5
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "41"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 15 → 19, 18 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "csharp-s01-q096",
+      "lessonDays": [
+        6
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 7 → 8, 10 → 10 (입력 n → 결과). 8 + 10 = 18."
+    },
+    {
+      "id": "csharp-s01-q097",
+      "lessonDays": [
+        7
+      ],
+      "prompt": "n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "31"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 14 → 14, 17 → 17 (입력 n → 결과). 14 + 17 = 31."
+    },
+    {
+      "id": "csharp-s01-q098",
+      "lessonDays": [
+        8
+      ],
+      "prompt": "n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "51"
+        },
+        {
+          "id": "b",
+          "text": "52"
+        },
+        {
+          "id": "c",
+          "text": "53"
+        },
+        {
+          "id": "d",
+          "text": "54"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 6 → 15, 9 → 36 (입력 n → 결과). 15 + 36 = 51."
+    },
+    {
+      "id": "csharp-s01-q099",
+      "lessonDays": [
+        9
+      ],
+      "prompt": "n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 13 → 1, 16 → 0 (입력 n → 결과). 1 + 0 = 1."
+    },
+    {
+      "id": "csharp-s01-q100",
+      "lessonDays": [
+        10
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 5 → 5, 8 → 8 (입력 n → 결과). 5 + 8 = 13."
+    }
+  ]
+}

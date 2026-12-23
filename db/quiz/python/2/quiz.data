@@ -1,0 +1,5607 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python",
+  "stage": 2,
+  "questions": [
+    {
+      "id": "python-s02-q001",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[4, 5]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [2, 3]이다.",
+      "code": "n = 1\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q002",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "b",
+          "text": "-1 []"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 2\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q003",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (3, 4, 3, 4)"
+        },
+        {
+          "id": "b",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "c",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "d",
+          "text": "1 (2, 3, 2, 3)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (3, 4, 3, 4)이다.",
+      "code": "n = 3\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q004",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 2"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "3 6"
+        },
+        {
+          "id": "d",
+          "text": "1 4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 3 6이다.",
+      "code": "n = 4\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q005",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2, 3]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2]이다.",
+      "code": "n = 0\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q006",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "c",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "d",
+          "text": "[[3, 0], [4]]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[1, 0], [2]]이다.",
+      "code": "n = 1\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q007",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9, 25]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1]이다.",
+      "code": "n = 2\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q008",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 -1"
+        },
+        {
+          "id": "b",
+          "text": "3 1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "2 1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 3 1이다.",
+      "code": "n = 3\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q009",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{4: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {4: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 4\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q010",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 10"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 2 8이다.",
+      "code": "n = 0\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q011",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[4, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [3, 4]이다.",
+      "code": "n = 2\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q012",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "d",
+          "text": "-1 []"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 3\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q013",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (4, 5, 4, 5)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (4, 5, 4, 5)이다.",
+      "code": "n = 4\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q014",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "4 7"
+        },
+        {
+          "id": "d",
+          "text": "-1 2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 4 7이다.",
+      "code": "n = 5\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q015",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[0, 2, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2]이다.",
+      "code": "n = 1\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q016",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[3, 0], [4]]"
+        },
+        {
+          "id": "d",
+          "text": "[[1, 0], [2]]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[2, 0], [3]]이다.",
+      "code": "n = 2\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q017",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1]이다.",
+      "code": "n = 3\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q018",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 1"
+        },
+        {
+          "id": "b",
+          "text": "4 1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 4 1이다.",
+      "code": "n = 4\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q019",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{5: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {5: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 5\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q020",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 8"
+        },
+        {
+          "id": "b",
+          "text": "3 9"
+        },
+        {
+          "id": "c",
+          "text": "3 10"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 2 8이다.",
+      "code": "n = 1\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q021",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[4, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 3]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [4, 5]이다.",
+      "code": "n = 3\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q022",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 []"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 4\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q023",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (5, 6, 5, 6)"
+        },
+        {
+          "id": "c",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "d",
+          "text": "1 (2, 3, 2, 3)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (5, 6, 5, 6)이다.",
+      "code": "n = 5\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q024",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 8"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "1 4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 5 8이다.",
+      "code": "n = 6\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q025",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [2]이다.",
+      "code": "n = 2\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q026",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[3, 0], [4]]"
+        },
+        {
+          "id": "b",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "c",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "d",
+          "text": "[[0, 0], [1]]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[3, 0], [4]]이다.",
+      "code": "n = 3\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q027",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9, 25]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9]이다.",
+      "code": "n = 4\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q028",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 -1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "5 1"
+        },
+        {
+          "id": "d",
+          "text": "2 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 5 1이다.",
+      "code": "n = 5\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q029",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{6: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {6: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 6\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q030",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 9"
+        },
+        {
+          "id": "c",
+          "text": "3 8"
+        },
+        {
+          "id": "d",
+          "text": "3 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 2 8이다.",
+      "code": "n = 2\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q031",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[5, 6]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [5, 6]이다.",
+      "code": "n = 4\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q032",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "c",
+          "text": "-1 []"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 5\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q033",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (6, 7, 6, 7)"
+        },
+        {
+          "id": "d",
+          "text": "1 (0, 1, 0, 1)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (6, 7, 6, 7)이다.",
+      "code": "n = 6\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q034",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "6 9"
+        },
+        {
+          "id": "c",
+          "text": "1 4"
+        },
+        {
+          "id": "d",
+          "text": "-1 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 6 9이다.",
+      "code": "n = 7\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q035",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 2, 3]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2, 3]이다.",
+      "code": "n = 3\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q036",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "b",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "c",
+          "text": "[[4, 0], [5]]"
+        },
+        {
+          "id": "d",
+          "text": "[[0, 0], [1]]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[4, 0], [5]]이다.",
+      "code": "n = 4\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q037",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9, 25]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9]이다.",
+      "code": "n = 5\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q038",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 6 1이다.",
+      "code": "n = 6\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q039",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{7: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {7: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 7\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q040",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 2 8이다.",
+      "code": "n = 3\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q041",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[6, 7]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [6, 7]이다.",
+      "code": "n = 5\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q042",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "-1 []"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 6\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q043",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (7, 8, 7, 8)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (7, 8, 7, 8)이다.",
+      "code": "n = 7\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q044",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 2"
+        },
+        {
+          "id": "b",
+          "text": "7 10"
+        },
+        {
+          "id": "c",
+          "text": "1 4"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 7 10이다.",
+      "code": "n = 8\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q045",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2, 4]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2, 4]이다.",
+      "code": "n = 4\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q046",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[5, 0], [6]]"
+        },
+        {
+          "id": "b",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[2, 0], [3]]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[5, 0], [6]]이다.",
+      "code": "n = 5\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q047",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9, 25]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25]이다.",
+      "code": "n = 6\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q048",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 -1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "7 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 7 1이다.",
+      "code": "n = 7\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q049",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{8: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {8: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 8\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q050",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 2 8이다.",
+      "code": "n = 4\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q051",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[7, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 3]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [7, 8]이다.",
+      "code": "n = 6\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q052",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "-1 []"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 7\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q053",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (8, 9, 8, 9)"
+        },
+        {
+          "id": "d",
+          "text": "1 (0, 1, 0, 1)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (8, 9, 8, 9)이다.",
+      "code": "n = 8\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q054",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 3"
+        },
+        {
+          "id": "b",
+          "text": "1 4"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "8 11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 8 11이다.",
+      "code": "n = 9\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q055",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 5]"
+        },
+        {
+          "id": "b",
+          "text": "[2]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [2, 5]이다.",
+      "code": "n = 5\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q056",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[6, 0], [7]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[1, 0], [2]]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[6, 0], [7]]이다.",
+      "code": "n = 6\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q057",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25]이다.",
+      "code": "n = 7\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q058",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 1"
+        },
+        {
+          "id": "b",
+          "text": "2 1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 8 1이다.",
+      "code": "n = 8\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q059",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{9: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {9: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 9\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q060",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 8"
+        },
+        {
+          "id": "b",
+          "text": "2 8"
+        },
+        {
+          "id": "c",
+          "text": "3 10"
+        },
+        {
+          "id": "d",
+          "text": "3 9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 8이다.",
+      "code": "n = 5\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q061",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[8, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 3]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [8, 9]이다.",
+      "code": "n = 7\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q062",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "d",
+          "text": "-1 []"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 8\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q063",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (9, 10, 9, 10)"
+        },
+        {
+          "id": "c",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "d",
+          "text": "1 (0, 1, 0, 1)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (9, 10, 9, 10)이다.",
+      "code": "n = 9\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q064",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "9 12"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "-1 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 9 12이다.",
+      "code": "n = 10\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q065",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[0, 2, 6]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2, 6]이다.",
+      "code": "n = 6\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q066",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "c",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "d",
+          "text": "[[7, 0], [8]]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[7, 0], [8]]이다.",
+      "code": "n = 7\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q067",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25, 49]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49]이다.",
+      "code": "n = 8\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q068",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 1"
+        },
+        {
+          "id": "b",
+          "text": "1 -1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "2 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 9 1이다.",
+      "code": "n = 9\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q069",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{10: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {10: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 10\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q070",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 10"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 8이다.",
+      "code": "n = 6\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q071",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[9, 10]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [9, 10]이다.",
+      "code": "n = 8\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q072",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "-1 []"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 9\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q073",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "b",
+          "text": "1 (10, 11, 10, 11)"
+        },
+        {
+          "id": "c",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (10, 11, 10, 11)이다.",
+      "code": "n = 10\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q074",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 13"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "1 4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 10 13이다.",
+      "code": "n = 11\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q075",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2, 7]이다.",
+      "code": "n = 7\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q076",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[8, 0], [9]]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[8, 0], [9]]이다.",
+      "code": "n = 8\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q077",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9, 25, 49]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49]이다.",
+      "code": "n = 9\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q078",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "10 1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 10 1이다.",
+      "code": "n = 10\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q079",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{11: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {11: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 11\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q080",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 9"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 10"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 8이다.",
+      "code": "n = 7\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q081",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[10, 11]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 3]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [10, 11]이다.",
+      "code": "n = 9\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q082",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "-1 []"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 10\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q083",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (11, 12, 11, 12)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (11, 12, 11, 12)이다.",
+      "code": "n = 11\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q084",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 14"
+        },
+        {
+          "id": "b",
+          "text": "1 4"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "-1 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 11 14이다.",
+      "code": "n = 12\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q085",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [2, 8]이다.",
+      "code": "n = 8\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q086",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[9, 0], [10]]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[9, 0], [10]]이다.",
+      "code": "n = 9\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q087",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25, 49, 81]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81]이다.",
+      "code": "n = 10\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q088",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 -1"
+        },
+        {
+          "id": "b",
+          "text": "2 1"
+        },
+        {
+          "id": "c",
+          "text": "11 1"
+        },
+        {
+          "id": "d",
+          "text": "0 -1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 11 1이다.",
+      "code": "n = 11\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q089",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{12: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {12: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 12\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q090",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 8"
+        },
+        {
+          "id": "b",
+          "text": "2 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 8이다.",
+      "code": "n = 8\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q091",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[11, 12]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 4]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [11, 12]이다.",
+      "code": "n = 10\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q092",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "c",
+          "text": "-1 []"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 11\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q093",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "c",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "d",
+          "text": "1 (12, 13, 12, 13)"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (12, 13, 12, 13)이다.",
+      "code": "n = 12\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q094",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "12 15"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 12 15이다.",
+      "code": "n = 13\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q095",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 2, 9]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2, 9]이다.",
+      "code": "n = 9\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q096",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "b",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "c",
+          "text": "[[10, 0], [11]]"
+        },
+        {
+          "id": "d",
+          "text": "[[1, 0], [2]]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[10, 0], [11]]이다.",
+      "code": "n = 10\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q097",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25, 49, 81]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81]이다.",
+      "code": "n = 11\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q098",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 -1"
+        },
+        {
+          "id": "b",
+          "text": "2 1"
+        },
+        {
+          "id": "c",
+          "text": "1 -1"
+        },
+        {
+          "id": "d",
+          "text": "12 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 12 1이다.",
+      "code": "n = 12\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q099",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{13: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {13: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 13\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q100",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 10"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 9이다.",
+      "code": "n = 9\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q101",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[12, 13]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [12, 13]이다.",
+      "code": "n = 11\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q102",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "b",
+          "text": "-1 []"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 12\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q103",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "1 (13, 14, 13, 14)"
+        },
+        {
+          "id": "c",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (13, 14, 13, 14)이다.",
+      "code": "n = 13\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q104",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "-1 2"
+        },
+        {
+          "id": "c",
+          "text": "13 16"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 13 16이다.",
+      "code": "n = 14\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q105",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2, 10]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2, 10]이다.",
+      "code": "n = 10\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q106",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "b",
+          "text": "[[11, 0], [12]]"
+        },
+        {
+          "id": "c",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "d",
+          "text": "[[2, 0], [3]]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[11, 0], [12]]이다.",
+      "code": "n = 11\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q107",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9, 25, 49, 81, 121]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121]이다.",
+      "code": "n = 12\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q108",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 13 1이다.",
+      "code": "n = 13\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q109",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{14: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {14: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 14\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q110",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 10이다.",
+      "code": "n = 10\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q111",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[13, 14]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 4]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [13, 14]이다.",
+      "code": "n = 12\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q112",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "d",
+          "text": "-1 []"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 13\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q113",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "1 (14, 15, 14, 15)"
+        },
+        {
+          "id": "c",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "d",
+          "text": "1 (0, 1, 0, 1)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (14, 15, 14, 15)이다.",
+      "code": "n = 14\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q114",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "-1 2"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "14 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 14 17이다.",
+      "code": "n = 15\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q115",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 11]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [2, 11]이다.",
+      "code": "n = 11\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q116",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "b",
+          "text": "[[12, 0], [13]]"
+        },
+        {
+          "id": "c",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "d",
+          "text": "[[2, 0], [3]]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[12, 0], [13]]이다.",
+      "code": "n = 12\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q117",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9, 25, 49, 81, 121]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121]이다.",
+      "code": "n = 13\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q118",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 -1"
+        },
+        {
+          "id": "b",
+          "text": "1 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "14 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 14 1이다.",
+      "code": "n = 14\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q119",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{15: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {15: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 15\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q120",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 11"
+        },
+        {
+          "id": "c",
+          "text": "3 8"
+        },
+        {
+          "id": "d",
+          "text": "3 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 11이다.",
+      "code": "n = 11\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q121",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[14, 15]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [14, 15]이다.",
+      "code": "n = 13\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q122",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "-1 []"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 14\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q123",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "b",
+          "text": "1 (15, 16, 15, 16)"
+        },
+        {
+          "id": "c",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "d",
+          "text": "1 (2, 3, 2, 3)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (15, 16, 15, 16)이다.",
+      "code": "n = 15\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q124",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 18"
+        },
+        {
+          "id": "b",
+          "text": "-1 2"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "1 4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 15 18이다.",
+      "code": "n = 16\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q125",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2, 12]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2, 12]이다.",
+      "code": "n = 12\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q126",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[13, 0], [14]]"
+        },
+        {
+          "id": "b",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "c",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "d",
+          "text": "[[1, 0], [2]]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[13, 0], [14]]이다.",
+      "code": "n = 13\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q127",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9, 25, 49, 81, 121, 169]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169]이다.",
+      "code": "n = 14\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q128",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 -1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "15 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 15 1이다.",
+      "code": "n = 15\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q129",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{16: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {16: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 16\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q130",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 12"
+        },
+        {
+          "id": "b",
+          "text": "3 9"
+        },
+        {
+          "id": "c",
+          "text": "3 8"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 12이다.",
+      "code": "n = 12\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q131",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "d",
+          "text": "[15, 16]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [15, 16]이다.",
+      "code": "n = 14\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q132",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "-1 []"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 15\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q133",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (16, 17, 16, 17)"
+        },
+        {
+          "id": "b",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "c",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "d",
+          "text": "1 (0, 1, 0, 1)"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (16, 17, 16, 17)이다.",
+      "code": "n = 16\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q134",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 2"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "1 4"
+        },
+        {
+          "id": "d",
+          "text": "16 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 16 19이다.",
+      "code": "n = 17\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q135",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 13]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2, 13]이다.",
+      "code": "n = 13\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q136",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[14, 0], [15]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[2, 0], [3]]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[14, 0], [15]]이다.",
+      "code": "n = 14\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q137",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25, 49, 81, 121, 169]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169]이다.",
+      "code": "n = 15\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q138",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "1 -1"
+        },
+        {
+          "id": "d",
+          "text": "16 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 16 1이다.",
+      "code": "n = 16\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q139",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{17: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {17: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 17\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q140",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 13"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "2 8"
+        },
+        {
+          "id": "d",
+          "text": "3 9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 13이다.",
+      "code": "n = 13\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q141",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "c",
+          "text": "[16, 17]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 4]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [16, 17]이다.",
+      "code": "n = 15\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q142",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 []"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 16\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q143",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "1 (17, 18, 17, 18)"
+        },
+        {
+          "id": "c",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (17, 18, 17, 18)이다.",
+      "code": "n = 17\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q144",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "0 3"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "17 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 17 20이다.",
+      "code": "n = 18\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q145",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 14]"
+        },
+        {
+          "id": "b",
+          "text": "[2]"
+        },
+        {
+          "id": "c",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [2, 14]이다.",
+      "code": "n = 14\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q146",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "c",
+          "text": "[[15, 0], [16]]"
+        },
+        {
+          "id": "d",
+          "text": "[[2, 0], [3]]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[15, 0], [16]]이다.",
+      "code": "n = 15\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q147",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25, 49, 81, 121, 169, 225]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169, 225]이다.",
+      "code": "n = 16\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q148",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 -1"
+        },
+        {
+          "id": "b",
+          "text": "1 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "17 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 17 1이다.",
+      "code": "n = 17\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q149",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{18: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {18: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 18\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q150",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 14"
+        },
+        {
+          "id": "b",
+          "text": "2 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 14이다.",
+      "code": "n = 14\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q151",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[17, 18]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 4]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [17, 18]이다.",
+      "code": "n = 16\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q152",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "b",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "d",
+          "text": "-1 []"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 17\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q153",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "c",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "d",
+          "text": "1 (18, 19, 18, 19)"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (18, 19, 18, 19)이다.",
+      "code": "n = 18\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q154",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "18 21"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 18 21이다.",
+      "code": "n = 19\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q155",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 2, 15]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2, 15]이다.",
+      "code": "n = 15\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q156",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[16, 0], [17]]"
+        },
+        {
+          "id": "b",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[2, 0], [3]]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[16, 0], [17]]이다.",
+      "code": "n = 16\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q157",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9, 25, 49, 81, 121, 169, 225]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169, 225]이다.",
+      "code": "n = 17\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q158",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 1"
+        },
+        {
+          "id": "b",
+          "text": "18 1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 18 1이다.",
+      "code": "n = 18\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q159",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{19: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {19: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 19\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q160",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 9"
+        },
+        {
+          "id": "b",
+          "text": "3 15"
+        },
+        {
+          "id": "c",
+          "text": "3 8"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 15이다.",
+      "code": "n = 15\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q161",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[18, 19]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [18, 19]이다.",
+      "code": "n = 17\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q162",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 []"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 18\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q163",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "c",
+          "text": "1 (19, 20, 19, 20)"
+        },
+        {
+          "id": "d",
+          "text": "1 (2, 3, 2, 3)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (19, 20, 19, 20)이다.",
+      "code": "n = 19\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q164",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "-1 2"
+        },
+        {
+          "id": "c",
+          "text": "19 22"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 19 22이다.",
+      "code": "n = 20\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q165",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2, 16]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 2]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2, 16]이다.",
+      "code": "n = 16\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q166",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[17, 0], [18]]"
+        },
+        {
+          "id": "d",
+          "text": "[[0, 0], [1]]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[17, 0], [18]]이다.",
+      "code": "n = 17\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q167",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9, 25, 49, 81, 121, 169, 225, 289]"
+        },
+        {
+          "id": "b",
+          "text": "[1]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169, 225, 289]이다.",
+      "code": "n = 18\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q168",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 1"
+        },
+        {
+          "id": "b",
+          "text": "1 -1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "19 1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 19 1이다.",
+      "code": "n = 19\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q169",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{20: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {20: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 20\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q170",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 16"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 16이다.",
+      "code": "n = 16\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q171",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[19, 20]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 3]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [19, 20]이다.",
+      "code": "n = 18\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q172",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "b",
+          "text": "-1 []"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 19\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q173",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (20, 21, 20, 21)"
+        },
+        {
+          "id": "d",
+          "text": "1 (1, 2, 1, 2)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (20, 21, 20, 21)이다.",
+      "code": "n = 20\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q174",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "-1 2"
+        },
+        {
+          "id": "c",
+          "text": "0 3"
+        },
+        {
+          "id": "d",
+          "text": "20 23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 20 23이다.",
+      "code": "n = 21\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q175",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 17]"
+        },
+        {
+          "id": "c",
+          "text": "[2]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 2]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [2, 17]이다.",
+      "code": "n = 17\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q176",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[18, 0], [19]]"
+        },
+        {
+          "id": "c",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "d",
+          "text": "[[0, 0], [1]]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[18, 0], [19]]이다.",
+      "code": "n = 18\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q177",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9, 25, 49, 81, 121, 169, 225, 289]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169, 225, 289]이다.",
+      "code": "n = 19\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q178",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 -1"
+        },
+        {
+          "id": "b",
+          "text": "20 1"
+        },
+        {
+          "id": "c",
+          "text": "1 -1"
+        },
+        {
+          "id": "d",
+          "text": "2 1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 20 1이다.",
+      "code": "n = 20\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q179",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{21: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {21: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 21\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q180",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 17"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 17이다.",
+      "code": "n = 17\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q181",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[20, 21]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [20, 21]이다.",
+      "code": "n = 19\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q182",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1 []"
+        },
+        {
+          "id": "b",
+          "text": "0 [-1]"
+        },
+        {
+          "id": "c",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "d",
+          "text": "(출력 없음)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 20\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q183",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "b",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "c",
+          "text": "1 (21, 22, 21, 22)"
+        },
+        {
+          "id": "d",
+          "text": "1 (0, 1, 0, 1)"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (21, 22, 21, 22)이다.",
+      "code": "n = 21\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q184",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 24"
+        },
+        {
+          "id": "b",
+          "text": "-1 2"
+        },
+        {
+          "id": "c",
+          "text": "1 4"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 21 24이다.",
+      "code": "n = 22\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q185",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2]"
+        },
+        {
+          "id": "d",
+          "text": "[0, 2, 18]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [0, 2, 18]이다.",
+      "code": "n = 18\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q186",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[19, 0], [20]]"
+        },
+        {
+          "id": "d",
+          "text": "[[0, 0], [1]]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[19, 0], [20]]이다.",
+      "code": "n = 19\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q187",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 9, 25, 49, 81, 121, 169, 225, 289, 361]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9]"
+        },
+        {
+          "id": "c",
+          "text": "[1]"
+        },
+        {
+          "id": "d",
+          "text": "[]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169, 225, 289, 361]이다.",
+      "code": "n = 20\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q188",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 1"
+        },
+        {
+          "id": "b",
+          "text": "0 -1"
+        },
+        {
+          "id": "c",
+          "text": "2 1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 21 1이다.",
+      "code": "n = 21\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q189",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{22: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {22: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 22\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q190",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2 8"
+        },
+        {
+          "id": "b",
+          "text": "3 8"
+        },
+        {
+          "id": "c",
+          "text": "3 9"
+        },
+        {
+          "id": "d",
+          "text": "3 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 18이다.",
+      "code": "n = 18\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    },
+    {
+      "id": "python-s02-q191",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "Day 11 · 리스트 생성과 접근. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 4]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 3]"
+        },
+        {
+          "id": "d",
+          "text": "[21, 22]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "음수 인덱스는 리스트 뒤쪽에서 센다. 이 입력에서 출력은 [21, 22]이다.",
+      "code": "n = 20\nvalues = list(range(n + 3))\nprint(values[-2:])"
+    },
+    {
+      "id": "python-s02-q192",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "Day 12 · 리스트 메서드. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0 [-1, 1]"
+        },
+        {
+          "id": "b",
+          "text": "-1 []"
+        },
+        {
+          "id": "c",
+          "text": "(출력 없음)"
+        },
+        {
+          "id": "d",
+          "text": "0 [-1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "insert는 지정 위치에 삽입하고 pop은 값을 삭제해 반환한다. 이 입력에서 출력은 0 [-1, 1]이다.",
+      "code": "n = 21\nvalues = list(range(n))\nvalues.insert(1, -1)\nprint(values.pop(0), values[:2])"
+    },
+    {
+      "id": "python-s02-q193",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "Day 13 · 튜플과 불변 데이터. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 (1, 2, 1, 2)"
+        },
+        {
+          "id": "b",
+          "text": "1 (2, 3, 2, 3)"
+        },
+        {
+          "id": "c",
+          "text": "1 (0, 1, 0, 1)"
+        },
+        {
+          "id": "d",
+          "text": "1 (22, 23, 22, 23)"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "튜플 곱셈은 원소 시퀀스를 반복한다. 이 입력에서 출력은 1 (22, 23, 22, 23)이다.",
+      "code": "n = 22\npair = (n, n + 1)\nfirst, second = pair\nprint(second - first, pair * 2)"
+    },
+    {
+      "id": "python-s02-q194",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "Day 14 · 딕셔너리 기초. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1 4"
+        },
+        {
+          "id": "b",
+          "text": "22 25"
+        },
+        {
+          "id": "c",
+          "text": "-1 2"
+        },
+        {
+          "id": "d",
+          "text": "0 3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "get은 없는 키의 기본값을 반환한다. 이 입력에서 출력은 22 25이다.",
+      "code": "n = 23\nscores = {'a': n, 'b': 2}\nprint(scores.get('c', n - 1), sum(scores.values()))"
+    },
+    {
+      "id": "python-s02-q195",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "Day 15 · 집합과 중복 제거. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 2, 19]"
+        },
+        {
+          "id": "b",
+          "text": "[0, 2]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 2]"
+        },
+        {
+          "id": "d",
+          "text": "[2]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "집합은 중복을 제거하고 sorted는 정렬된 리스트를 반환한다. 이 입력에서 출력은 [1, 2, 19]이다.",
+      "code": "n = 19\nprint(sorted(set([n, n % 3, 2, n])))"
+    },
+    {
+      "id": "python-s02-q196",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "Day 16 · 중첩 컬렉션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[[1, 0], [2]]"
+        },
+        {
+          "id": "b",
+          "text": "[[2, 0], [3]]"
+        },
+        {
+          "id": "c",
+          "text": "[[0, 0], [1]]"
+        },
+        {
+          "id": "d",
+          "text": "[[20, 0], [21]]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "얕은 복사는 내부 리스트를 공유한다. 이 입력에서 출력은 [[20, 0], [21]]이다.",
+      "code": "n = 20\nrows = [[n], [n + 1]]\ncopy = rows[:]\ncopy[0].append(0)\nprint(rows)"
+    },
+    {
+      "id": "python-s02-q197",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "Day 17 · 컴프리헨션. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 9, 25, 49, 81, 121, 169, 225, 289, 361]"
+        },
+        {
+          "id": "c",
+          "text": "[]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 9]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "홀수만 선택한 후 제곱한다. 이 입력에서 출력은 [1, 9, 25, 49, 81, 121, 169, 225, 289, 361]이다.",
+      "code": "n = 21\nprint([x * x for x in range(n) if x % 2 == 1])"
+    },
+    {
+      "id": "python-s02-q198",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "Day 18 · 문자열 알고리즘. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22 1"
+        },
+        {
+          "id": "b",
+          "text": "2 1"
+        },
+        {
+          "id": "c",
+          "text": "0 -1"
+        },
+        {
+          "id": "d",
+          "text": "1 -1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "find는 첫 위치 또는 -1을, count는 등장 횟수를 반환한다. 이 입력에서 출력은 22 1이다.",
+      "code": "n = 22\nprint(('ab' * n).count('ab'), ('ab' * n).find('ba'))"
+    },
+    {
+      "id": "python-s02-q199",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "Day 19 · 컬렉션 종합 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "{0: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "b",
+          "text": "{2: 0, 3: 0}"
+        },
+        {
+          "id": "c",
+          "text": "{23: 0, 2: 0, 3: 0}"
+        },
+        {
+          "id": "d",
+          "text": "{1: 0, 2: 0, 3: 0}"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 키는 첫 삽입 순서를 유지한다. 이 입력에서 출력은 {23: 0, 2: 0, 3: 0}이다.",
+      "code": "n = 23\nprint(dict.fromkeys([n, 2, n, 3], 0))"
+    },
+    {
+      "id": "python-s02-q200",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "Day 20 · 미니 프로젝트: 성적 분석. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3 8"
+        },
+        {
+          "id": "b",
+          "text": "3 9"
+        },
+        {
+          "id": "c",
+          "text": "3 19"
+        },
+        {
+          "id": "d",
+          "text": "2 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "참의 합은 기준을 충족한 인원수다. 이 입력에서 출력은 3 19이다.",
+      "code": "n = 19\nscores = [n, 5, 8]\nprint(sum(x >= 5 for x in scores), max(scores))"
+    }
+  ]
+}

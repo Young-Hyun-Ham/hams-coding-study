@@ -1,0 +1,5607 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python",
+  "stage": 3,
+  "questions": [
+    {
+      "id": "python-s03-q001",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 0이다.",
+      "code": "n = 1\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q002",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 1이다.",
+      "code": "n = 2\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q003",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 13이다.",
+      "code": "n = 3\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q004",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 10이다.",
+      "code": "n = 4\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q005",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 3이다.",
+      "code": "n = 0\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q006",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[4, 6, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 4, 6]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [2, 4, 6]이다.",
+      "code": "n = 1\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q007",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 2이다.",
+      "code": "n = 2\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q008",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 3이다.",
+      "code": "n = 3\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q009",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 4"
+        },
+        {
+          "id": "b",
+          "text": "str 2"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 4이다.",
+      "code": "n = 4\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q010",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[4, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [3, 1, 0]이다.",
+      "code": "n = 0\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q011",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 3이다.",
+      "code": "n = 2\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q012",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 2이다.",
+      "code": "n = 3\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q013",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 16이다.",
+      "code": "n = 4\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q014",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 11이다.",
+      "code": "n = 5\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q015",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 4이다.",
+      "code": "n = 1\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q016",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[4, 6, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [3, 5, 7]이다.",
+      "code": "n = 2\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q017",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 4이다.",
+      "code": "n = 3\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q018",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 4이다.",
+      "code": "n = 4\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q019",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 5"
+        },
+        {
+          "id": "b",
+          "text": "str 1"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 5이다.",
+      "code": "n = 5\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q020",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "b",
+          "text": "[4, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [3, 1]이다.",
+      "code": "n = 1\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q021",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 8이다.",
+      "code": "n = 3\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q022",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 3이다.",
+      "code": "n = 4\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q023",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 19이다.",
+      "code": "n = 5\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q024",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 12이다.",
+      "code": "n = 6\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q025",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 5이다.",
+      "code": "n = 2\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q026",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[4, 6, 8]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [4, 6, 8]이다.",
+      "code": "n = 3\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q027",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 6이다.",
+      "code": "n = 4\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q028",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 5이다.",
+      "code": "n = 5\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q029",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 0"
+        },
+        {
+          "id": "b",
+          "text": "str 6"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 6이다.",
+      "code": "n = 6\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q030",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "b",
+          "text": "[4, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [3, 2, 1]이다.",
+      "code": "n = 2\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q031",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 15이다.",
+      "code": "n = 4\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q032",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 4이다.",
+      "code": "n = 5\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q033",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 22이다.",
+      "code": "n = 6\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q034",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 13이다.",
+      "code": "n = 7\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q035",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 6이다.",
+      "code": "n = 3\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q036",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[5, 7, 9]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [5, 7, 9]이다.",
+      "code": "n = 4\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q037",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 9이다.",
+      "code": "n = 5\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q038",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 6이다.",
+      "code": "n = 6\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q039",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 0"
+        },
+        {
+          "id": "b",
+          "text": "str 2"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 7이다.",
+      "code": "n = 7\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q040",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "c",
+          "text": "[4, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [3, 1]이다.",
+      "code": "n = 3\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q041",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 24이다.",
+      "code": "n = 5\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q042",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 5이다.",
+      "code": "n = 6\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q043",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 25이다.",
+      "code": "n = 7\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q044",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 14이다.",
+      "code": "n = 8\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q045",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 7이다.",
+      "code": "n = 4\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q046",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "b",
+          "text": "[6, 8, 10]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [6, 8, 10]이다.",
+      "code": "n = 5\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q047",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 12이다.",
+      "code": "n = 6\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q048",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 7이다.",
+      "code": "n = 7\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q049",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 8"
+        },
+        {
+          "id": "b",
+          "text": "str 1"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 8이다.",
+      "code": "n = 8\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q050",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[4, 3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [4, 3, 1]이다.",
+      "code": "n = 4\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q051",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "35"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 35이다.",
+      "code": "n = 6\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q052",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 6이다.",
+      "code": "n = 7\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q053",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 28이다.",
+      "code": "n = 8\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q054",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 15이다.",
+      "code": "n = 9\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q055",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 8이다.",
+      "code": "n = 5\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q056",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[7, 9, 11]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 7]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [7, 9, 11]이다.",
+      "code": "n = 6\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q057",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 16이다.",
+      "code": "n = 7\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q058",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 8이다.",
+      "code": "n = 8\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q059",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 2"
+        },
+        {
+          "id": "b",
+          "text": "str 9"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 9이다.",
+      "code": "n = 9\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q060",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[5, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [5, 3, 1]이다.",
+      "code": "n = 5\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q061",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 48이다.",
+      "code": "n = 7\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q062",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 7이다.",
+      "code": "n = 8\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q063",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 31이다.",
+      "code": "n = 9\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q064",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 16이다.",
+      "code": "n = 10\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q065",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 9이다.",
+      "code": "n = 6\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q066",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[8, 10, 12]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [8, 10, 12]이다.",
+      "code": "n = 7\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q067",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 20이다.",
+      "code": "n = 8\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q068",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 9이다.",
+      "code": "n = 9\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q069",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 10"
+        },
+        {
+          "id": "b",
+          "text": "str 0"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 10이다.",
+      "code": "n = 10\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q070",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "d",
+          "text": "[6, 3, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [6, 3, 1]이다.",
+      "code": "n = 6\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q071",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "63"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 63이다.",
+      "code": "n = 8\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q072",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 8이다.",
+      "code": "n = 9\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q073",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "34"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 34이다.",
+      "code": "n = 10\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q074",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 17이다.",
+      "code": "n = 11\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q075",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 10이다.",
+      "code": "n = 7\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q076",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "[9, 11, 13]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [9, 11, 13]이다.",
+      "code": "n = 8\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q077",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 25이다.",
+      "code": "n = 9\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q078",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 10이다.",
+      "code": "n = 10\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q079",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 1"
+        },
+        {
+          "id": "b",
+          "text": "str 0"
+        },
+        {
+          "id": "c",
+          "text": "str 2"
+        },
+        {
+          "id": "d",
+          "text": "str 11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 11이다.",
+      "code": "n = 11\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q080",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[7, 3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 2, 1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [7, 3, 1]이다.",
+      "code": "n = 7\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q081",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 80이다.",
+      "code": "n = 9\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q082",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 9이다.",
+      "code": "n = 10\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q083",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "37"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 37이다.",
+      "code": "n = 11\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q084",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 18이다.",
+      "code": "n = 12\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q085",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 11이다.",
+      "code": "n = 8\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q086",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[10, 12, 14]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [10, 12, 14]이다.",
+      "code": "n = 9\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q087",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 30이다.",
+      "code": "n = 10\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q088",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 11이다.",
+      "code": "n = 11\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q089",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 1"
+        },
+        {
+          "id": "b",
+          "text": "str 2"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 12이다.",
+      "code": "n = 12\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q090",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[8, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [8, 3, 1]이다.",
+      "code": "n = 8\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q091",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "99"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 99이다.",
+      "code": "n = 10\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q092",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 10이다.",
+      "code": "n = 11\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q093",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "40"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 40이다.",
+      "code": "n = 12\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q094",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 19이다.",
+      "code": "n = 13\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q095",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 12이다.",
+      "code": "n = 9\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q096",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[11, 13, 15]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 4, 6]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [11, 13, 15]이다.",
+      "code": "n = 10\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q097",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 36이다.",
+      "code": "n = 11\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q098",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 12이다.",
+      "code": "n = 12\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q099",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 1"
+        },
+        {
+          "id": "b",
+          "text": "str 0"
+        },
+        {
+          "id": "c",
+          "text": "str 13"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 13이다.",
+      "code": "n = 13\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q100",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[9, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [9, 3, 1]이다.",
+      "code": "n = 9\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q101",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "120"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 120이다.",
+      "code": "n = 11\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q102",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 11이다.",
+      "code": "n = 12\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q103",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "43"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 43이다.",
+      "code": "n = 13\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q104",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 20이다.",
+      "code": "n = 14\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q105",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 13이다.",
+      "code": "n = 10\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q106",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "b",
+          "text": "[12, 14, 16]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [12, 14, 16]이다.",
+      "code": "n = 11\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q107",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 42이다.",
+      "code": "n = 12\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q108",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 13이다.",
+      "code": "n = 13\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q109",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 1"
+        },
+        {
+          "id": "b",
+          "text": "str 2"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 14이다.",
+      "code": "n = 14\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q110",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[10, 3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [10, 3, 1]이다.",
+      "code": "n = 10\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q111",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "143"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 143이다.",
+      "code": "n = 12\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q112",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 12이다.",
+      "code": "n = 13\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q113",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 46이다.",
+      "code": "n = 14\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q114",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 21이다.",
+      "code": "n = 15\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q115",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 14이다.",
+      "code": "n = 11\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q116",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "[13, 15, 17]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [13, 15, 17]이다.",
+      "code": "n = 12\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q117",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "49"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 49이다.",
+      "code": "n = 13\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q118",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 14이다.",
+      "code": "n = 14\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q119",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 0"
+        },
+        {
+          "id": "b",
+          "text": "str 15"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 15이다.",
+      "code": "n = 15\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q120",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[11, 3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [11, 3, 1]이다.",
+      "code": "n = 11\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q121",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "168"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 168이다.",
+      "code": "n = 13\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q122",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 13이다.",
+      "code": "n = 14\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q123",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "49"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 49이다.",
+      "code": "n = 15\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q124",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 22이다.",
+      "code": "n = 16\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q125",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 15이다.",
+      "code": "n = 12\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q126",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[14, 16, 18]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 7]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [14, 16, 18]이다.",
+      "code": "n = 13\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q127",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "56"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 56이다.",
+      "code": "n = 14\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q128",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 15이다.",
+      "code": "n = 15\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q129",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 0"
+        },
+        {
+          "id": "b",
+          "text": "str 16"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 16이다.",
+      "code": "n = 16\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q130",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "b",
+          "text": "[12, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 2, 1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [12, 3, 1]이다.",
+      "code": "n = 12\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q131",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "195"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 195이다.",
+      "code": "n = 14\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q132",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 14이다.",
+      "code": "n = 15\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q133",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "52"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 52이다.",
+      "code": "n = 16\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q134",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 23이다.",
+      "code": "n = 17\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q135",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 16이다.",
+      "code": "n = 13\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q136",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "b",
+          "text": "[15, 17, 19]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[1, 3, 5]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [15, 17, 19]이다.",
+      "code": "n = 14\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q137",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "64"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 64이다.",
+      "code": "n = 15\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q138",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 16이다.",
+      "code": "n = 16\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q139",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 2"
+        },
+        {
+          "id": "b",
+          "text": "str 17"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 17이다.",
+      "code": "n = 17\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q140",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[13, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [13, 3, 1]이다.",
+      "code": "n = 13\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q141",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "224"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 224이다.",
+      "code": "n = 15\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q142",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 15이다.",
+      "code": "n = 16\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q143",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "55"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 55이다.",
+      "code": "n = 17\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q144",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 24이다.",
+      "code": "n = 18\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q145",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 17이다.",
+      "code": "n = 14\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q146",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[16, 18, 20]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 7]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [16, 18, 20]이다.",
+      "code": "n = 15\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q147",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "72"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 72이다.",
+      "code": "n = 16\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q148",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 17이다.",
+      "code": "n = 17\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q149",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 2"
+        },
+        {
+          "id": "b",
+          "text": "str 0"
+        },
+        {
+          "id": "c",
+          "text": "str 18"
+        },
+        {
+          "id": "d",
+          "text": "str 1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 18이다.",
+      "code": "n = 18\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q150",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[14, 3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 2, 1]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [14, 3, 1]이다.",
+      "code": "n = 14\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q151",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "255"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 255이다.",
+      "code": "n = 16\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q152",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 16이다.",
+      "code": "n = 17\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q153",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "58"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 58이다.",
+      "code": "n = 18\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q154",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 25이다.",
+      "code": "n = 19\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q155",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 18이다.",
+      "code": "n = 15\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q156",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[17, 19, 21]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 4, 6]"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [17, 19, 21]이다.",
+      "code": "n = 16\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q157",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "81"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 81이다.",
+      "code": "n = 17\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q158",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 18이다.",
+      "code": "n = 18\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q159",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 1"
+        },
+        {
+          "id": "b",
+          "text": "str 0"
+        },
+        {
+          "id": "c",
+          "text": "str 19"
+        },
+        {
+          "id": "d",
+          "text": "str 2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 19이다.",
+      "code": "n = 19\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q160",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[15, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [15, 3, 1]이다.",
+      "code": "n = 15\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q161",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "288"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 288이다.",
+      "code": "n = 17\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q162",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 17이다.",
+      "code": "n = 18\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q163",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "61"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 61이다.",
+      "code": "n = 19\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q164",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 26이다.",
+      "code": "n = 20\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q165",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 19이다.",
+      "code": "n = 16\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q166",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "b",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "c",
+          "text": "[18, 20, 22]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 7]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [18, 20, 22]이다.",
+      "code": "n = 17\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q167",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "90"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 90이다.",
+      "code": "n = 18\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q168",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 19이다.",
+      "code": "n = 19\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q169",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 1"
+        },
+        {
+          "id": "b",
+          "text": "str 2"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 20이다.",
+      "code": "n = 20\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q170",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "d",
+          "text": "[16, 3, 1]"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [16, 3, 1]이다.",
+      "code": "n = 16\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q171",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "323"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 323이다.",
+      "code": "n = 18\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q172",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 18이다.",
+      "code": "n = 19\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q173",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "64"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 64이다.",
+      "code": "n = 20\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q174",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 27이다.",
+      "code": "n = 21\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q175",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 20이다.",
+      "code": "n = 17\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q176",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 5, 7]"
+        },
+        {
+          "id": "b",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "c",
+          "text": "[19, 21, 23]"
+        },
+        {
+          "id": "d",
+          "text": "[2, 4, 6]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [19, 21, 23]이다.",
+      "code": "n = 18\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q177",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "100"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 100이다.",
+      "code": "n = 19\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q178",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 20이다.",
+      "code": "n = 20\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q179",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 2"
+        },
+        {
+          "id": "b",
+          "text": "str 0"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 21이다.",
+      "code": "n = 21\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q180",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[17, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [17, 3, 1]이다.",
+      "code": "n = 17\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q181",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "360"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 360이다.",
+      "code": "n = 19\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q182",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 19이다.",
+      "code": "n = 20\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q183",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "67"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 67이다.",
+      "code": "n = 21\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q184",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 28이다.",
+      "code": "n = 22\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q185",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 21이다.",
+      "code": "n = 18\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q186",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "b",
+          "text": "[20, 22, 24]"
+        },
+        {
+          "id": "c",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 7]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [20, 22, 24]이다.",
+      "code": "n = 19\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q187",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "110"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 110이다.",
+      "code": "n = 20\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q188",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 21이다.",
+      "code": "n = 21\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q189",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 2"
+        },
+        {
+          "id": "b",
+          "text": "str 22"
+        },
+        {
+          "id": "c",
+          "text": "str 1"
+        },
+        {
+          "id": "d",
+          "text": "str 0"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 22이다.",
+      "code": "n = 22\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q190",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 2, 1]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[18, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 1, 0]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [18, 3, 1]이다.",
+      "code": "n = 18\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    },
+    {
+      "id": "python-s03-q191",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Day 21 · 함수 선언과 호출. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "399"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 호출 결과는 return 식으로 결정된다. 이 입력에서 출력은 399이다.",
+      "code": "n = 20\ndef calculate(value):\n    return value ** 2 - 1\nprint(calculate(n))"
+    },
+    {
+      "id": "python-s03-q192",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Day 22 · 매개변수와 반환값. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "두 반환값은 튜플로 묶이고 순서대로 언패킹된다. 이 입력에서 출력은 20이다.",
+      "code": "n = 21\ndef pair(value):\n    return value + 1, value * 2\nleft, right = pair(n)\nprint(right - left)"
+    },
+    {
+      "id": "python-s03-q193",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Day 23 · 기본값과 키워드 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "70"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "factor는 기본값이고 offset만 키워드로 덮어쓴다. 이 입력에서 출력은 70이다.",
+      "code": "n = 22\ndef scale(value, factor=3, offset=1):\n    return value * factor + offset\nprint(scale(n, offset=4))"
+    },
+    {
+      "id": "python-s03-q194",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Day 24 · 가변 인자. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가변 위치 인자는 values에, 이름을 지정한 인자는 bonus에 바인딩된다. 이 입력에서 출력은 29이다.",
+      "code": "n = 23\ndef combine(*values, bonus=0):\n    return sum(values) + bonus\nprint(combine(n, 2, bonus=4))"
+    },
+    {
+      "id": "python-s03-q195",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Day 25 · 스코프와 클로저. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "내부 함수는 자신을 만든 호출의 base를 참조한다. 이 입력에서 출력은 22이다.",
+      "code": "n = 19\ndef factory(base):\n    return lambda x: base + x\nprint(factory(n)(3))"
+    },
+    {
+      "id": "python-s03-q196",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Day 26 · 람다와 고차 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[2, 4, 6]"
+        },
+        {
+          "id": "b",
+          "text": "[21, 23, 25]"
+        },
+        {
+          "id": "c",
+          "text": "[1, 3, 5]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 5, 7]"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map은 각 원소에 같은 함수를 적용한다. 이 입력에서 출력은 [21, 23, 25]이다.",
+      "code": "n = 20\nprint(list(map(lambda x: x + n, [1, 3, 5])))"
+    },
+    {
+      "id": "python-s03-q197",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Day 27 · 재귀 함수. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "121"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기저 조건까지 2씩 감소한 양수를 더한다. 이 입력에서 출력은 121이다.",
+      "code": "n = 21\ndef total(value):\n    return 0 if value <= 0 else value + total(value - 2)\nprint(total(n))"
+    },
+    {
+      "id": "python-s03-q198",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Day 28 · 모듈과 패키지. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "isqrt는 정수 제곱근의 내림값을 반환한다. 이 입력에서 출력은 22이다.",
+      "code": "n = 22\nimport math\nprint(math.isqrt(n * n + n))"
+    },
+    {
+      "id": "python-s03-q199",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Day 29 · 타입 힌트. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "str 23"
+        },
+        {
+          "id": "b",
+          "text": "str 2"
+        },
+        {
+          "id": "c",
+          "text": "str 0"
+        },
+        {
+          "id": "d",
+          "text": "str 1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "반환값의 실제 자료형은 함수 본문이 결정한다. 이 입력에서 출력은 str 23이다.",
+      "code": "n = 23\ndef label(value: int) -> str:\n    return str(value)\nprint(type(label(n)).__name__, label(n))"
+    },
+    {
+      "id": "python-s03-q200",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Day 30 · 함수 설계 문제. 다음 코드의 출력은 무엇인가요?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "[3, 1, 0]"
+        },
+        {
+          "id": "b",
+          "text": "[3, 1]"
+        },
+        {
+          "id": "c",
+          "text": "[19, 3, 1]"
+        },
+        {
+          "id": "d",
+          "text": "[3, 2, 1]"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "중복 제거 이후 내림차순으로 정렬한다. 이 입력에서 출력은 [19, 3, 1]이다.",
+      "code": "n = 19\ndef normalize(values):\n    return sorted(set(values), reverse=True)\nprint(normalize([n, 3, 1, n]))"
+    }
+  ]
+}

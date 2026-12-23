@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  outputFileTracingIncludes: {
+    "/api/quiz/*": ["./db/quiz/**/*.data"],
+  },
   turbopack: {
     rules: {
       "*.py": { type: "raw" },

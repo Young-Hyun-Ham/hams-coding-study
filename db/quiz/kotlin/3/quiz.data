@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "kotlin",
+  "stage": 3,
+  "questions": [
+    {
+      "id": "kotlin-s03-q001",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 클래스에서 생성한 개별 객체다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "data class copy"
+        },
+        {
+          "id": "b",
+          "text": "companion object"
+        },
+        {
+          "id": "c",
+          "text": "인스턴스"
+        },
+        {
+          "id": "d",
+          "text": "enum ordinal"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다."
+    },
+    {
+      "id": "kotlin-s03-q002",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 클래스 헤더에서 생성에 필요한 인자를 선언한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "enum ordinal"
+        },
+        {
+          "id": "b",
+          "text": "합성"
+        },
+        {
+          "id": "c",
+          "text": "주 생성자"
+        },
+        {
+          "id": "d",
+          "text": "sealed class"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다."
+    },
+    {
+      "id": "kotlin-s03-q003",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 일부 속성만 변경한 얕은 복사본을 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "data class copy"
+        },
+        {
+          "id": "b",
+          "text": "인스턴스"
+        },
+        {
+          "id": "c",
+          "text": "타입 매개변수"
+        },
+        {
+          "id": "d",
+          "text": "open"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다."
+    },
+    {
+      "id": "kotlin-s03-q004",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 기본적으로 닫힌 클래스의 상속을 허용한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "open"
+        },
+        {
+          "id": "b",
+          "text": "주 생성자"
+        },
+        {
+          "id": "c",
+          "text": "타입 매개변수"
+        },
+        {
+          "id": "d",
+          "text": "인스턴스"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다."
+    },
+    {
+      "id": "kotlin-s03-q005",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 여러 구현이 공유하는 행동 계약이다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "data class copy"
+        },
+        {
+          "id": "b",
+          "text": "sealed class"
+        },
+        {
+          "id": "c",
+          "text": "인터페이스"
+        },
+        {
+          "id": "d",
+          "text": "open"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다."
+    },
+    {
+      "id": "kotlin-s03-q006",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "open"
+        },
+        {
+          "id": "b",
+          "text": "합성"
+        },
+        {
+          "id": "c",
+          "text": "companion object"
+        },
+        {
+          "id": "d",
+          "text": "주 생성자"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다."
+    },
+    {
+      "id": "kotlin-s03-q007",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 직접 하위 클래스의 선언 범위를 제한한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "enum ordinal"
+        },
+        {
+          "id": "b",
+          "text": "sealed class"
+        },
+        {
+          "id": "c",
+          "text": "인터페이스"
+        },
+        {
+          "id": "d",
+          "text": "타입 매개변수"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다."
+    },
+    {
+      "id": "kotlin-s03-q008",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 열거 상수의 선언 순서를 0부터 센다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합성"
+        },
+        {
+          "id": "b",
+          "text": "enum ordinal"
+        },
+        {
+          "id": "c",
+          "text": "open"
+        },
+        {
+          "id": "d",
+          "text": "인터페이스"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다."
+    },
+    {
+      "id": "kotlin-s03-q009",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 여러 타입에 재사용할 자리표시자를 선언한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "companion object"
+        },
+        {
+          "id": "b",
+          "text": "타입 매개변수"
+        },
+        {
+          "id": "c",
+          "text": "open"
+        },
+        {
+          "id": "d",
+          "text": "sealed class"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다."
+    },
+    {
+      "id": "kotlin-s03-q010",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "다음 설명에 맞는 Kotlin 개념은? 다른 객체를 속성으로 보유해 동작을 구성한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "주 생성자"
+        },
+        {
+          "id": "b",
+          "text": "합성"
+        },
+        {
+          "id": "c",
+          "text": "open"
+        },
+        {
+          "id": "d",
+          "text": "인터페이스"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다."
+    },
+    {
+      "id": "kotlin-s03-q011",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "Kotlin에서 ‘인스턴스’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "직접 하위 클래스의 선언 범위를 제한한다"
+        },
+        {
+          "id": "b",
+          "text": "기본적으로 닫힌 클래스의 상속을 허용한다"
+        },
+        {
+          "id": "c",
+          "text": "클래스에서 생성한 개별 객체다"
+        },
+        {
+          "id": "d",
+          "text": "다른 객체를 속성으로 보유해 동작을 구성한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다."
+    },
+    {
+      "id": "kotlin-s03-q012",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "Kotlin에서 ‘주 생성자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "여러 구현이 공유하는 행동 계약이다"
+        },
+        {
+          "id": "b",
+          "text": "여러 타입에 재사용할 자리표시자를 선언한다"
+        },
+        {
+          "id": "c",
+          "text": "클래스 헤더에서 생성에 필요한 인자를 선언한다"
+        },
+        {
+          "id": "d",
+          "text": "직접 하위 클래스의 선언 범위를 제한한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다."
+    },
+    {
+      "id": "kotlin-s03-q013",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "Kotlin에서 ‘data class copy’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "일부 속성만 변경한 얕은 복사본을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "다른 객체를 속성으로 보유해 동작을 구성한다"
+        },
+        {
+          "id": "c",
+          "text": "인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다"
+        },
+        {
+          "id": "d",
+          "text": "클래스 헤더에서 생성에 필요한 인자를 선언한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다."
+    },
+    {
+      "id": "kotlin-s03-q014",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "Kotlin에서 ‘open’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "일부 속성만 변경한 얕은 복사본을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "여러 구현이 공유하는 행동 계약이다"
+        },
+        {
+          "id": "c",
+          "text": "다른 객체를 속성으로 보유해 동작을 구성한다"
+        },
+        {
+          "id": "d",
+          "text": "기본적으로 닫힌 클래스의 상속을 허용한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다."
+    },
+    {
+      "id": "kotlin-s03-q015",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "Kotlin에서 ‘인터페이스’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "일부 속성만 변경한 얕은 복사본을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "클래스에서 생성한 개별 객체다"
+        },
+        {
+          "id": "c",
+          "text": "여러 구현이 공유하는 행동 계약이다"
+        },
+        {
+          "id": "d",
+          "text": "기본적으로 닫힌 클래스의 상속을 허용한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다."
+    },
+    {
+      "id": "kotlin-s03-q016",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "Kotlin에서 ‘companion object’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "직접 하위 클래스의 선언 범위를 제한한다"
+        },
+        {
+          "id": "b",
+          "text": "여러 구현이 공유하는 행동 계약이다"
+        },
+        {
+          "id": "c",
+          "text": "클래스에서 생성한 개별 객체다"
+        },
+        {
+          "id": "d",
+          "text": "인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다."
+    },
+    {
+      "id": "kotlin-s03-q017",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "Kotlin에서 ‘sealed class’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "클래스에서 생성한 개별 객체다"
+        },
+        {
+          "id": "b",
+          "text": "다른 객체를 속성으로 보유해 동작을 구성한다"
+        },
+        {
+          "id": "c",
+          "text": "클래스 헤더에서 생성에 필요한 인자를 선언한다"
+        },
+        {
+          "id": "d",
+          "text": "직접 하위 클래스의 선언 범위를 제한한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다."
+    },
+    {
+      "id": "kotlin-s03-q018",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "Kotlin에서 ‘enum ordinal’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "일부 속성만 변경한 얕은 복사본을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "직접 하위 클래스의 선언 범위를 제한한다"
+        },
+        {
+          "id": "c",
+          "text": "클래스에서 생성한 개별 객체다"
+        },
+        {
+          "id": "d",
+          "text": "열거 상수의 선언 순서를 0부터 센다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다."
+    },
+    {
+      "id": "kotlin-s03-q019",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "Kotlin에서 ‘타입 매개변수’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다"
+        },
+        {
+          "id": "b",
+          "text": "클래스 헤더에서 생성에 필요한 인자를 선언한다"
+        },
+        {
+          "id": "c",
+          "text": "기본적으로 닫힌 클래스의 상속을 허용한다"
+        },
+        {
+          "id": "d",
+          "text": "여러 타입에 재사용할 자리표시자를 선언한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다."
+    },
+    {
+      "id": "kotlin-s03-q020",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "Kotlin에서 ‘합성’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 객체를 속성으로 보유해 동작을 구성한다"
+        },
+        {
+          "id": "b",
+          "text": "기본적으로 닫힌 클래스의 상속을 허용한다"
+        },
+        {
+          "id": "c",
+          "text": "일부 속성만 변경한 얕은 복사본을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "여러 구현이 공유하는 행동 계약이다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다."
+    },
+    {
+      "id": "kotlin-s03-q021",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 18 → 20, 21 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q022",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 10 → 20, 13 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q023",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q024",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 9 → 10, 12 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q025",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "51"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "53"
+        },
+        {
+          "id": "d",
+          "text": "49"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 16 → 48, 19 → 57 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q026",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "37"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 8 → 32, 11 → 44 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q027",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 15 → 17, 18 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q028",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q029",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 14 → 19, 17 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q030",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q031",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q032",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q033",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 15 → 18, 18 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q034",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "결과가 8일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 7 → 8, 10 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q035",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "결과가 42일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 14 → 42, 17 → 51 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q036",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "결과가 24일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 6 → 24, 9 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q037",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 13 → 15, 16 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q038",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "결과가 7일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 5 → 7, 8 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q039",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 12 → 17, 15 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q040",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "결과가 8일 때 가능한 n은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 4 → 8, 7 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q041",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 21"
+        },
+        {
+          "id": "b",
+          "text": "14 → 19"
+        },
+        {
+          "id": "c",
+          "text": "16 → 22"
+        },
+        {
+          "id": "d",
+          "text": "15 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 14 → 16, 17 → 19 (입력 n → 결과). 올바른 대응은 15 → 17, 17 → 19, 14 → 16, 16 → 18이다."
+    },
+    {
+      "id": "kotlin-s03-q042",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 22"
+        },
+        {
+          "id": "b",
+          "text": "6 → 14"
+        },
+        {
+          "id": "c",
+          "text": "8 → 16"
+        },
+        {
+          "id": "d",
+          "text": "7 → 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 6 → 12, 9 → 18 (입력 n → 결과). 올바른 대응은 8 → 16, 6 → 12, 7 → 14, 9 → 18이다."
+    },
+    {
+      "id": "kotlin-s03-q043",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 21"
+        },
+        {
+          "id": "b",
+          "text": "16 → 23"
+        },
+        {
+          "id": "c",
+          "text": "14 → 17"
+        },
+        {
+          "id": "d",
+          "text": "13 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 13 → 16, 16 → 19 (입력 n → 결과). 올바른 대응은 14 → 17, 13 → 16, 15 → 18, 16 → 19이다."
+    },
+    {
+      "id": "kotlin-s03-q044",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 10"
+        },
+        {
+          "id": "b",
+          "text": "8 → 13"
+        },
+        {
+          "id": "c",
+          "text": "7 → 8"
+        },
+        {
+          "id": "d",
+          "text": "5 → 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 5 → 6, 8 → 9 (입력 n → 결과). 올바른 대응은 7 → 8, 5 → 6, 6 → 7, 8 → 9이다."
+    },
+    {
+      "id": "kotlin-s03-q045",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 43"
+        },
+        {
+          "id": "b",
+          "text": "15 → 45"
+        },
+        {
+          "id": "c",
+          "text": "14 → 44"
+        },
+        {
+          "id": "d",
+          "text": "12 → 39"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 12 → 36, 15 → 45 (입력 n → 결과). 올바른 대응은 15 → 45, 14 → 42, 12 → 36, 13 → 39이다."
+    },
+    {
+      "id": "kotlin-s03-q046",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 30"
+        },
+        {
+          "id": "b",
+          "text": "4 → 19"
+        },
+        {
+          "id": "c",
+          "text": "5 → 20"
+        },
+        {
+          "id": "d",
+          "text": "6 → 28"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 5 → 20, 7 → 28, 4 → 16, 6 → 24이다."
+    },
+    {
+      "id": "kotlin-s03-q047",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 16"
+        },
+        {
+          "id": "b",
+          "text": "14 → 16"
+        },
+        {
+          "id": "c",
+          "text": "13 → 17"
+        },
+        {
+          "id": "d",
+          "text": "12 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 11 → 13, 14 → 16 (입력 n → 결과). 올바른 대응은 14 → 16, 13 → 15, 11 → 13, 12 → 14이다."
+    },
+    {
+      "id": "kotlin-s03-q048",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 25"
+        },
+        {
+          "id": "b",
+          "text": "18 → 20"
+        },
+        {
+          "id": "c",
+          "text": "20 → 25"
+        },
+        {
+          "id": "d",
+          "text": "19 → 25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 18 → 20, 21 → 23 (입력 n → 결과). 올바른 대응은 18 → 20, 21 → 23, 20 → 22, 19 → 21이다."
+    },
+    {
+      "id": "kotlin-s03-q049",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 16"
+        },
+        {
+          "id": "b",
+          "text": "10 → 17"
+        },
+        {
+          "id": "c",
+          "text": "12 → 21"
+        },
+        {
+          "id": "d",
+          "text": "13 → 21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 10 → 15, 13 → 18 (입력 n → 결과). 올바른 대응은 11 → 16, 10 → 15, 13 → 18, 12 → 17이다."
+    },
+    {
+      "id": "kotlin-s03-q050",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 34"
+        },
+        {
+          "id": "b",
+          "text": "18 → 38"
+        },
+        {
+          "id": "c",
+          "text": "20 → 44"
+        },
+        {
+          "id": "d",
+          "text": "19 → 41"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 17 → 34, 20 → 40 (입력 n → 결과). 올바른 대응은 17 → 34, 18 → 36, 19 → 38, 20 → 40이다."
+    },
+    {
+      "id": "kotlin-s03-q051",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 17"
+        },
+        {
+          "id": "c",
+          "text": "13 → 15"
+        },
+        {
+          "id": "d",
+          "text": "12 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 14 → 16, 13 → 15, 15 → 17, 12 → 14이다."
+    },
+    {
+      "id": "kotlin-s03-q052",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 9"
+        },
+        {
+          "id": "b",
+          "text": "7 → 14"
+        },
+        {
+          "id": "c",
+          "text": "5 → 10"
+        },
+        {
+          "id": "d",
+          "text": "6 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 4 → 8, 5 → 10, 7 → 14, 6 → 12이다."
+    },
+    {
+      "id": "kotlin-s03-q053",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 14"
+        },
+        {
+          "id": "b",
+          "text": "12 → 15"
+        },
+        {
+          "id": "c",
+          "text": "13 → 16"
+        },
+        {
+          "id": "d",
+          "text": "14 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 11 → 14, 14 → 17 (입력 n → 결과). 올바른 대응은 14 → 17, 12 → 15, 11 → 14, 13 → 16이다."
+    },
+    {
+      "id": "kotlin-s03-q054",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 22"
+        },
+        {
+          "id": "b",
+          "text": "19 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 19"
+        },
+        {
+          "id": "d",
+          "text": "20 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 18 → 19, 21 → 22 (입력 n → 결과). 올바른 대응은 19 → 20, 20 → 21, 21 → 22, 18 → 19이다."
+    },
+    {
+      "id": "kotlin-s03-q055",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 40"
+        },
+        {
+          "id": "b",
+          "text": "11 → 33"
+        },
+        {
+          "id": "c",
+          "text": "12 → 36"
+        },
+        {
+          "id": "d",
+          "text": "10 → 30"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 10 → 30, 13 → 39 (입력 n → 결과). 올바른 대응은 13 → 39, 11 → 33, 10 → 30, 12 → 36이다."
+    },
+    {
+      "id": "kotlin-s03-q056",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 69"
+        },
+        {
+          "id": "b",
+          "text": "19 → 76"
+        },
+        {
+          "id": "c",
+          "text": "18 → 72"
+        },
+        {
+          "id": "d",
+          "text": "20 → 80"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 17 → 68, 20 → 80 (입력 n → 결과). 올바른 대응은 17 → 68, 19 → 76, 20 → 80, 18 → 72이다."
+    },
+    {
+      "id": "kotlin-s03-q057",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "10 → 12"
+        },
+        {
+          "id": "c",
+          "text": "9 → 11"
+        },
+        {
+          "id": "d",
+          "text": "11 → 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 9 → 11, 12 → 14 (입력 n → 결과). 올바른 대응은 11 → 13, 9 → 11, 12 → 14, 10 → 12이다."
+    },
+    {
+      "id": "kotlin-s03-q058",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 20"
+        },
+        {
+          "id": "b",
+          "text": "19 → 21"
+        },
+        {
+          "id": "c",
+          "text": "16 → 18"
+        },
+        {
+          "id": "d",
+          "text": "17 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 16 → 18, 19 → 21 (입력 n → 결과). 올바른 대응은 17 → 19, 19 → 21, 18 → 20, 16 → 18이다."
+    },
+    {
+      "id": "kotlin-s03-q059",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 16"
+        },
+        {
+          "id": "b",
+          "text": "10 → 15"
+        },
+        {
+          "id": "c",
+          "text": "8 → 13"
+        },
+        {
+          "id": "d",
+          "text": "9 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 8 → 13, 11 → 16 (입력 n → 결과). 올바른 대응은 9 → 14, 11 → 16, 8 → 13, 10 → 15이다."
+    },
+    {
+      "id": "kotlin-s03-q060",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 36"
+        },
+        {
+          "id": "b",
+          "text": "17 → 34"
+        },
+        {
+          "id": "c",
+          "text": "16 → 33"
+        },
+        {
+          "id": "d",
+          "text": "15 → 30"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 15 → 30, 18 → 36 (입력 n → 결과). 올바른 대응은 16 → 32, 15 → 30, 17 → 34, 18 → 36이다."
+    },
+    {
+      "id": "kotlin-s03-q061",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "11, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 15"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 10 → 12, 13 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q062",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "35, 40"
+        },
+        {
+          "id": "b",
+          "text": "33, 41"
+        },
+        {
+          "id": "c",
+          "text": "34, 39"
+        },
+        {
+          "id": "d",
+          "text": "34, 40"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q063",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 14"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 9 → 12, 12 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q064",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 20"
+        },
+        {
+          "id": "b",
+          "text": "18, 20"
+        },
+        {
+          "id": "c",
+          "text": "17, 19"
+        },
+        {
+          "id": "d",
+          "text": "16, 21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q065",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23, 34"
+        },
+        {
+          "id": "b",
+          "text": "24, 33"
+        },
+        {
+          "id": "c",
+          "text": "25, 33"
+        },
+        {
+          "id": "d",
+          "text": "24, 32"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 8 → 24, 11 → 33 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q066",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "60, 71"
+        },
+        {
+          "id": "b",
+          "text": "59, 73"
+        },
+        {
+          "id": "c",
+          "text": "60, 72"
+        },
+        {
+          "id": "d",
+          "text": "61, 72"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 15 → 60, 18 → 72 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q067",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "8, 13"
+        },
+        {
+          "id": "c",
+          "text": "9, 12"
+        },
+        {
+          "id": "d",
+          "text": "9, 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q068",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 20"
+        },
+        {
+          "id": "b",
+          "text": "17, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 18"
+        },
+        {
+          "id": "d",
+          "text": "16, 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q069",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "10, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 14"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 6 → 11, 9 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q070",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25, 33"
+        },
+        {
+          "id": "b",
+          "text": "26, 32"
+        },
+        {
+          "id": "c",
+          "text": "27, 32"
+        },
+        {
+          "id": "d",
+          "text": "26, 31"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 13 → 26, 16 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "kotlin-s03-q071",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 8 → 10, 11 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "kotlin-s03-q072",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 15 → 30, 18 → 36 (입력 n → 결과). 36 − 30 = 6."
+    },
+    {
+      "id": "kotlin-s03-q073",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 7 → 10, 10 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "kotlin-s03-q074",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 14 → 15, 17 → 18 (입력 n → 결과). 18 − 15 = 3."
+    },
+    {
+      "id": "kotlin-s03-q075",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 6 → 18, 9 → 27 (입력 n → 결과). 27 − 18 = 9."
+    },
+    {
+      "id": "kotlin-s03-q076",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 13 → 52, 16 → 64 (입력 n → 결과). 64 − 52 = 12."
+    },
+    {
+      "id": "kotlin-s03-q077",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 5 → 7, 8 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "kotlin-s03-q078",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 12 → 14, 15 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "kotlin-s03-q079",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 4 → 9, 7 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "kotlin-s03-q080",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 11 → 22, 14 → 28 (입력 n → 결과). 28 − 22 = 6."
+    },
+    {
+      "id": "kotlin-s03-q081",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 6일 때 결과를 7로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 6 → 8, 9 → 11 (입력 n → 결과). 8 − (7) = 1."
+    },
+    {
+      "id": "kotlin-s03-q082",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 13일 때 결과를 28로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 13 → 26, 16 → 32 (입력 n → 결과). 26 − (28) = -2."
+    },
+    {
+      "id": "kotlin-s03-q083",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 5일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 5 → 8, 8 → 11 (입력 n → 결과). 8 − (5) = 3."
+    },
+    {
+      "id": "kotlin-s03-q084",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 12일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 12 → 13, 15 → 16 (입력 n → 결과). 13 − (17) = -4."
+    },
+    {
+      "id": "kotlin-s03-q085",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 4일 때 결과를 7로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 4 → 12, 7 → 21 (입력 n → 결과). 12 − (7) = 5."
+    },
+    {
+      "id": "kotlin-s03-q086",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 11일 때 결과를 45로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 11 → 44, 14 → 56 (입력 n → 결과). 44 − (45) = -1."
+    },
+    {
+      "id": "kotlin-s03-q087",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 18일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 18 → 20, 21 → 23 (입력 n → 결과). 20 − (18) = 2."
+    },
+    {
+      "id": "kotlin-s03-q088",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 10일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 10 → 12, 13 → 15 (입력 n → 결과). 12 − (15) = -3."
+    },
+    {
+      "id": "kotlin-s03-q089",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 17일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 17 → 22, 20 → 25 (입력 n → 결과). 22 − (18) = 4."
+    },
+    {
+      "id": "kotlin-s03-q090",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 9일 때 결과를 23로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 9 → 18, 12 → 24 (입력 n → 결과). 18 − (23) = -5."
+    },
+    {
+      "id": "kotlin-s03-q091",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box{var x=2}\nval a=Box();a.x+=n; println(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인스턴스 — 클래스에서 생성한 개별 객체다. 4 → 6, 7 → 9 (입력 n → 결과). 6 + 9 = 15."
+    },
+    {
+      "id": "kotlin-s03-q092",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box(val x:Int)\nprintln(Box(n).x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "55"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "51"
+        },
+        {
+          "id": "d",
+          "text": "50"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "주 생성자 — 클래스 헤더에서 생성에 필요한 인자를 선언한다. 11 → 22, 14 → 28 (입력 n → 결과). 22 + 28 = 50."
+    },
+    {
+      "id": "kotlin-s03-q093",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ndata class P(val x:Int)\nval p=P(n); println(p.copy(x=p.x+3).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "46"
+        },
+        {
+          "id": "b",
+          "text": "47"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "data class copy — 일부 속성만 변경한 얕은 복사본을 만든다. 18 → 21, 21 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "kotlin-s03-q094",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nopen class A(val x:Int)\nclass B(x:Int):A(x+1)\nprintln(B(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "28"
+        },
+        {
+          "id": "d",
+          "text": "24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "open — 기본적으로 닫힌 클래스의 상속을 허용한다. 10 → 11, 13 → 14 (입력 n → 결과). 11 + 14 = 25."
+    },
+    {
+      "id": "kotlin-s03-q095",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\ninterface A{fun f(x:Int):Int}\nclass B:A{override fun f(x:Int)=x*3}\nprintln(B().f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "111"
+        },
+        {
+          "id": "b",
+          "text": "113"
+        },
+        {
+          "id": "c",
+          "text": "110"
+        },
+        {
+          "id": "d",
+          "text": "112"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인터페이스 — 여러 구현이 공유하는 행동 계약이다. 17 → 51, 20 → 60 (입력 n → 결과). 51 + 60 = 111."
+    },
+    {
+      "id": "kotlin-s03-q096",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass A{companion object{const val K=4}}\nprintln(A.K*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "84"
+        },
+        {
+          "id": "b",
+          "text": "87"
+        },
+        {
+          "id": "c",
+          "text": "89"
+        },
+        {
+          "id": "d",
+          "text": "83"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "companion object — 인스턴스를 만들지 않고 클래스 이름으로 멤버를 참조한다. 9 → 36, 12 → 48 (입력 n → 결과). 36 + 48 = 84."
+    },
+    {
+      "id": "kotlin-s03-q097",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nsealed class S\nclass A(val x:Int):S()\nprintln(A(n).x+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "38"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "39"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "sealed class — 직접 하위 클래스의 선언 범위를 제한한다. 16 → 18, 19 → 21 (입력 n → 결과). 18 + 21 = 39."
+    },
+    {
+      "id": "kotlin-s03-q098",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nenum class E{A,B,C}\nprintln(n+E.C.ordinal)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "28"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum ordinal — 열거 상수의 선언 순서를 0부터 센다. 8 → 10, 11 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "kotlin-s03-q099",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass Box<T>(val v:T)\nprintln(Box(n).v+5)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "45"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "43"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 매개변수 — 여러 타입에 재사용할 자리표시자를 선언한다. 15 → 20, 18 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "kotlin-s03-q100",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 타입은 파일 범위에 선언하고 필요시 suspend 문맥을 사용한다.\nclass P(val x:Int)\nclass A(val p:P)\nprintln(A(P(n)).p.x*2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "34"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "37"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 속성으로 보유해 동작을 구성한다. 7 → 14, 10 → 20 (입력 n → 결과). 14 + 20 = 34."
+    }
+  ]
+}

@@ -158,3 +158,17 @@ pnpm build
 - [AGENTS.md](./AGENTS.md): 자동화 에이전트와 기여자를 위한 저장소 작업 규칙
 - [CLAUDE.md](./CLAUDE.md): Claude가 이 저장소에서 따라야 할 진입 지침
 - [HISTORY.md](./HISTORY.md): 날짜별 변경 이력
+
+### 전체 과정 학습 퀴즈
+
+홈의 각 커리큘럼 카드에서 **퀴즈 풀기**를 선택하면 1~6단계 또는 **학습내용랜덤** 범위로 10문항을 풉니다. 비로그인 사용자는 1~4단계, 로그인 사용자는 1~6단계를 이용할 수 있습니다. 답을 제출하면 정답과 해설이 표시됩니다.
+
+Python은 단계별 200개, 그 외 7개 과정은 단계별 100개로 총 5,400문항입니다. `db/quiz/{slug}/{stage}/quiz.data`에 UTF-8 JSON으로 저장합니다. 추가 과정은 `scripts/quiz`의 원본을 수정한 뒤 `node scripts/generate-quiz.mjs`로 재생성합니다. 문항을 수정한 후 `node scripts/validate-quiz.mjs`로 구조와 연결 일차를 확인합니다.
+
+### GPT 주제별 퀴즈
+
+HAMS 회원정보에서 AI 사용을 켜고 GPT, 개인 OpenAI API 키와 구조화된 출력을 지원하는 GPT 모델을 등록하세요. 설정을 바꾼 뒤 다시 로그인하고 원하는 과정의 퀴즈에서 **GPT 주제별 퀴즈**를 선택합니다. 헤더의 AI ON은 계정의 AI 사용 설정입니다. 신규 생성에는 GPT 설정과 유효한 HAMS 로그인이 필요합니다.
+
+주제는 HAMS OAuth를 통해 OpenAI로 전송되며 개인 계정에 사용 요금이 발생할 수 있습니다. 민감정보는 입력하지 마세요. 기존 세트는 생성 당시 제공사와 관계없이 내 퀴즈에서 이어 풀기, 검토 및 재풀이가 가능합니다.
+
+서버에서 기존 SSO 설정과 `/api/sso/ai/generate`를 사용합니다. coding-study에는 AI 키를 등록하지 않습니다. Firestore는 퀴즈와 풀이 기록을 저장합니다. `node scripts/validate-ai-quiz.mjs`로 외부 호출 없이 검증할 수 있습니다.

@@ -1,7 +1,25 @@
 import Link from "next/link";
-import { languages } from "@/lib/study-data";
+import { getCurriculum, languages } from "@/lib/study-data";
 import { LastStudyCard } from "@/components/last-study-card";
 
+import { QuizLauncher } from "@/components/quiz-launcher";
+
+function getStages(slug: Parameters<typeof getCurriculum>[0]) {
+  const stages = new Map<
+    number,
+    { stage: number; stageName: string; days: number[] }
+  >();
+  for (const { stage, stageName, day } of getCurriculum(slug)) {
+    const entry = stages.get(stage) ?? {
+      stage,
+      stageName,
+      days: [] as number[],
+    };
+    entry.days.push(day);
+    stages.set(stage, entry);
+  }
+  return [...stages.values()];
+}
 const accentStyles = {
   sky: {
     badge: "bg-sky-400/10 text-sky-300 ring-sky-400/20",
@@ -80,34 +98,50 @@ export default function Home() {
             {languages.map((language) => {
               const styles = accentStyles[language.accent];
               return (
-                <Link
+                <article
                   key={language.slug}
-                  href={`/studies/${language.slug}`}
-                  className={`group flex min-h-64 flex-col rounded-2xl border border-slate-800 bg-slate-900/70 p-6 transition duration-200 hover:-translate-y-1 hover:bg-slate-900 ${styles.glow}`}
+                  className={`group relative flex min-h-64 flex-col rounded-2xl border border-slate-800 bg-slate-900/70 transition duration-200 hover:-translate-y-1 hover:bg-slate-900 ${styles.glow}`}
                 >
-                  <div className="flex items-start justify-between">
-                    <span
-                      className={`grid size-14 place-items-center rounded-2xl font-mono text-lg font-black ring-1 ${styles.badge}`}
-                    >
-                      {language.shortName}
-                    </span>
-                    <span
-                      className="text-2xl text-slate-600 transition group-hover:translate-x-1 group-hover:text-white"
-                      aria-hidden
-                    >
-                      →
-                    </span>
+                  <Link
+                    href={`/studies/${language.slug}`}
+                    className="flex grow flex-col px-6 pt-6 after:absolute after:inset-0 after:rounded-2xl"
+                  >
+                    <div className="flex items-start justify-between">
+                      <span
+                        className={`grid size-14 place-items-center rounded-2xl font-mono text-lg font-black ring-1 ${styles.badge}`}
+                      >
+                        {language.shortName}
+                      </span>
+                      <span
+                        className="text-2xl text-slate-600 transition group-hover:translate-x-1 group-hover:text-white"
+                        aria-hidden
+                      >
+                        →
+                      </span>
+                    </div>
+                    <h3 className="mt-7 text-2xl font-bold">{language.name}</h3>
+                    <p className="mt-2 grow text-sm leading-6 text-slate-400">
+                      {language.description}
+                    </p>
+                  </Link>
+                  <div className="mt-6 flex flex-wrap min-h-10 items-center justify-between gap-2 px-6 pb-5">
+                    <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
+                      <span className="shrink-0">
+                        {language.courseLength}일 코스
+                      </span>
+                      <span>·</span>
+                      <span>심화 60 + 프로젝트 60</span>
+                    </div>
+
+                    <div className="relative shrink-0">
+                      <QuizLauncher
+                        curriculum={language.slug}
+                        name={language.name}
+                        stages={getStages(language.slug)}
+                      />
+                    </div>
                   </div>
-                  <h3 className="mt-7 text-2xl font-bold">{language.name}</h3>
-                  <p className="mt-2 grow text-sm leading-6 text-slate-400">
-                    {language.description}
-                  </p>
-                  <div className="mt-6 flex items-center gap-3 text-xs font-medium text-slate-500">
-                    <span>{language.courseLength}일 코스</span>
-                    <span>·</span>
-                    <span>심화 60 + 프로젝트 60</span>
-                  </div>
-                </Link>
+                </article>
               );
             })}
           </div>

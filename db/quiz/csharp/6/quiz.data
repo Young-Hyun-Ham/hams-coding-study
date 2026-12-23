@@ -1,0 +1,2807 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "csharp",
+  "stage": 6,
+  "questions": [
+    {
+      "id": "csharp-s06-q001",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 학습 관리 대시보드] C# 모듈을 테스트한다. n이 16일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q002",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 학습 관리 자동화 도구] C# 모듈을 테스트한다. 결과가 22일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 11 → 22, 14 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q003",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 학습 관리 API 서비스] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 95"
+        },
+        {
+          "id": "b",
+          "text": "8 → 83"
+        },
+        {
+          "id": "c",
+          "text": "7 → 76"
+        },
+        {
+          "id": "d",
+          "text": "6 → 67"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 6 → 63, 9 → 93 (입력 n → 결과). 올바른 대응은 8 → 83, 9 → 93, 7 → 73, 6 → 63이다."
+    },
+    {
+      "id": "csharp-s06-q004",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 학습 관리 분석 리포트] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 3"
+        },
+        {
+          "id": "b",
+          "text": "16 → 1"
+        },
+        {
+          "id": "c",
+          "text": "19 → 1"
+        },
+        {
+          "id": "d",
+          "text": "18 → 0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 16 → 1, 19 → 1 (입력 n → 결과). 올바른 대응은 17 → 2, 18 → 0, 16 → 1, 19 → 1이다."
+    },
+    {
+      "id": "csharp-s06-q005",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 학습 관리 운영 콘솔] C# 모듈을 테스트한다. n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 19"
+        },
+        {
+          "id": "b",
+          "text": "16, 18"
+        },
+        {
+          "id": "c",
+          "text": "15, 18"
+        },
+        {
+          "id": "d",
+          "text": "15, 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 11 → 15, 14 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q006",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 주문 처리 대시보드] C# 모듈을 테스트한다. n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 6 → 8, 9 → 9 (입력 n → 결과). 9 − 8 = 1."
+    },
+    {
+      "id": "csharp-s06-q007",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 주문 처리 자동화 도구] C# 모듈을 테스트한다. n이 16일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 16 → 16, 19 → 19 (입력 n → 결과). 16 − (14) = 2."
+    },
+    {
+      "id": "csharp-s06-q008",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 주문 처리 API 서비스] C# 모듈을 테스트한다. n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "148"
+        },
+        {
+          "id": "b",
+          "text": "147"
+        },
+        {
+          "id": "c",
+          "text": "145"
+        },
+        {
+          "id": "d",
+          "text": "146"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 11 → 55, 14 → 91 (입력 n → 결과). 55 + 91 = 146."
+    },
+    {
+      "id": "csharp-s06-q009",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 주문 처리 분석 리포트] C# 모듈을 테스트한다. n이 12일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 12 → 0, 15 → 3 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q010",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 주문 처리 운영 콘솔] C# 모듈을 테스트한다. 결과가 7일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q011",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 예약 관리 대시보드] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 57"
+        },
+        {
+          "id": "b",
+          "text": "20 → 64"
+        },
+        {
+          "id": "c",
+          "text": "18 → 57"
+        },
+        {
+          "id": "d",
+          "text": "17 → 53"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 17 → 51, 20 → 60 (입력 n → 결과). 올바른 대응은 19 → 57, 17 → 51, 18 → 54, 20 → 60이다."
+    },
+    {
+      "id": "csharp-s06-q012",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 예약 관리 자동화 도구] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 14"
+        },
+        {
+          "id": "b",
+          "text": "14 → 15"
+        },
+        {
+          "id": "c",
+          "text": "12 → 13"
+        },
+        {
+          "id": "d",
+          "text": "15 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 12 → 13, 15 → 16 (입력 n → 결과). 올바른 대응은 15 → 16, 13 → 14, 12 → 13, 14 → 15이다."
+    },
+    {
+      "id": "csharp-s06-q013",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 예약 관리 API 서비스] C# 모듈을 테스트한다. n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8, 13"
+        },
+        {
+          "id": "b",
+          "text": "9, 11"
+        },
+        {
+          "id": "c",
+          "text": "9, 12"
+        },
+        {
+          "id": "d",
+          "text": "10, 12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q014",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 예약 관리 분석 리포트] C# 모듈을 테스트한다. n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 17 → 34, 20 → 40 (입력 n → 결과). 40 − 34 = 6."
+    },
+    {
+      "id": "csharp-s06-q015",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 예약 관리 운영 콘솔] C# 모듈을 테스트한다. n이 12일 때 결과를 12로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 12 → 17, 15 → 20 (입력 n → 결과). 17 − (12) = 5."
+    },
+    {
+      "id": "csharp-s06-q016",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 가계부 대시보드] C# 모듈을 테스트한다. n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 7 → 3, 10 → 5 (입력 n → 결과). 3 + 5 = 8."
+    },
+    {
+      "id": "csharp-s06-q017",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 가계부 자동화 도구] C# 모듈을 테스트한다. n이 8일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 8 → 10, 11 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q018",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 가계부 API 서비스] C# 모듈을 테스트한다. 결과가 21일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 18 → 21, 21 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q019",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 가계부 분석 리포트] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 41"
+        },
+        {
+          "id": "b",
+          "text": "16 → 48"
+        },
+        {
+          "id": "c",
+          "text": "15 → 48"
+        },
+        {
+          "id": "d",
+          "text": "14 → 46"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 13 → 39, 16 → 48 (입력 n → 결과). 올바른 대응은 16 → 48, 13 → 39, 15 → 45, 14 → 42이다."
+    },
+    {
+      "id": "csharp-s06-q020",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 가계부 운영 콘솔] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 15"
+        },
+        {
+          "id": "b",
+          "text": "9 → 13"
+        },
+        {
+          "id": "c",
+          "text": "11 → 15"
+        },
+        {
+          "id": "d",
+          "text": "8 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 8 → 12, 11 → 15 (입력 n → 결과). 올바른 대응은 10 → 14, 8 → 12, 11 → 15, 9 → 13이다."
+    },
+    {
+      "id": "csharp-s06-q021",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 문서 검색 대시보드] C# 모듈을 테스트한다. n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Box{X=n}; Console.WriteLine(a.X+2);\nclass Box{public int X;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 23"
+        },
+        {
+          "id": "b",
+          "text": "20, 22"
+        },
+        {
+          "id": "c",
+          "text": "21, 23"
+        },
+        {
+          "id": "d",
+          "text": "19, 24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "인스턴스 필드 — 객체마다 독립적인 저장 공간을 가진다. 18 → 20, 21 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q022",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 문서 검색 자동화 도구] C# 모듈을 테스트한다. n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new Box(n).X);\nclass Box{public int X; public Box(int x){X=x*2;}}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "생성자 — 인스턴스를 만드는 시점에 초기화한다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "csharp-s06-q023",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 문서 검색 API 서비스] C# 모듈을 테스트한다. n이 8일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new Box{X=n}.Y);\nclass Box{public int X; public int Y=>X+1;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "계산 프로퍼티 — 접근할 때 식을 평가해 값을 제공한다. 8 → 9, 11 → 12 (입력 n → 결과). 9 − (6) = 3."
+    },
+    {
+      "id": "csharp-s06-q024",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 문서 검색 분석 리포트] C# 모듈을 테스트한다. n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Box();a.Add(n); Console.WriteLine(a.X);\nclass Box{public int X{get;private set;}=3;public void Add(int x)=>X+=x;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "47"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "50"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "private set — 외부 코드의 직접 대입을 차단한다. 18 → 21, 21 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "csharp-s06-q025",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 문서 검색 운영 콘솔] C# 모듈을 테스트한다. n이 4일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new B().X+n);\nclass A{public int X=5;} class B:A{}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기본 클래스 — 파생 클래스에 공통 멤버를 제공한다. 4 → 9, 7 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q026",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 로그 분석 대시보드] C# 모듈을 테스트한다. 결과가 42일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.F(n));\nclass A{public virtual int F(int x)=>x;}class B:A{public override int F(int x)=>3*x;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "override — 가상 멤버의 동작을 파생 타입에서 재정의한다. 14 → 42, 17 → 51 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q027",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 로그 분석 자동화 도구] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nIF a=new A(); Console.WriteLine(a.F(n));\ninterface IF{int F(int x);}class A:IF{public int F(int x)=>x-2;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 12"
+        },
+        {
+          "id": "b",
+          "text": "10 → 8"
+        },
+        {
+          "id": "c",
+          "text": "9 → 10"
+        },
+        {
+          "id": "d",
+          "text": "11 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인터페이스 — 구현 타입들이 따라야 할 멤버 계약을 정한다. 9 → 7, 12 → 10 (입력 n → 결과). 올바른 대응은 10 → 8, 12 → 10, 9 → 7, 11 → 9이다."
+    },
+    {
+      "id": "csharp-s06-q028",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 로그 분석 API 서비스] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new P(n);var b=a with {X=n+2}; Console.WriteLine(a.X+b.X);\nrecord P(int X);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 11"
+        },
+        {
+          "id": "b",
+          "text": "6 → 14"
+        },
+        {
+          "id": "c",
+          "text": "5 → 12"
+        },
+        {
+          "id": "d",
+          "text": "7 → 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "record with — 지정한 속성을 바꾼 복사본을 만든다. 4 → 10, 7 → 16 (입력 n → 결과). 올바른 대응은 4 → 10, 7 → 16, 6 → 14, 5 → 12이다."
+    },
+    {
+      "id": "csharp-s06-q029",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 로그 분석 분석 리포트] C# 모듈을 테스트한다. n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+(int)E.B);\nenum E{A=3,B}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 20"
+        },
+        {
+          "id": "b",
+          "text": "18, 21"
+        },
+        {
+          "id": "c",
+          "text": "19, 21"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum — 이름을 붙인 정수 상수 집합이다. 14 → 18, 17 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q030",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 로그 분석 운영 콘솔] C# 모듈을 테스트한다. n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Cost(Func<int,int> f)=>f(n); Console.WriteLine(Cost(x=>x*4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "의존성 주입 — 필요한 동작을 외부에서 공급받는다. 9 → 36, 12 → 48 (입력 n → 결과). 48 − 36 = 12."
+    },
+    {
+      "id": "csharp-s06-q031",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 재고 관리 대시보드] C# 모듈을 테스트한다. n이 4일 때 결과를 6로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar q=new Queue<int>();q.Enqueue(n); Console.WriteLine(q.Dequeue()+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제네릭 타입 — 타입 매개변수로 자료형을 일반화한다. 4 → 7, 7 → 10 (입력 n → 결과). 7 − (6) = 1."
+    },
+    {
+      "id": "csharp-s06-q032",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 재고 관리 자동화 도구] C# 모듈을 테스트한다. n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nFunc<int,int> f=x=>x+4; Console.WriteLine(f(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "39"
+        },
+        {
+          "id": "c",
+          "text": "38"
+        },
+        {
+          "id": "d",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Func — 결과를 반환하는 메서드를 참조하는 델리게이트다. 14 → 18, 17 → 21 (입력 n → 결과). 18 + 21 = 39."
+    },
+    {
+      "id": "csharp-s06-q033",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 재고 관리 API 서비스] C# 모듈을 테스트한다. n이 15일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n}.Select(x=>x*3).Single());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "44"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "람다식 — 이름 없이 함수 동작을 표현한다. 15 → 45, 18 → 54 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q034",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 재고 관리 분석 리포트] C# 모듈을 테스트한다. 결과가 11일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;var a=new A();a.E+=()=>x++;a.Run(); Console.WriteLine(x);\nclass A{public event Action E=delegate{};public void Run()=>E();}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "이벤트 구독 — 발행자가 알림을 보낼 때 실행될 처리기를 등록한다. 10 → 11, 13 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q035",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 재고 관리 운영 콘솔] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nusing var s=new MemoryStream(new byte[n]);s.ReadByte(); Console.WriteLine(s.Length-s.Position);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 6"
+        },
+        {
+          "id": "b",
+          "text": "6 → 5"
+        },
+        {
+          "id": "c",
+          "text": "7 → 10"
+        },
+        {
+          "id": "d",
+          "text": "8 → 10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Stream.ReadByte — 한 바이트를 읽고 위치를 전진시킨다. 5 → 4, 8 → 7 (입력 n → 결과). 올바른 대응은 6 → 5, 5 → 4, 8 → 7, 7 → 6이다."
+    },
+    {
+      "id": "csharp-s06-q036",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 고객 지원 대시보드] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Serialize(new int[n]).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 35"
+        },
+        {
+          "id": "b",
+          "text": "16 → 34"
+        },
+        {
+          "id": "c",
+          "text": "18 → 37"
+        },
+        {
+          "id": "d",
+          "text": "15 → 31"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON 배열 직렬화 — 원소를 쉼표로 구분하고 대괄호로 감싼다. 15 → 31, 18 → 37 (입력 n → 결과). 올바른 대응은 16 → 33, 15 → 31, 18 → 37, 17 → 35이다."
+    },
+    {
+      "id": "csharp-s06-q037",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 고객 지원 자동화 도구] C# 모듈을 테스트한다. n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Task.FromResult(n+1).Result);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "10, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 14"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Task.FromResult — 지정한 값으로 완료된 작업을 만든다. 10 → 11, 13 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q038",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 고객 지원 API 서비스] C# 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(await Task.FromResult(n*2));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "await — 비동기 작업 완료 후 결과를 얻는다. 5 → 10, 8 → 16 (입력 n → 결과). 16 − 10 = 6."
+    },
+    {
+      "id": "csharp-s06-q039",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 고객 지원 분석 리포트] C# 모듈을 테스트한다. n이 15일 때 결과를 26로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,0,n}.Count(x=>x>0)*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "테스트 입력 집합 — 여러 사례로 같은 검사를 반복한다. 15 → 30, 18 → 36 (입력 n → 결과). 30 − (26) = 4."
+    },
+    {
+      "id": "csharp-s06-q040",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 고객 지원 운영 콘솔] C# 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,n}.Distinct().Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Distinct — 중복 값을 한 번만 남긴다. 10 → 11, 13 → 14 (입력 n → 결과). 11 + 14 = 25."
+    },
+    {
+      "id": "csharp-s06-q041",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "[프로젝트: 알림 처리 대시보드] C# 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 11 → 11, 14 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q042",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "[프로젝트: 알림 처리 자동화 도구] C# 모듈을 테스트한다. 결과가 18일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 6 → 18, 9 → 27 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q043",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "[프로젝트: 알림 처리 API 서비스] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 12"
+        },
+        {
+          "id": "b",
+          "text": "17 → 11"
+        },
+        {
+          "id": "c",
+          "text": "16 → 10"
+        },
+        {
+          "id": "d",
+          "text": "18 → 8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 16 → 8, 19 → 8 (입력 n → 결과). 올바른 대응은 18 → 8, 16 → 8, 17 → 8, 19 → 8이다."
+    },
+    {
+      "id": "csharp-s06-q044",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "[프로젝트: 알림 처리 분석 리포트] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 24"
+        },
+        {
+          "id": "b",
+          "text": "14 → 31"
+        },
+        {
+          "id": "c",
+          "text": "13 → 28"
+        },
+        {
+          "id": "d",
+          "text": "12 → 26"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 11 → 24, 14 → 30 (입력 n → 결과). 올바른 대응은 14 → 30, 13 → 28, 11 → 24, 12 → 26이다."
+    },
+    {
+      "id": "csharp-s06-q045",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "[프로젝트: 알림 처리 운영 콘솔] C# 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6, 11"
+        },
+        {
+          "id": "b",
+          "text": "8, 10"
+        },
+        {
+          "id": "c",
+          "text": "7, 10"
+        },
+        {
+          "id": "d",
+          "text": "7, 9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 6 → 7, 9 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q046",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "[프로젝트: 데이터 변환 대시보드] C# 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 16 → 21, 19 → 24 (입력 n → 결과). 24 − 21 = 3."
+    },
+    {
+      "id": "csharp-s06-q047",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "[프로젝트: 데이터 변환 자동화 도구] C# 모듈을 테스트한다. n이 11일 때 결과를 31로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 11 → 33, 14 → 42 (입력 n → 결과). 33 − (31) = 2."
+    },
+    {
+      "id": "csharp-s06-q048",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "[프로젝트: 데이터 변환 API 서비스] C# 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 6 → 6, 9 → 9 (입력 n → 결과). 6 + 9 = 15."
+    },
+    {
+      "id": "csharp-s06-q049",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "[프로젝트: 데이터 변환 분석 리포트] C# 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n].AsSpan().Slice(2).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Span.Slice — 복사 없이 연속된 일부 구간의 뷰를 만든다. 7 → 5, 10 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q050",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "[프로젝트: 데이터 변환 운영 콘솔] C# 모듈을 테스트한다. 결과가 102일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,2}.Aggregate(3,(x,y)=>x*y));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Aggregate — 누적값과 다음 원소를 결합한다. 17 → 102, 20 → 120 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q051",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "[프로젝트: 업무 자동화 대시보드] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Read(string s)=>int.Parse(s)+2; Console.WriteLine(Read(n.ToString()));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 16"
+        },
+        {
+          "id": "c",
+          "text": "15 → 21"
+        },
+        {
+          "id": "d",
+          "text": "13 → 17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "어댑터 — 기존 연산을 호출자가 요구하는 형식으로 감싼다. 12 → 14, 15 → 17 (입력 n → 결과). 올바른 대응은 14 → 16, 13 → 15, 12 → 14, 15 → 17이다."
+    },
+    {
+      "id": "csharp-s06-q052",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "[프로젝트: 업무 자동화 자동화 도구] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Skip(3).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 7"
+        },
+        {
+          "id": "b",
+          "text": "8 → 5"
+        },
+        {
+          "id": "c",
+          "text": "7 → 5"
+        },
+        {
+          "id": "d",
+          "text": "9 → 6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Skip — 시퀀스의 앞부분을 건너뛴다. 7 → 4, 10 → 7 (입력 n → 결과). 올바른 대응은 7 → 4, 10 → 7, 8 → 5, 9 → 6이다."
+    },
+    {
+      "id": "csharp-s06-q053",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "[프로젝트: 업무 자동화 API 서비스] C# 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "WriteLine — 값과 줄바꿈을 출력한다. 5 → 7, 8 → 10 (입력 n → 결과). 10 − 7 = 3."
+    },
+    {
+      "id": "csharp-s06-q054",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "[프로젝트: 업무 자동화 분석 리포트] C# 모듈을 테스트한다. n이 15일 때 결과를 32로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar x=n; Console.WriteLine(x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "var — 초기식에서 지역 변수의 정적 타입을 추론한다. 15 → 30, 18 → 36 (입력 n → 결과). 30 − (32) = -2."
+    },
+    {
+      "id": "csharp-s06-q055",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "[프로젝트: 업무 자동화 운영 콘솔] C# 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine($\"{n}3\");",
+      "choices": [
+        {
+          "id": "a",
+          "text": "238"
+        },
+        {
+          "id": "b",
+          "text": "236"
+        },
+        {
+          "id": "c",
+          "text": "239"
+        },
+        {
+          "id": "d",
+          "text": "235"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "문자열 보간 — 문자열에 식의 결과를 삽입한다. 10 → 103, 13 → 133 (입력 n → 결과). 103 + 133 = 236."
+    },
+    {
+      "id": "csharp-s06-q056",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "[프로젝트: 서비스 모니터링 대시보드] C# 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n%3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "나머지 연산 — 정수 나눗셈의 나머지를 구한다. 11 → 2, 14 → 2 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q057",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "[프로젝트: 서비스 모니터링 자동화 도구] C# 모듈을 테스트한다. 결과가 10일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(int.Parse(\"4\")+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "int.Parse — 숫자 문자열을 정수로 변환한다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q058",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "[프로젝트: 서비스 모니터링 API 서비스] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n>8?n:8);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 18"
+        },
+        {
+          "id": "b",
+          "text": "19 → 23"
+        },
+        {
+          "id": "c",
+          "text": "17 → 20"
+        },
+        {
+          "id": "d",
+          "text": "18 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "조건식 — 조건에 따라 둘 중 한 식을 평가한다. 16 → 16, 19 → 19 (입력 n → 결과). 올바른 대응은 18 → 18, 16 → 16, 17 → 17, 19 → 19이다."
+    },
+    {
+      "id": "csharp-s06-q059",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "[프로젝트: 서비스 모니터링 분석 리포트] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n switch { < 10 => n+1, _ => n });",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 11"
+        },
+        {
+          "id": "b",
+          "text": "13 → 13"
+        },
+        {
+          "id": "c",
+          "text": "12 → 12"
+        },
+        {
+          "id": "d",
+          "text": "14 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "switch 식 — 첫 번째 일치 패턴의 값을 반환한다. 11 → 11, 14 → 14 (입력 n → 결과). 올바른 대응은 14 → 14, 13 → 13, 12 → 12, 11 → 11이다."
+    },
+    {
+      "id": "csharp-s06-q060",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "[프로젝트: 서비스 모니터링 운영 콘솔] C# 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint s=0;for(int i=0;i<n;i++)s+=i; Console.WriteLine(s);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 37"
+        },
+        {
+          "id": "b",
+          "text": "16, 36"
+        },
+        {
+          "id": "c",
+          "text": "15, 36"
+        },
+        {
+          "id": "d",
+          "text": "15, 35"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "for — 초기식과 조건식과 증감식을 묶는다. 6 → 15, 9 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q061",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 학습 관리 대시보드] C# 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;while(x>3)x-=4; Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "while — 본문 실행 전 조건을 검사한다. 16 → 0, 19 → 3 (입력 n → 결과). 3 − 0 = 3."
+    },
+    {
+      "id": "csharp-s06-q062",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 학습 관리 자동화 도구] C# 모듈을 테스트한다. n이 11일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Min(n,12));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.Min — 두 값 중 작은 값을 구한다. 11 → 11, 14 → 12 (입력 n → 결과). 11 − (16) = -5."
+    },
+    {
+      "id": "csharp-s06-q063",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 학습 관리 API 서비스] C# 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint F(int x)=>x*3; Console.WriteLine(F(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "47"
+        },
+        {
+          "id": "c",
+          "text": "50"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "지역 함수 — 다른 메서드 안에 호출 가능한 함수를 선언한다. 6 → 18, 9 → 27 (입력 n → 결과). 18 + 27 = 45."
+    },
+    {
+      "id": "csharp-s06-q064",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 학습 관리 분석 리포트] C# 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvoid Inc(ref int v)=>v++;int x=n; Inc(ref x); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ref — 호출자의 변수를 참조로 전달한다. 7 → 8, 10 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q065",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 학습 관리 운영 콘솔] C# 모듈을 테스트한다. 결과가 19일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new int[n+2].Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Length — 배열의 전체 원소 수를 나타낸다. 17 → 19, 20 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q066",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 주문 처리 대시보드] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new List<int>{n};a.Add(3); Console.WriteLine(a.Count*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 26"
+        },
+        {
+          "id": "b",
+          "text": "14 → 28"
+        },
+        {
+          "id": "c",
+          "text": "13 → 30"
+        },
+        {
+          "id": "d",
+          "text": "15 → 33"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "List.Add — 가변 목록 끝에 항목을 추가한다. 12 → 24, 15 → 30 (입력 n → 결과). 올바른 대응은 14 → 28, 12 → 24, 15 → 30, 13 → 26이다."
+    },
+    {
+      "id": "csharp-s06-q067",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 주문 처리 자동화 도구] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Dictionary<int,int>{{1,n}}; Console.WriteLine(a[1]+5);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 14"
+        },
+        {
+          "id": "b",
+          "text": "10 → 15"
+        },
+        {
+          "id": "c",
+          "text": "9 → 14"
+        },
+        {
+          "id": "d",
+          "text": "7 → 12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Dictionary — 키로 값을 조회하는 자료구조다. 7 → 12, 10 → 15 (입력 n → 결과). 올바른 대응은 8 → 13, 9 → 14, 7 → 12, 10 → 15이다."
+    },
+    {
+      "id": "csharp-s06-q068",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 주문 처리 API 서비스] C# 모듈을 테스트한다. n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(1,n).Where(x=>x%2==0).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 11"
+        },
+        {
+          "id": "b",
+          "text": "8, 9"
+        },
+        {
+          "id": "c",
+          "text": "9, 10"
+        },
+        {
+          "id": "d",
+          "text": "8, 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Where — 조건을 만족하는 원소만 통과시킨다. 17 → 8, 20 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q069",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 주문 처리 분석 리포트] C# 모듈을 테스트한다. n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;try{int.Parse(\"x\");}catch(FormatException){x+=2;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "catch — 예외 타입에 따라 복구 코드를 실행한다. 12 → 14, 15 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "csharp-s06-q070",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 주문 처리 운영 콘솔] C# 모듈을 테스트한다. n이 7일 때 결과를 13로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint? x=null; Console.WriteLine(x??n+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "널 병합 연산자 — 왼쪽 값이 null일 때 대체값을 사용한다. 7 → 10, 10 → 13 (입력 n → 결과). 10 − (13) = -3."
+    },
+    {
+      "id": "csharp-s06-q071",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 예약 관리 대시보드] C# 모듈을 테스트한다. n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar p=(x:n,y:3); Console.WriteLine(p.x*p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "116"
+        },
+        {
+          "id": "b",
+          "text": "112"
+        },
+        {
+          "id": "c",
+          "text": "111"
+        },
+        {
+          "id": "d",
+          "text": "110"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "값 튜플 — 여러 값을 이름 있는 요소로 묶을 수 있다. 17 → 51, 20 → 60 (입력 n → 결과). 51 + 60 = 111."
+    },
+    {
+      "id": "csharp-s06-q072",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 예약 관리 자동화 도구] C# 모듈을 테스트한다. n이 18일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,3}.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Sum — 숫자 시퀀스의 합계를 반환한다. 18 → 22, 21 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q073",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 예약 관리 API 서비스] C# 모듈을 테스트한다. 결과가 15일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Box{X=n}; Console.WriteLine(a.X+2);\nclass Box{public int X;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "인스턴스 필드 — 객체마다 독립적인 저장 공간을 가진다. 13 → 15, 16 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q074",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 예약 관리 분석 리포트] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new Box(n).X);\nclass Box{public int X; public Box(int x){X=x*2;}}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 20"
+        },
+        {
+          "id": "b",
+          "text": "9 → 18"
+        },
+        {
+          "id": "c",
+          "text": "11 → 24"
+        },
+        {
+          "id": "d",
+          "text": "10 → 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "생성자 — 인스턴스를 만드는 시점에 초기화한다. 8 → 16, 11 → 22 (입력 n → 결과). 올바른 대응은 9 → 18, 11 → 22, 10 → 20, 8 → 16이다."
+    },
+    {
+      "id": "csharp-s06-q075",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 예약 관리 운영 콘솔] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new Box{X=n}.Y);\nclass Box{public int X; public int Y=>X+1;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 20"
+        },
+        {
+          "id": "b",
+          "text": "21 → 23"
+        },
+        {
+          "id": "c",
+          "text": "20 → 21"
+        },
+        {
+          "id": "d",
+          "text": "18 → 19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "계산 프로퍼티 — 접근할 때 식을 평가해 값을 제공한다. 18 → 19, 21 → 22 (입력 n → 결과). 올바른 대응은 21 → 22, 19 → 20, 18 → 19, 20 → 21이다."
+    },
+    {
+      "id": "csharp-s06-q076",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 가계부 대시보드] C# 모듈을 테스트한다. n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new Box();a.Add(n); Console.WriteLine(a.X);\nclass Box{public int X{get;private set;}=3;public void Add(int x)=>X+=x;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 18"
+        },
+        {
+          "id": "b",
+          "text": "15, 20"
+        },
+        {
+          "id": "c",
+          "text": "17, 19"
+        },
+        {
+          "id": "d",
+          "text": "16, 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "private set — 외부 코드의 직접 대입을 차단한다. 13 → 16, 16 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q077",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 가계부 자동화 도구] C# 모듈을 테스트한다. n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new B().X+n);\nclass A{public int X=5;} class B:A{}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기본 클래스 — 파생 클래스에 공통 멤버를 제공한다. 8 → 13, 11 → 16 (입력 n → 결과). 16 − 13 = 3."
+    },
+    {
+      "id": "csharp-s06-q078",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 가계부 API 서비스] C# 모듈을 테스트한다. n이 18일 때 결과를 55로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.F(n));\nclass A{public virtual int F(int x)=>x;}class B:A{public override int F(int x)=>3*x;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "override — 가상 멤버의 동작을 파생 타입에서 재정의한다. 18 → 54, 21 → 63 (입력 n → 결과). 54 − (55) = -1."
+    },
+    {
+      "id": "csharp-s06-q079",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 가계부 분석 리포트] C# 모듈을 테스트한다. n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nIF a=new A(); Console.WriteLine(a.F(n));\ninterface IF{int F(int x);}class A:IF{public int F(int x)=>x-2;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "26"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "인터페이스 — 구현 타입들이 따라야 할 멤버 계약을 정한다. 13 → 11, 16 → 14 (입력 n → 결과). 11 + 14 = 25."
+    },
+    {
+      "id": "csharp-s06-q080",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 가계부 운영 콘솔] C# 모듈을 테스트한다. n이 14일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=new P(n);var b=a with {X=n+2}; Console.WriteLine(a.X+b.X);\nrecord P(int X);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "record with — 지정한 속성을 바꾼 복사본을 만든다. 14 → 30, 17 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q081",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 문서 검색 대시보드] C# 모듈을 테스트한다. 결과가 13일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(n+(int)E.B);\nenum E{A=3,B}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum — 이름을 붙인 정수 상수 집합이다. 9 → 13, 12 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q082",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 문서 검색 자동화 도구] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint Cost(Func<int,int> f)=>f(n); Console.WriteLine(Cost(x=>x*4));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 20"
+        },
+        {
+          "id": "b",
+          "text": "7 → 31"
+        },
+        {
+          "id": "c",
+          "text": "6 → 26"
+        },
+        {
+          "id": "d",
+          "text": "4 → 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "의존성 주입 — 필요한 동작을 외부에서 공급받는다. 4 → 16, 7 → 28 (입력 n → 결과). 올바른 대응은 5 → 20, 6 → 24, 7 → 28, 4 → 16이다."
+    },
+    {
+      "id": "csharp-s06-q083",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 문서 검색 API 서비스] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar q=new Queue<int>();q.Enqueue(n); Console.WriteLine(q.Dequeue()+3);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "17 → 20"
+        },
+        {
+          "id": "c",
+          "text": "16 → 19"
+        },
+        {
+          "id": "d",
+          "text": "14 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 타입 — 타입 매개변수로 자료형을 일반화한다. 14 → 17, 17 → 20 (입력 n → 결과). 올바른 대응은 14 → 17, 15 → 18, 16 → 19, 17 → 20이다."
+    },
+    {
+      "id": "csharp-s06-q084",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 문서 검색 분석 리포트] C# 모듈을 테스트한다. n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nFunc<int,int> f=x=>x+4; Console.WriteLine(f(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Func — 결과를 반환하는 메서드를 참조하는 델리게이트다. 9 → 13, 12 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q085",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 문서 검색 운영 콘솔] C# 모듈을 테스트한다. n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n}.Select(x=>x*3).Single());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "람다식 — 이름 없이 함수 동작을 표현한다. 4 → 12, 7 → 21 (입력 n → 결과). 21 − 12 = 9."
+    },
+    {
+      "id": "csharp-s06-q086",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 로그 분석 대시보드] C# 모듈을 테스트한다. n이 14일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;var a=new A();a.E+=()=>x++;a.Run(); Console.WriteLine(x);\nclass A{public event Action E=delegate{};public void Run()=>E();}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "이벤트 구독 — 발행자가 알림을 보낼 때 실행될 처리기를 등록한다. 14 → 15, 17 → 18 (입력 n → 결과). 15 − (19) = -4."
+    },
+    {
+      "id": "csharp-s06-q087",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 로그 분석 자동화 도구] C# 모듈을 테스트한다. n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nusing var s=new MemoryStream(new byte[n]);s.ReadByte(); Console.WriteLine(s.Length-s.Position);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Stream.ReadByte — 한 바이트를 읽고 위치를 전진시킨다. 9 → 8, 12 → 11 (입력 n → 결과). 8 + 11 = 19."
+    },
+    {
+      "id": "csharp-s06-q088",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 로그 분석 API 서비스] C# 모듈을 테스트한다. n이 10일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Serialize(new int[n]).Length);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "JSON 배열 직렬화 — 원소를 쉼표로 구분하고 대괄호로 감싼다. 10 → 21, 13 → 27 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q089",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 로그 분석 분석 리포트] C# 모듈을 테스트한다. 결과가 6일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Task.FromResult(n+1).Result);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Task.FromResult — 지정한 값으로 완료된 작업을 만든다. 5 → 6, 8 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q090",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 로그 분석 운영 콘솔] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(await Task.FromResult(n*2));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 30"
+        },
+        {
+          "id": "b",
+          "text": "16 → 35"
+        },
+        {
+          "id": "c",
+          "text": "18 → 38"
+        },
+        {
+          "id": "d",
+          "text": "17 → 38"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "await — 비동기 작업 완료 후 결과를 얻는다. 15 → 30, 18 → 36 (입력 n → 결과). 올바른 대응은 15 → 30, 18 → 36, 16 → 32, 17 → 34이다."
+    },
+    {
+      "id": "csharp-s06-q091",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 재고 관리 대시보드] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{n,0,n}.Count(x=>x>0)*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 20"
+        },
+        {
+          "id": "b",
+          "text": "11 → 22"
+        },
+        {
+          "id": "c",
+          "text": "12 → 25"
+        },
+        {
+          "id": "d",
+          "text": "13 → 26"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "테스트 입력 집합 — 여러 사례로 같은 검사를 반복한다. 10 → 20, 13 → 26 (입력 n → 결과). 올바른 대응은 12 → 24, 10 → 20, 11 → 22, 13 → 26이다."
+    },
+    {
+      "id": "csharp-s06-q092",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 재고 관리 자동화 도구] C# 모듈을 테스트한다. n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(new[]{1,n,n}.Distinct().Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6, 8"
+        },
+        {
+          "id": "b",
+          "text": "7, 9"
+        },
+        {
+          "id": "c",
+          "text": "5, 10"
+        },
+        {
+          "id": "d",
+          "text": "6, 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Distinct — 중복 값을 한 번만 남긴다. 5 → 6, 8 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q093",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 재고 관리 API 서비스] C# 모듈을 테스트한다. n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nT Zero<T>()=>default!; Console.WriteLine(Zero<int>()+n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제네릭 기본값 — 타입에 따라 초기 기본값이 결정된다. 15 → 15, 18 → 18 (입력 n → 결과). 18 − 15 = 3."
+    },
+    {
+      "id": "csharp-s06-q094",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 재고 관리 분석 리포트] C# 모듈을 테스트한다. n이 10일 때 결과를 32로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nA a=new B(); Console.WriteLine(a.K*n);\nclass A{public virtual int K=>1;}class B:A{public override int K=>3;}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "가상 프로퍼티 — 런타임 타입에 따라 접근자 구현을 선택한다. 10 → 30, 13 → 39 (입력 n → 결과). 30 − (32) = -2."
+    },
+    {
+      "id": "csharp-s06-q095",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 재고 관리 운영 콘솔] C# 모듈을 테스트한다. n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Enumerable.Range(0,n).Take(8).Count());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Take — 앞에서 지정한 개수까지만 선택한다. 5 → 5, 8 → 8 (입력 n → 결과). 5 + 8 = 13."
+    },
+    {
+      "id": "csharp-s06-q096",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 고객 지원 대시보드] C# 모듈을 테스트한다. n이 6일 때 결과는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;Action f=()=>x++;f+=()=>x*=2;f(); Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "멀티캐스트 델리게이트 — 등록된 여러 메서드를 순서대로 실행한다. 6 → 14, 9 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q097",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 고객 지원 자동화 도구] C# 모듈을 테스트한다. 결과가 17일 때 가능한 n은?",
+      "code": "// 필요한 using 지시문은 생략했다.\nint x=n;using(var s=new MemoryStream()){s.WriteByte(1);x+=(int)s.Length;} Console.WriteLine(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "using — 범위를 벗어날 때 Dispose를 호출한다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "csharp-s06-q098",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 고객 지원 API 서비스] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nvar a=await Task.WhenAll(Task.FromResult(n),Task.FromResult(5)); Console.WriteLine(a.Sum());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 21"
+        },
+        {
+          "id": "b",
+          "text": "11 → 19"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "13 → 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "WhenAll — 여러 작업이 모두 끝날 때까지 기다린다. 11 → 16, 14 → 19 (입력 n → 결과). 올바른 대응은 12 → 17, 14 → 19, 11 → 16, 13 → 18이다."
+    },
+    {
+      "id": "csharp-s06-q099",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 고객 지원 분석 리포트] C# 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(JsonSerializer.Deserialize<int>(\"3\")*n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 25"
+        },
+        {
+          "id": "b",
+          "text": "7 → 21"
+        },
+        {
+          "id": "c",
+          "text": "6 → 18"
+        },
+        {
+          "id": "d",
+          "text": "9 → 27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "역직렬화 — JSON 표현에서 타입이 있는 값을 복원한다. 6 → 18, 9 → 27 (입력 n → 결과). 올바른 대응은 8 → 24, 6 → 18, 7 → 21, 9 → 27이다."
+    },
+    {
+      "id": "csharp-s06-q100",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 고객 지원 운영 콘솔] C# 모듈을 테스트한다. n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 필요한 using 지시문은 생략했다.\nConsole.WriteLine(Math.Clamp(n,5,15));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 15"
+        },
+        {
+          "id": "b",
+          "text": "15, 14"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "16, 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 테스트 — 허용 범위의 끝과 바로 바깥을 검사한다. 16 → 15, 19 → 15 (입력 n → 결과)."
+    }
+  ]
+}

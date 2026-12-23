@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "c",
+  "stage": 3,
+  "questions": [
+    {
+      "id": "c-s03-q001",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 다른 자료형의 멤버를 한 객체에 묶는다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재귀"
+        },
+        {
+          "id": "b",
+          "text": "enum"
+        },
+        {
+          "id": "c",
+          "text": "struct"
+        },
+        {
+          "id": "d",
+          "text": "calloc"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다."
+    },
+    {
+      "id": "c-s03-q002",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 명시하지 않은 다음 열거 값은 1 증가한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "경계 검사"
+        },
+        {
+          "id": "b",
+          "text": "enum"
+        },
+        {
+          "id": "c",
+          "text": "typedef"
+        },
+        {
+          "id": "d",
+          "text": "함수 원형"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다."
+    },
+    {
+      "id": "c-s03-q003",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 기존 자료형의 별칭을 선언한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "enum"
+        },
+        {
+          "id": "b",
+          "text": "struct"
+        },
+        {
+          "id": "c",
+          "text": "포인터 차"
+        },
+        {
+          "id": "d",
+          "text": "typedef"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다."
+    },
+    {
+      "id": "c-s03-q004",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 동적 저장 공간의 모든 비트를 0으로 채운다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수 포인터"
+        },
+        {
+          "id": "b",
+          "text": "typedef"
+        },
+        {
+          "id": "c",
+          "text": "경계 검사"
+        },
+        {
+          "id": "d",
+          "text": "calloc"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다."
+    },
+    {
+      "id": "c-s03-q005",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 같은 배열 안에서 원소 단위 거리를 구한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재귀"
+        },
+        {
+          "id": "b",
+          "text": "포인터 차"
+        },
+        {
+          "id": "c",
+          "text": "함수 원형"
+        },
+        {
+          "id": "d",
+          "text": "calloc"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다."
+    },
+    {
+      "id": "c-s03-q006",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 주소를 저장해 함수를 간접 호출한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "경계 검사"
+        },
+        {
+          "id": "b",
+          "text": "함수 포인터"
+        },
+        {
+          "id": "c",
+          "text": "함수 원형"
+        },
+        {
+          "id": "d",
+          "text": "struct"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다."
+    },
+    {
+      "id": "c-s03-q007",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 함수가 종료 조건까지 자기 자신을 호출한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "재귀"
+        },
+        {
+          "id": "b",
+          "text": "struct"
+        },
+        {
+          "id": "c",
+          "text": "포인터 차"
+        },
+        {
+          "id": "d",
+          "text": "typedef"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다."
+    },
+    {
+      "id": "c-s03-q008",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 함수의 반환형과 매개변수 형식을 미리 알린다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수 포인터"
+        },
+        {
+          "id": "b",
+          "text": "enum"
+        },
+        {
+          "id": "c",
+          "text": "함수 원형"
+        },
+        {
+          "id": "d",
+          "text": "struct"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다."
+    },
+    {
+      "id": "c-s03-q009",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 컴파일 전에 토큰을 바꾼다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "매크로 치환"
+        },
+        {
+          "id": "b",
+          "text": "enum"
+        },
+        {
+          "id": "c",
+          "text": "포인터 차"
+        },
+        {
+          "id": "d",
+          "text": "경계 검사"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다."
+    },
+    {
+      "id": "c-s03-q010",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "다음 설명에 맞는 C 개념은? 인덱스가 유효한지 검사한 후 접근한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "경계 검사"
+        },
+        {
+          "id": "b",
+          "text": "typedef"
+        },
+        {
+          "id": "c",
+          "text": "struct"
+        },
+        {
+          "id": "d",
+          "text": "함수 포인터"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다."
+    },
+    {
+      "id": "c-s03-q011",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "C에서 ‘struct’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 자료형의 멤버를 한 객체에 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "동적 저장 공간의 모든 비트를 0으로 채운다"
+        },
+        {
+          "id": "c",
+          "text": "인덱스가 유효한지 검사한 후 접근한다"
+        },
+        {
+          "id": "d",
+          "text": "기존 자료형의 별칭을 선언한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다."
+    },
+    {
+      "id": "c-s03-q012",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "C에서 ‘enum’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "컴파일 전에 토큰을 바꾼다"
+        },
+        {
+          "id": "b",
+          "text": "기존 자료형의 별칭을 선언한다"
+        },
+        {
+          "id": "c",
+          "text": "명시하지 않은 다음 열거 값은 1 증가한다"
+        },
+        {
+          "id": "d",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다."
+    },
+    {
+      "id": "c-s03-q013",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "C에서 ‘typedef’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "기존 자료형의 별칭을 선언한다"
+        },
+        {
+          "id": "b",
+          "text": "명시하지 않은 다음 열거 값은 1 증가한다"
+        },
+        {
+          "id": "c",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        },
+        {
+          "id": "d",
+          "text": "인덱스가 유효한지 검사한 후 접근한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다."
+    },
+    {
+      "id": "c-s03-q014",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "C에서 ‘calloc’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수가 종료 조건까지 자기 자신을 호출한다"
+        },
+        {
+          "id": "b",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        },
+        {
+          "id": "c",
+          "text": "명시하지 않은 다음 열거 값은 1 증가한다"
+        },
+        {
+          "id": "d",
+          "text": "동적 저장 공간의 모든 비트를 0으로 채운다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다."
+    },
+    {
+      "id": "c-s03-q015",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "C에서 ‘포인터 차’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 자료형의 멤버를 한 객체에 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "명시하지 않은 다음 열거 값은 1 증가한다"
+        },
+        {
+          "id": "c",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        },
+        {
+          "id": "d",
+          "text": "동적 저장 공간의 모든 비트를 0으로 채운다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다."
+    },
+    {
+      "id": "c-s03-q016",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "C에서 ‘함수 포인터’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 자료형의 멤버를 한 객체에 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "함수가 종료 조건까지 자기 자신을 호출한다"
+        },
+        {
+          "id": "c",
+          "text": "주소를 저장해 함수를 간접 호출한다"
+        },
+        {
+          "id": "d",
+          "text": "함수의 반환형과 매개변수 형식을 미리 알린다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다."
+    },
+    {
+      "id": "c-s03-q017",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "C에서 ‘재귀’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "다른 자료형의 멤버를 한 객체에 묶는다"
+        },
+        {
+          "id": "b",
+          "text": "컴파일 전에 토큰을 바꾼다"
+        },
+        {
+          "id": "c",
+          "text": "함수가 종료 조건까지 자기 자신을 호출한다"
+        },
+        {
+          "id": "d",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다."
+    },
+    {
+      "id": "c-s03-q018",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "C에서 ‘함수 원형’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "명시하지 않은 다음 열거 값은 1 증가한다"
+        },
+        {
+          "id": "b",
+          "text": "기존 자료형의 별칭을 선언한다"
+        },
+        {
+          "id": "c",
+          "text": "함수의 반환형과 매개변수 형식을 미리 알린다"
+        },
+        {
+          "id": "d",
+          "text": "다른 자료형의 멤버를 한 객체에 묶는다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다."
+    },
+    {
+      "id": "c-s03-q019",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "C에서 ‘매크로 치환’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수의 반환형과 매개변수 형식을 미리 알린다"
+        },
+        {
+          "id": "b",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        },
+        {
+          "id": "c",
+          "text": "컴파일 전에 토큰을 바꾼다"
+        },
+        {
+          "id": "d",
+          "text": "함수가 종료 조건까지 자기 자신을 호출한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다."
+    },
+    {
+      "id": "c-s03-q020",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "C에서 ‘경계 검사’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "같은 배열 안에서 원소 단위 거리를 구한다"
+        },
+        {
+          "id": "b",
+          "text": "주소를 저장해 함수를 간접 호출한다"
+        },
+        {
+          "id": "c",
+          "text": "다른 자료형의 멤버를 한 객체에 묶는다"
+        },
+        {
+          "id": "d",
+          "text": "인덱스가 유효한지 검사한 후 접근한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다."
+    },
+    {
+      "id": "c-s03-q021",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 18 → 15, 21 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q022",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 10 → 13, 13 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q023",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "39"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "33"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q024",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 9 → 9, 12 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q025",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 16 → 15, 19 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q026",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 8 → 11, 11 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q027",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "121"
+        },
+        {
+          "id": "b",
+          "text": "120"
+        },
+        {
+          "id": "c",
+          "text": "125"
+        },
+        {
+          "id": "d",
+          "text": "123"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 15 → 120, 18 → 171 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q028",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q029",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "30"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 14 → 30, 17 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q030",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 6 → 0, 9 → 0 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q031",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "결과가 13일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 16 → 13, 19 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q032",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "결과가 11일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 8 → 11, 11 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q033",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "결과가 30일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q034",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "결과가 7일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q035",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "결과가 13일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 14 → 13, 17 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q036",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "결과가 9일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 6 → 9, 9 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q037",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "결과가 91일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 13 → 91, 16 → 136 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q038",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "결과가 7일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 5 → 7, 8 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q039",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "결과가 26일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 12 → 26, 15 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q040",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "결과가 0일 때 가능한 n은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 4 → 0, 7 → 0 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q041",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 11"
+        },
+        {
+          "id": "c",
+          "text": "16 → 15"
+        },
+        {
+          "id": "d",
+          "text": "15 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 14 → 11, 17 → 14 (입력 n → 결과). 올바른 대응은 14 → 11, 16 → 13, 17 → 14, 15 → 12이다."
+    },
+    {
+      "id": "c-s03-q042",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 12"
+        },
+        {
+          "id": "b",
+          "text": "7 → 13"
+        },
+        {
+          "id": "c",
+          "text": "6 → 13"
+        },
+        {
+          "id": "d",
+          "text": "8 → 13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 6 → 9, 9 → 12 (입력 n → 결과). 올바른 대응은 9 → 12, 8 → 11, 7 → 10, 6 → 9이다."
+    },
+    {
+      "id": "c-s03-q043",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 32"
+        },
+        {
+          "id": "b",
+          "text": "16 → 32"
+        },
+        {
+          "id": "c",
+          "text": "15 → 32"
+        },
+        {
+          "id": "d",
+          "text": "13 → 29"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 13 → 26, 16 → 32 (입력 n → 결과). 올바른 대응은 16 → 32, 15 → 30, 13 → 26, 14 → 28이다."
+    },
+    {
+      "id": "c-s03-q044",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 9"
+        },
+        {
+          "id": "b",
+          "text": "8 → 11"
+        },
+        {
+          "id": "c",
+          "text": "7 → 7"
+        },
+        {
+          "id": "d",
+          "text": "6 → 8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 5 → 5, 8 → 8 (입력 n → 결과). 올바른 대응은 7 → 7, 6 → 6, 8 → 8, 5 → 5이다."
+    },
+    {
+      "id": "c-s03-q045",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "12 → 13"
+        },
+        {
+          "id": "c",
+          "text": "13 → 12"
+        },
+        {
+          "id": "d",
+          "text": "14 → 16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 12 → 11, 15 → 14 (입력 n → 결과). 올바른 대응은 13 → 12, 12 → 11, 14 → 13, 15 → 14이다."
+    },
+    {
+      "id": "c-s03-q046",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 12"
+        },
+        {
+          "id": "b",
+          "text": "4 → 10"
+        },
+        {
+          "id": "c",
+          "text": "7 → 10"
+        },
+        {
+          "id": "d",
+          "text": "6 → 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 4 → 7, 7 → 10 (입력 n → 결과). 올바른 대응은 7 → 10, 6 → 9, 4 → 7, 5 → 8이다."
+    },
+    {
+      "id": "c-s03-q047",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 69"
+        },
+        {
+          "id": "b",
+          "text": "14 → 109"
+        },
+        {
+          "id": "c",
+          "text": "12 → 78"
+        },
+        {
+          "id": "d",
+          "text": "13 → 93"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 11 → 66, 14 → 105 (입력 n → 결과). 올바른 대응은 12 → 78, 13 → 91, 11 → 66, 14 → 105이다."
+    },
+    {
+      "id": "c-s03-q048",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 21"
+        },
+        {
+          "id": "b",
+          "text": "21 → 26"
+        },
+        {
+          "id": "c",
+          "text": "18 → 24"
+        },
+        {
+          "id": "d",
+          "text": "20 → 24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 18 → 20, 21 → 23 (입력 n → 결과). 올바른 대응은 19 → 21, 20 → 22, 21 → 23, 18 → 20이다."
+    },
+    {
+      "id": "c-s03-q049",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 24"
+        },
+        {
+          "id": "b",
+          "text": "11 → 27"
+        },
+        {
+          "id": "c",
+          "text": "13 → 32"
+        },
+        {
+          "id": "d",
+          "text": "12 → 26"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 10 → 22, 13 → 28 (입력 n → 결과). 올바른 대응은 12 → 26, 10 → 22, 11 → 24, 13 → 28이다."
+    },
+    {
+      "id": "c-s03-q050",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 21"
+        },
+        {
+          "id": "b",
+          "text": "19 → 21"
+        },
+        {
+          "id": "c",
+          "text": "20 → 24"
+        },
+        {
+          "id": "d",
+          "text": "17 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 17 → 17, 20 → 20 (입력 n → 결과). 올바른 대응은 17 → 17, 19 → 19, 18 → 18, 20 → 20이다."
+    },
+    {
+      "id": "c-s03-q051",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 12"
+        },
+        {
+          "id": "b",
+          "text": "15 → 12"
+        },
+        {
+          "id": "c",
+          "text": "13 → 10"
+        },
+        {
+          "id": "d",
+          "text": "12 → 9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 12 → 9, 15 → 12 (입력 n → 결과). 올바른 대응은 14 → 11, 13 → 10, 15 → 12, 12 → 9이다."
+    },
+    {
+      "id": "c-s03-q052",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 10"
+        },
+        {
+          "id": "b",
+          "text": "6 → 10"
+        },
+        {
+          "id": "c",
+          "text": "4 → 7"
+        },
+        {
+          "id": "d",
+          "text": "5 → 8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 4 → 7, 7 → 10 (입력 n → 결과). 올바른 대응은 6 → 9, 7 → 10, 5 → 8, 4 → 7이다."
+    },
+    {
+      "id": "c-s03-q053",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 22"
+        },
+        {
+          "id": "b",
+          "text": "14 → 28"
+        },
+        {
+          "id": "c",
+          "text": "12 → 24"
+        },
+        {
+          "id": "d",
+          "text": "13 → 27"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 13 → 26, 12 → 24, 11 → 22, 14 → 28이다."
+    },
+    {
+      "id": "c-s03-q054",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 18"
+        },
+        {
+          "id": "b",
+          "text": "19 → 19"
+        },
+        {
+          "id": "c",
+          "text": "20 → 20"
+        },
+        {
+          "id": "d",
+          "text": "21 → 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 18 → 18, 21 → 21 (입력 n → 결과). 올바른 대응은 21 → 21, 20 → 20, 19 → 19, 18 → 18이다."
+    },
+    {
+      "id": "c-s03-q055",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 13"
+        },
+        {
+          "id": "b",
+          "text": "11 → 10"
+        },
+        {
+          "id": "c",
+          "text": "12 → 11"
+        },
+        {
+          "id": "d",
+          "text": "10 → 9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 10 → 9, 13 → 12 (입력 n → 결과). 올바른 대응은 13 → 12, 12 → 11, 11 → 10, 10 → 9이다."
+    },
+    {
+      "id": "c-s03-q056",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 22"
+        },
+        {
+          "id": "b",
+          "text": "17 → 20"
+        },
+        {
+          "id": "c",
+          "text": "18 → 22"
+        },
+        {
+          "id": "d",
+          "text": "20 → 23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 17 → 20, 20 → 23 (입력 n → 결과). 올바른 대응은 18 → 21, 20 → 23, 17 → 20, 19 → 22이다."
+    },
+    {
+      "id": "c-s03-q057",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 66"
+        },
+        {
+          "id": "b",
+          "text": "12 → 78"
+        },
+        {
+          "id": "c",
+          "text": "10 → 56"
+        },
+        {
+          "id": "d",
+          "text": "9 → 45"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 9 → 45, 12 → 78 (입력 n → 결과). 올바른 대응은 10 → 55, 12 → 78, 11 → 66, 9 → 45이다."
+    },
+    {
+      "id": "c-s03-q058",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 20"
+        },
+        {
+          "id": "b",
+          "text": "19 → 21"
+        },
+        {
+          "id": "c",
+          "text": "18 → 20"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 16 → 18, 19 → 21 (입력 n → 결과). 올바른 대응은 17 → 19, 18 → 20, 16 → 18, 19 → 21이다."
+    },
+    {
+      "id": "c-s03-q059",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 22"
+        },
+        {
+          "id": "b",
+          "text": "8 → 18"
+        },
+        {
+          "id": "c",
+          "text": "9 → 21"
+        },
+        {
+          "id": "d",
+          "text": "11 → 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 8 → 18, 11 → 24 (입력 n → 결과). 올바른 대응은 9 → 20, 10 → 22, 8 → 18, 11 → 24이다."
+    },
+    {
+      "id": "c-s03-q060",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 18"
+        },
+        {
+          "id": "b",
+          "text": "16 → 16"
+        },
+        {
+          "id": "c",
+          "text": "15 → 15"
+        },
+        {
+          "id": "d",
+          "text": "18 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 15 → 15, 18 → 18 (입력 n → 결과). 올바른 대응은 17 → 17, 15 → 15, 16 → 16, 18 → 18이다."
+    },
+    {
+      "id": "c-s03-q061",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 10"
+        },
+        {
+          "id": "b",
+          "text": "6, 11"
+        },
+        {
+          "id": "c",
+          "text": "7, 9"
+        },
+        {
+          "id": "d",
+          "text": "8, 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 10 → 7, 13 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q062",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 22"
+        },
+        {
+          "id": "b",
+          "text": "21, 23"
+        },
+        {
+          "id": "c",
+          "text": "20, 23"
+        },
+        {
+          "id": "d",
+          "text": "19, 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q063",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 23"
+        },
+        {
+          "id": "b",
+          "text": "18, 24"
+        },
+        {
+          "id": "c",
+          "text": "19, 24"
+        },
+        {
+          "id": "d",
+          "text": "17, 25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q064",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 20"
+        },
+        {
+          "id": "b",
+          "text": "16, 19"
+        },
+        {
+          "id": "c",
+          "text": "17, 19"
+        },
+        {
+          "id": "d",
+          "text": "16, 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 16 → 16, 19 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q065",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 10"
+        },
+        {
+          "id": "b",
+          "text": "6, 11"
+        },
+        {
+          "id": "c",
+          "text": "8, 10"
+        },
+        {
+          "id": "d",
+          "text": "7, 9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 8 → 7, 11 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q066",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 21"
+        },
+        {
+          "id": "b",
+          "text": "18, 20"
+        },
+        {
+          "id": "c",
+          "text": "18, 21"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 15 → 18, 18 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q067",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29, 55"
+        },
+        {
+          "id": "b",
+          "text": "28, 55"
+        },
+        {
+          "id": "c",
+          "text": "27, 56"
+        },
+        {
+          "id": "d",
+          "text": "28, 54"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 7 → 28, 10 → 55 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q068",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 20"
+        },
+        {
+          "id": "b",
+          "text": "16, 18"
+        },
+        {
+          "id": "c",
+          "text": "17, 19"
+        },
+        {
+          "id": "d",
+          "text": "16, 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q069",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 19"
+        },
+        {
+          "id": "b",
+          "text": "13, 21"
+        },
+        {
+          "id": "c",
+          "text": "14, 20"
+        },
+        {
+          "id": "d",
+          "text": "15, 20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 6 → 14, 9 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q070",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 16"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "c-s03-q071",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 8 → 5, 11 → 8 (입력 n → 결과). 8 − 5 = 3."
+    },
+    {
+      "id": "c-s03-q072",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 15 → 18, 18 → 21 (입력 n → 결과). 21 − 18 = 3."
+    },
+    {
+      "id": "c-s03-q073",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 7 → 14, 10 → 20 (입력 n → 결과). 20 − 14 = 6."
+    },
+    {
+      "id": "c-s03-q074",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 14 → 14, 17 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "c-s03-q075",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 6 → 5, 9 → 8 (입력 n → 결과). 8 − 5 = 3."
+    },
+    {
+      "id": "c-s03-q076",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 13 → 16, 16 → 19 (입력 n → 결과). 19 − 16 = 3."
+    },
+    {
+      "id": "c-s03-q077",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "26"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 5 → 15, 8 → 36 (입력 n → 결과). 36 − 15 = 21."
+    },
+    {
+      "id": "c-s03-q078",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 12 → 14, 15 → 17 (입력 n → 결과). 17 − 14 = 3."
+    },
+    {
+      "id": "c-s03-q079",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 4 → 10, 7 → 16 (입력 n → 결과). 16 − 10 = 6."
+    },
+    {
+      "id": "c-s03-q080",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 11 → 11, 14 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "c-s03-q081",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 6일 때 결과를 2로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 6 → 3, 9 → 6 (입력 n → 결과). 3 − (2) = 1."
+    },
+    {
+      "id": "c-s03-q082",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 13일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 13 → 16, 16 → 19 (입력 n → 결과). 16 − (18) = -2."
+    },
+    {
+      "id": "c-s03-q083",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 5일 때 결과를 7로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 5 → 10, 8 → 16 (입력 n → 결과). 10 − (7) = 3."
+    },
+    {
+      "id": "c-s03-q084",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 12일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-4"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 12 → 12, 15 → 15 (입력 n → 결과). 12 − (16) = -4."
+    },
+    {
+      "id": "c-s03-q085",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 4일 때 결과를 -2로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 4 → 3, 7 → 6 (입력 n → 결과). 3 − (-2) = 5."
+    },
+    {
+      "id": "c-s03-q086",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 11일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 11 → 14, 14 → 17 (입력 n → 결과). 14 − (15) = -1."
+    },
+    {
+      "id": "c-s03-q087",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 18일 때 결과를 169로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 18 → 171, 21 → 231 (입력 n → 결과). 171 − (169) = 2."
+    },
+    {
+      "id": "c-s03-q088",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 10일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 10 → 12, 13 → 15 (입력 n → 결과). 12 − (15) = -3."
+    },
+    {
+      "id": "c-s03-q089",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 17일 때 결과를 32로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 17 → 36, 20 → 42 (입력 n → 결과). 36 − (32) = 4."
+    },
+    {
+      "id": "c-s03-q090",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 9일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 9 → 0, 12 → 12 (입력 n → 결과). 0 − (5) = -5."
+    },
+    {
+      "id": "c-s03-q091",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nstruct P{int x,y;} p={n,3}; printf(\"%d\", p.x-p.y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "struct — 다른 자료형의 멤버를 한 객체에 묶는다. 4 → 1, 7 → 4 (입력 n → 결과). 1 + 4 = 5."
+    },
+    {
+      "id": "c-s03-q092",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nenum E{A=2,B}; printf(\"%d\", n+B);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "32"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "36"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "enum — 명시하지 않은 다음 열거 값은 1 증가한다. 11 → 14, 14 → 17 (입력 n → 결과). 14 + 17 = 31."
+    },
+    {
+      "id": "c-s03-q093",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\ntypedef int Count; Count x=n; printf(\"%d\", x*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "80"
+        },
+        {
+          "id": "b",
+          "text": "78"
+        },
+        {
+          "id": "c",
+          "text": "77"
+        },
+        {
+          "id": "d",
+          "text": "83"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "typedef — 기존 자료형의 별칭을 선언한다. 18 → 36, 21 → 42 (입력 n → 결과). 36 + 42 = 78."
+    },
+    {
+      "id": "c-s03-q094",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint *p=calloc(n,sizeof *p); printf(\"%d\", p[0]+n); free(p);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "25"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "calloc — 동적 저장 공간의 모든 비트를 0으로 채운다. 10 → 10, 13 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "c-s03-q095",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[32]; printf(\"%d\", (int)(&a[n]-&a[1]));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "40"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "포인터 차 — 같은 배열 안에서 원소 단위 거리를 구한다. 17 → 16, 20 → 19 (입력 n → 결과). 16 + 19 = 35."
+    },
+    {
+      "id": "c-s03-q096",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint f(int x){return x+3;}\n// main 내부\nint (*p)(int)=f; printf(\"%d\", p(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 포인터 — 주소를 저장해 함수를 간접 호출한다. 9 → 12, 12 → 15 (입력 n → 결과). 12 + 15 = 27."
+    },
+    {
+      "id": "c-s03-q097",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint sum(int x){return x?x+sum(x-1):0;}\n// main 내부\nprintf(\"%d\", sum(n));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "325"
+        },
+        {
+          "id": "b",
+          "text": "329"
+        },
+        {
+          "id": "c",
+          "text": "328"
+        },
+        {
+          "id": "d",
+          "text": "326"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "재귀 — 함수가 종료 조건까지 자기 자신을 호출한다. 16 → 136, 19 → 190 (입력 n → 결과). 136 + 190 = 326."
+    },
+    {
+      "id": "c-s03-q098",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint abs(int); printf(\"%d\", abs(-n)+2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 원형 — 함수의 반환형과 매개변수 형식을 미리 알린다. 8 → 10, 11 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "c-s03-q099",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\n#define DOUBLE(x) ((x)+(x))\nprintf(\"%d\", DOUBLE(n+1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "69"
+        },
+        {
+          "id": "b",
+          "text": "71"
+        },
+        {
+          "id": "c",
+          "text": "70"
+        },
+        {
+          "id": "d",
+          "text": "75"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "매크로 치환 — 컴파일 전에 토큰을 바꾼다. 15 → 32, 18 → 38 (입력 n → 결과). 32 + 38 = 70."
+    },
+    {
+      "id": "c-s03-q100",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 헤더는 포함되며 메모리 및 파일 작업은 성공한다.\nint a[10]={0}; printf(\"%d\", n<10?a[n]:n);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "경계 검사 — 인덱스가 유효한지 검사한 후 접근한다. 7 → 0, 10 → 10 (입력 n → 결과). 0 + 10 = 10."
+    }
+  ]
+}

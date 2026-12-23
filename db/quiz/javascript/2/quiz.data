@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "javascript",
+  "stage": 2,
+  "questions": [
+    {
+      "id": "javascript-s02-q001",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 배열의 마지막 원소에 접근한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "splice"
+        },
+        {
+          "id": "b",
+          "text": "at(-1)"
+        },
+        {
+          "id": "c",
+          "text": "Object.keys"
+        },
+        {
+          "id": "d",
+          "text": "스프레드 문법"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다."
+    },
+    {
+      "id": "javascript-s02-q002",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "filter"
+        },
+        {
+          "id": "b",
+          "text": "splice"
+        },
+        {
+          "id": "c",
+          "text": "옵셔널 체이닝"
+        },
+        {
+          "id": "d",
+          "text": "at(-1)"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다."
+    },
+    {
+      "id": "javascript-s02-q003",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "reduce"
+        },
+        {
+          "id": "b",
+          "text": "filter"
+        },
+        {
+          "id": "c",
+          "text": "Set"
+        },
+        {
+          "id": "d",
+          "text": "Object.keys"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다."
+    },
+    {
+      "id": "javascript-s02-q004",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "reduce"
+        },
+        {
+          "id": "b",
+          "text": "at(-1)"
+        },
+        {
+          "id": "c",
+          "text": "Object.keys"
+        },
+        {
+          "id": "d",
+          "text": "filter"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다."
+    },
+    {
+      "id": "javascript-s02-q005",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 속성 이름에 대응하는 지역 변수를 추출한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "map"
+        },
+        {
+          "id": "b",
+          "text": "at(-1)"
+        },
+        {
+          "id": "c",
+          "text": "객체 구조 분해"
+        },
+        {
+          "id": "d",
+          "text": "Object.keys"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다."
+    },
+    {
+      "id": "javascript-s02-q006",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 중복되지 않는 값의 집합을 관리한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Set"
+        },
+        {
+          "id": "b",
+          "text": "Object.keys"
+        },
+        {
+          "id": "c",
+          "text": "filter"
+        },
+        {
+          "id": "d",
+          "text": "객체 구조 분해"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다."
+    },
+    {
+      "id": "javascript-s02-q007",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 이터러블 원소를 배열 리터럴 안에 펼친다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Object.keys"
+        },
+        {
+          "id": "b",
+          "text": "Set"
+        },
+        {
+          "id": "c",
+          "text": "splice"
+        },
+        {
+          "id": "d",
+          "text": "스프레드 문법"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다."
+    },
+    {
+      "id": "javascript-s02-q008",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 대상이 null 또는 undefined이면 속성 접근을 단락한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스프레드 문법"
+        },
+        {
+          "id": "b",
+          "text": "map"
+        },
+        {
+          "id": "c",
+          "text": "옵셔널 체이닝"
+        },
+        {
+          "id": "d",
+          "text": "객체 구조 분해"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다."
+    },
+    {
+      "id": "javascript-s02-q009",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 조건을 통과한 원소들로 배열을 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "스프레드 문법"
+        },
+        {
+          "id": "b",
+          "text": "옵셔널 체이닝"
+        },
+        {
+          "id": "c",
+          "text": "at(-1)"
+        },
+        {
+          "id": "d",
+          "text": "filter"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다."
+    },
+    {
+      "id": "javascript-s02-q010",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 배열의 각 원소를 변환한 결과 배열을 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "map"
+        },
+        {
+          "id": "b",
+          "text": "reduce"
+        },
+        {
+          "id": "c",
+          "text": "옵셔널 체이닝"
+        },
+        {
+          "id": "d",
+          "text": "Set"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다."
+    },
+    {
+      "id": "javascript-s02-q011",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "JavaScript에서 ‘at(-1)’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이터러블 원소를 배열 리터럴 안에 펼친다"
+        },
+        {
+          "id": "b",
+          "text": "배열의 마지막 원소에 접근한다"
+        },
+        {
+          "id": "c",
+          "text": "조건을 통과한 원소들로 배열을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "대상이 null 또는 undefined이면 속성 접근을 단락한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다."
+    },
+    {
+      "id": "javascript-s02-q012",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "JavaScript에서 ‘splice’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "조건을 통과한 원소들로 배열을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "속성 이름에 대응하는 지역 변수를 추출한다"
+        },
+        {
+          "id": "c",
+          "text": "이터러블 원소를 배열 리터럴 안에 펼친다"
+        },
+        {
+          "id": "d",
+          "text": "원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다."
+    },
+    {
+      "id": "javascript-s02-q013",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "JavaScript에서 ‘reduce’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "대상이 null 또는 undefined이면 속성 접근을 단락한다"
+        },
+        {
+          "id": "b",
+          "text": "배열의 각 원소를 변환한 결과 배열을 만든다"
+        },
+        {
+          "id": "c",
+          "text": "속성 이름에 대응하는 지역 변수를 추출한다"
+        },
+        {
+          "id": "d",
+          "text": "이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다."
+    },
+    {
+      "id": "javascript-s02-q014",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "JavaScript에서 ‘Object.keys’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "중복되지 않는 값의 집합을 관리한다"
+        },
+        {
+          "id": "b",
+          "text": "배열의 각 원소를 변환한 결과 배열을 만든다"
+        },
+        {
+          "id": "c",
+          "text": "이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "객체 자신의 열거 가능한 문자열 키를 배열로 반환한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다."
+    },
+    {
+      "id": "javascript-s02-q015",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "JavaScript에서 ‘객체 구조 분해’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "중복되지 않는 값의 집합을 관리한다"
+        },
+        {
+          "id": "b",
+          "text": "속성 이름에 대응하는 지역 변수를 추출한다"
+        },
+        {
+          "id": "c",
+          "text": "이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "배열의 마지막 원소에 접근한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다."
+    },
+    {
+      "id": "javascript-s02-q016",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "JavaScript에서 ‘Set’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "대상이 null 또는 undefined이면 속성 접근을 단락한다"
+        },
+        {
+          "id": "b",
+          "text": "조건을 통과한 원소들로 배열을 만든다"
+        },
+        {
+          "id": "c",
+          "text": "이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "중복되지 않는 값의 집합을 관리한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다."
+    },
+    {
+      "id": "javascript-s02-q017",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "JavaScript에서 ‘스프레드 문법’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이터러블 원소를 배열 리터럴 안에 펼친다"
+        },
+        {
+          "id": "b",
+          "text": "배열의 마지막 원소에 접근한다"
+        },
+        {
+          "id": "c",
+          "text": "중복되지 않는 값의 집합을 관리한다"
+        },
+        {
+          "id": "d",
+          "text": "배열의 각 원소를 변환한 결과 배열을 만든다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다."
+    },
+    {
+      "id": "javascript-s02-q018",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "JavaScript에서 ‘옵셔널 체이닝’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이터러블 원소를 배열 리터럴 안에 펼친다"
+        },
+        {
+          "id": "b",
+          "text": "배열의 마지막 원소에 접근한다"
+        },
+        {
+          "id": "c",
+          "text": "속성 이름에 대응하는 지역 변수를 추출한다"
+        },
+        {
+          "id": "d",
+          "text": "대상이 null 또는 undefined이면 속성 접근을 단락한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다."
+    },
+    {
+      "id": "javascript-s02-q019",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "JavaScript에서 ‘filter’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "배열의 각 원소를 변환한 결과 배열을 만든다"
+        },
+        {
+          "id": "c",
+          "text": "조건을 통과한 원소들로 배열을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "배열의 마지막 원소에 접근한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다."
+    },
+    {
+      "id": "javascript-s02-q020",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "JavaScript에서 ‘map’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다"
+        },
+        {
+          "id": "b",
+          "text": "이터러블 원소를 배열 리터럴 안에 펼친다"
+        },
+        {
+          "id": "c",
+          "text": "배열의 각 원소를 변환한 결과 배열을 만든다"
+        },
+        {
+          "id": "d",
+          "text": "중복되지 않는 값의 집합을 관리한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다."
+    },
+    {
+      "id": "javascript-s02-q021",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 17 → 21, 20 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q022",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 9 → 12, 12 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q023",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "97"
+        },
+        {
+          "id": "b",
+          "text": "98"
+        },
+        {
+          "id": "c",
+          "text": "99"
+        },
+        {
+          "id": "d",
+          "text": "96"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 16 → 96, 19 → 114 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q024",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q025",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "27"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "25"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 15 → 22, 18 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q026",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q027",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 14 → 30, 17 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q028",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 6 → 14, 9 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q029",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 13일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 13 → 15, 16 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q030",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 5일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 5 → 20, 8 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q031",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q032",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 7 → 10, 10 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q033",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "결과가 84일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 14 → 84, 17 → 102 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q034",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q035",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "결과가 20일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 13 → 20, 16 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q036",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "결과가 5일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 5 → 5, 8 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q037",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "결과가 26일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 12 → 26, 15 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q038",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 4 → 12, 7 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q039",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "결과가 13일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 11 → 13, 14 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q040",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "결과가 72일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 18 → 72, 21 → 84 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q041",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 17"
+        },
+        {
+          "id": "b",
+          "text": "16 → 23"
+        },
+        {
+          "id": "c",
+          "text": "14 → 22"
+        },
+        {
+          "id": "d",
+          "text": "15 → 21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 13 → 17, 16 → 20 (입력 n → 결과). 올바른 대응은 13 → 17, 15 → 19, 16 → 20, 14 → 18이다."
+    },
+    {
+      "id": "javascript-s02-q042",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 11"
+        },
+        {
+          "id": "b",
+          "text": "6 → 13"
+        },
+        {
+          "id": "c",
+          "text": "7 → 10"
+        },
+        {
+          "id": "d",
+          "text": "8 → 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 5 → 8, 8 → 11 (입력 n → 결과). 올바른 대응은 7 → 10, 8 → 11, 5 → 8, 6 → 9이다."
+    },
+    {
+      "id": "javascript-s02-q043",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 94"
+        },
+        {
+          "id": "b",
+          "text": "14 → 84"
+        },
+        {
+          "id": "c",
+          "text": "12 → 74"
+        },
+        {
+          "id": "d",
+          "text": "13 → 81"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 12 → 72, 15 → 90 (입력 n → 결과). 올바른 대응은 14 → 84, 12 → 72, 13 → 78, 15 → 90이다."
+    },
+    {
+      "id": "javascript-s02-q044",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 12"
+        },
+        {
+          "id": "b",
+          "text": "6 → 16"
+        },
+        {
+          "id": "c",
+          "text": "4 → 8"
+        },
+        {
+          "id": "d",
+          "text": "7 → 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 4 → 8, 5 → 10, 7 → 14, 6 → 12이다."
+    },
+    {
+      "id": "javascript-s02-q045",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 21"
+        },
+        {
+          "id": "b",
+          "text": "11 → 21"
+        },
+        {
+          "id": "c",
+          "text": "14 → 21"
+        },
+        {
+          "id": "d",
+          "text": "13 → 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 11 → 18, 14 → 21 (입력 n → 결과). 올바른 대응은 14 → 21, 12 → 19, 11 → 18, 13 → 20이다."
+    },
+    {
+      "id": "javascript-s02-q046",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 22"
+        },
+        {
+          "id": "b",
+          "text": "21 → 23"
+        },
+        {
+          "id": "c",
+          "text": "19 → 22"
+        },
+        {
+          "id": "d",
+          "text": "20 → 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 18 → 18, 21 → 21 (입력 n → 결과). 올바른 대응은 20 → 20, 21 → 21, 19 → 19, 18 → 18이다."
+    },
+    {
+      "id": "javascript-s02-q047",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 26"
+        },
+        {
+          "id": "b",
+          "text": "10 → 26"
+        },
+        {
+          "id": "c",
+          "text": "13 → 30"
+        },
+        {
+          "id": "d",
+          "text": "11 → 27"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 10 → 22, 13 → 28 (입력 n → 결과). 올바른 대응은 12 → 26, 13 → 28, 11 → 24, 10 → 22이다."
+    },
+    {
+      "id": "javascript-s02-q048",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 28"
+        },
+        {
+          "id": "b",
+          "text": "18 → 26"
+        },
+        {
+          "id": "c",
+          "text": "20 → 30"
+        },
+        {
+          "id": "d",
+          "text": "19 → 31"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 17 → 25, 20 → 28 (입력 n → 결과). 올바른 대응은 18 → 26, 20 → 28, 17 → 25, 19 → 27이다."
+    },
+    {
+      "id": "javascript-s02-q049",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "9 → 13"
+        },
+        {
+          "id": "c",
+          "text": "11 → 17"
+        },
+        {
+          "id": "d",
+          "text": "10 → 15"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 9 → 11, 12 → 14 (입력 n → 결과). 올바른 대응은 12 → 14, 9 → 11, 10 → 12, 11 → 13이다."
+    },
+    {
+      "id": "javascript-s02-q050",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 64"
+        },
+        {
+          "id": "b",
+          "text": "19 → 79"
+        },
+        {
+          "id": "c",
+          "text": "18 → 74"
+        },
+        {
+          "id": "d",
+          "text": "17 → 72"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 16 → 64, 19 → 76 (입력 n → 결과). 올바른 대응은 16 → 64, 18 → 72, 19 → 76, 17 → 68이다."
+    },
+    {
+      "id": "javascript-s02-q051",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 16"
+        },
+        {
+          "id": "b",
+          "text": "11 → 16"
+        },
+        {
+          "id": "c",
+          "text": "13 → 17"
+        },
+        {
+          "id": "d",
+          "text": "14 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 11 → 15, 14 → 18 (입력 n → 결과). 올바른 대응은 11 → 15, 13 → 17, 14 → 18, 12 → 16이다."
+    },
+    {
+      "id": "javascript-s02-q052",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 24"
+        },
+        {
+          "id": "b",
+          "text": "18 → 21"
+        },
+        {
+          "id": "c",
+          "text": "20 → 24"
+        },
+        {
+          "id": "d",
+          "text": "19 → 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 18 → 21, 21 → 24 (입력 n → 결과). 올바른 대응은 20 → 23, 18 → 21, 21 → 24, 19 → 22이다."
+    },
+    {
+      "id": "javascript-s02-q053",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 72"
+        },
+        {
+          "id": "b",
+          "text": "11 → 67"
+        },
+        {
+          "id": "c",
+          "text": "10 → 60"
+        },
+        {
+          "id": "d",
+          "text": "13 → 78"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 10 → 60, 13 → 78 (입력 n → 결과). 올바른 대응은 11 → 66, 13 → 78, 12 → 72, 10 → 60이다."
+    },
+    {
+      "id": "javascript-s02-q054",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 38"
+        },
+        {
+          "id": "b",
+          "text": "20 → 40"
+        },
+        {
+          "id": "c",
+          "text": "18 → 36"
+        },
+        {
+          "id": "d",
+          "text": "17 → 35"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 17 → 34, 20 → 40 (입력 n → 결과). 올바른 대응은 17 → 34, 19 → 38, 20 → 40, 18 → 36이다."
+    },
+    {
+      "id": "javascript-s02-q055",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 19"
+        },
+        {
+          "id": "b",
+          "text": "9 → 16"
+        },
+        {
+          "id": "c",
+          "text": "10 → 18"
+        },
+        {
+          "id": "d",
+          "text": "11 → 18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 9 → 16, 12 → 19 (입력 n → 결과). 올바른 대응은 10 → 17, 9 → 16, 12 → 19, 11 → 18이다."
+    },
+    {
+      "id": "javascript-s02-q056",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 20"
+        },
+        {
+          "id": "b",
+          "text": "17 → 17"
+        },
+        {
+          "id": "c",
+          "text": "18 → 18"
+        },
+        {
+          "id": "d",
+          "text": "16 → 16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 16 → 16, 19 → 19 (입력 n → 결과). 올바른 대응은 19 → 19, 16 → 16, 18 → 18, 17 → 17이다."
+    },
+    {
+      "id": "javascript-s02-q057",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 18"
+        },
+        {
+          "id": "b",
+          "text": "9 → 21"
+        },
+        {
+          "id": "c",
+          "text": "11 → 24"
+        },
+        {
+          "id": "d",
+          "text": "10 → 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 8 → 18, 11 → 24 (입력 n → 결과). 올바른 대응은 9 → 20, 11 → 24, 10 → 22, 8 → 18이다."
+    },
+    {
+      "id": "javascript-s02-q058",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 26"
+        },
+        {
+          "id": "b",
+          "text": "17 → 25"
+        },
+        {
+          "id": "c",
+          "text": "16 → 24"
+        },
+        {
+          "id": "d",
+          "text": "15 → 24"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 15 → 23, 18 → 26 (입력 n → 결과). 올바른 대응은 15 → 23, 17 → 25, 16 → 24, 18 → 26이다."
+    },
+    {
+      "id": "javascript-s02-q059",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 10"
+        },
+        {
+          "id": "b",
+          "text": "10 → 12"
+        },
+        {
+          "id": "c",
+          "text": "7 → 9"
+        },
+        {
+          "id": "d",
+          "text": "9 → 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 7 → 9, 10 → 12 (입력 n → 결과). 올바른 대응은 9 → 11, 8 → 10, 7 → 9, 10 → 12이다."
+    },
+    {
+      "id": "javascript-s02-q060",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 64"
+        },
+        {
+          "id": "b",
+          "text": "14 → 57"
+        },
+        {
+          "id": "c",
+          "text": "17 → 68"
+        },
+        {
+          "id": "d",
+          "text": "15 → 60"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 14 → 56, 17 → 68 (입력 n → 결과). 올바른 대응은 14 → 56, 16 → 64, 15 → 60, 17 → 68이다."
+    },
+    {
+      "id": "javascript-s02-q061",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 16"
+        },
+        {
+          "id": "b",
+          "text": "13, 16"
+        },
+        {
+          "id": "c",
+          "text": "12, 17"
+        },
+        {
+          "id": "d",
+          "text": "13, 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 9 → 13, 12 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q062",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 21"
+        },
+        {
+          "id": "b",
+          "text": "20, 22"
+        },
+        {
+          "id": "c",
+          "text": "18, 23"
+        },
+        {
+          "id": "d",
+          "text": "19, 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 16 → 19, 19 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q063",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48, 65"
+        },
+        {
+          "id": "b",
+          "text": "49, 66"
+        },
+        {
+          "id": "c",
+          "text": "48, 66"
+        },
+        {
+          "id": "d",
+          "text": "47, 67"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 8 → 48, 11 → 66 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q064",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30, 35"
+        },
+        {
+          "id": "b",
+          "text": "31, 36"
+        },
+        {
+          "id": "c",
+          "text": "30, 36"
+        },
+        {
+          "id": "d",
+          "text": "29, 37"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q065",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 18"
+        },
+        {
+          "id": "b",
+          "text": "14, 17"
+        },
+        {
+          "id": "c",
+          "text": "15, 17"
+        },
+        {
+          "id": "d",
+          "text": "14, 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 7 → 14, 10 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q066",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 18"
+        },
+        {
+          "id": "b",
+          "text": "15, 17"
+        },
+        {
+          "id": "c",
+          "text": "14, 17"
+        },
+        {
+          "id": "d",
+          "text": "14, 16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 14 → 14, 17 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q067",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14, 20"
+        },
+        {
+          "id": "b",
+          "text": "14, 19"
+        },
+        {
+          "id": "c",
+          "text": "13, 21"
+        },
+        {
+          "id": "d",
+          "text": "15, 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 6 → 14, 9 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q068",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21, 23"
+        },
+        {
+          "id": "b",
+          "text": "20, 25"
+        },
+        {
+          "id": "c",
+          "text": "21, 24"
+        },
+        {
+          "id": "d",
+          "text": "22, 24"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 13 → 21, 16 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q069",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6, 11"
+        },
+        {
+          "id": "b",
+          "text": "7, 9"
+        },
+        {
+          "id": "c",
+          "text": "8, 10"
+        },
+        {
+          "id": "d",
+          "text": "7, 10"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 5 → 7, 8 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q070",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n에 12, 15을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49, 60"
+        },
+        {
+          "id": "b",
+          "text": "48, 60"
+        },
+        {
+          "id": "c",
+          "text": "48, 59"
+        },
+        {
+          "id": "d",
+          "text": "47, 61"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 12 → 48, 15 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s02-q071",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 7 → 11, 10 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "javascript-s02-q072",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 14 → 17, 17 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "javascript-s02-q073",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "21"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 6 → 36, 9 → 54 (입력 n → 결과). 54 − 36 = 18."
+    },
+    {
+      "id": "javascript-s02-q074",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "javascript-s02-q075",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 5 → 12, 8 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "javascript-s02-q076",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 12 → 12, 15 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "javascript-s02-q077",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 4 → 10, 7 → 16 (입력 n → 결과). 16 − 10 = 6."
+    },
+    {
+      "id": "javascript-s02-q078",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 11 → 19, 14 → 22 (입력 n → 결과). 22 − 19 = 3."
+    },
+    {
+      "id": "javascript-s02-q079",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n을 18에서 21으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 18 → 20, 21 → 23 (입력 n → 결과). 23 − 20 = 3."
+    },
+    {
+      "id": "javascript-s02-q080",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n을 10에서 13으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 10 → 40, 13 → 52 (입력 n → 결과). 52 − 40 = 12."
+    },
+    {
+      "id": "javascript-s02-q081",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 5일 때 결과를 8로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 5 → 9, 8 → 12 (입력 n → 결과). 9 − (8) = 1."
+    },
+    {
+      "id": "javascript-s02-q082",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 12일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 12 → 15, 15 → 18 (입력 n → 결과). 15 − (17) = -2."
+    },
+    {
+      "id": "javascript-s02-q083",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 4일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 4 → 24, 7 → 42 (입력 n → 결과). 24 − (21) = 3."
+    },
+    {
+      "id": "javascript-s02-q084",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 11일 때 결과를 26로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 11 → 22, 14 → 28 (입력 n → 결과). 22 − (26) = -4."
+    },
+    {
+      "id": "javascript-s02-q085",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 18일 때 결과를 20로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 18 → 25, 21 → 28 (입력 n → 결과). 25 − (20) = 5."
+    },
+    {
+      "id": "javascript-s02-q086",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 10일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 10 → 10, 13 → 13 (입력 n → 결과). 10 − (11) = -1."
+    },
+    {
+      "id": "javascript-s02-q087",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 17일 때 결과를 34로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 17 → 36, 20 → 42 (입력 n → 결과). 36 − (34) = 2."
+    },
+    {
+      "id": "javascript-s02-q088",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 9일 때 결과를 20로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 9 → 17, 12 → 20 (입력 n → 결과). 17 − (20) = -3."
+    },
+    {
+      "id": "javascript-s02-q089",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 16일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 16 → 18, 19 → 21 (입력 n → 결과). 18 − (14) = 4."
+    },
+    {
+      "id": "javascript-s02-q090",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 8일 때 결과를 37로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 8 → 32, 11 → 44 (입력 n → 결과). 32 − (37) = -5."
+    },
+    {
+      "id": "javascript-s02-q091",
+      "lessonDays": [
+        11
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "52"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "47"
+        },
+        {
+          "id": "d",
+          "text": "50"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 18 → 22, 21 → 25 (입력 n → 결과). 22 + 25 = 47."
+    },
+    {
+      "id": "javascript-s02-q092",
+      "lessonDays": [
+        12
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 10 → 13, 13 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "javascript-s02-q093",
+      "lessonDays": [
+        13
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "221"
+        },
+        {
+          "id": "b",
+          "text": "224"
+        },
+        {
+          "id": "c",
+          "text": "222"
+        },
+        {
+          "id": "d",
+          "text": "223"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 17 → 102, 20 → 120 (입력 n → 결과). 102 + 120 = 222."
+    },
+    {
+      "id": "javascript-s02-q094",
+      "lessonDays": [
+        14
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "44"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "javascript-s02-q095",
+      "lessonDays": [
+        15
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49"
+        },
+        {
+          "id": "b",
+          "text": "51"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "54"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 16 → 23, 19 → 26 (입력 n → 결과). 23 + 26 = 49."
+    },
+    {
+      "id": "javascript-s02-q096",
+      "lessonDays": [
+        16
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 8 → 8, 11 → 11 (입력 n → 결과). 8 + 11 = 19."
+    },
+    {
+      "id": "javascript-s02-q097",
+      "lessonDays": [
+        17
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "70"
+        },
+        {
+          "id": "b",
+          "text": "71"
+        },
+        {
+          "id": "c",
+          "text": "72"
+        },
+        {
+          "id": "d",
+          "text": "73"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 15 → 32, 18 → 38 (입력 n → 결과). 32 + 38 = 70."
+    },
+    {
+      "id": "javascript-s02-q098",
+      "lessonDays": [
+        18
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33"
+        },
+        {
+          "id": "b",
+          "text": "38"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 7 → 15, 10 → 18 (입력 n → 결과). 15 + 18 = 33."
+    },
+    {
+      "id": "javascript-s02-q099",
+      "lessonDays": [
+        19
+      ],
+      "prompt": "n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "37"
+        },
+        {
+          "id": "d",
+          "text": "34"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 14 → 16, 17 → 19 (입력 n → 결과). 16 + 19 = 35."
+    },
+    {
+      "id": "javascript-s02-q100",
+      "lessonDays": [
+        20
+      ],
+      "prompt": "n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "65"
+        },
+        {
+          "id": "b",
+          "text": "62"
+        },
+        {
+          "id": "c",
+          "text": "60"
+        },
+        {
+          "id": "d",
+          "text": "59"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 6 → 24, 9 → 36 (입력 n → 결과). 24 + 36 = 60."
+    }
+  ]
+}

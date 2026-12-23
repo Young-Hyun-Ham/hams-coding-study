@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "javascript",
+  "stage": 3,
+  "questions": [
+    {
+      "id": "javascript-s03-q001",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 중괄호 안의 let 선언이 바깥 변수와 구별된다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "클로저"
+        },
+        {
+          "id": "b",
+          "text": "catch"
+        },
+        {
+          "id": "c",
+          "text": "블록 스코프"
+        },
+        {
+          "id": "d",
+          "text": "콜백"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다."
+    },
+    {
+      "id": "javascript-s03-q002",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Object.create"
+        },
+        {
+          "id": "b",
+          "text": "클로저"
+        },
+        {
+          "id": "c",
+          "text": "call"
+        },
+        {
+          "id": "d",
+          "text": "catch"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다."
+    },
+    {
+      "id": "javascript-s03-q003",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 호출 시 this와 인자들을 개별로 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "call"
+        },
+        {
+          "id": "b",
+          "text": "catch"
+        },
+        {
+          "id": "c",
+          "text": "콜백"
+        },
+        {
+          "id": "d",
+          "text": "클로저"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다."
+    },
+    {
+      "id": "javascript-s03-q004",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 다른 코드가 호출할 함수를 인자로 건넨다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "콜백"
+        },
+        {
+          "id": "b",
+          "text": "클로저"
+        },
+        {
+          "id": "c",
+          "text": "catch"
+        },
+        {
+          "id": "d",
+          "text": "함수 합성"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다."
+    },
+    {
+      "id": "javascript-s03-q005",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 한 함수의 반환값을 다음 함수의 입력으로 연결한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "블록 스코프"
+        },
+        {
+          "id": "b",
+          "text": "함수 합성"
+        },
+        {
+          "id": "c",
+          "text": "클로저"
+        },
+        {
+          "id": "d",
+          "text": "constructor"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다."
+    },
+    {
+      "id": "javascript-s03-q006",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 지정한 프로토타입을 가진 객체를 만든다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Object.create"
+        },
+        {
+          "id": "b",
+          "text": "클로저"
+        },
+        {
+          "id": "c",
+          "text": "콜백"
+        },
+        {
+          "id": "d",
+          "text": "기본 내보내기"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다."
+    },
+    {
+      "id": "javascript-s03-q007",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? new로 생성되는 인스턴스의 초기 상태를 설정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "constructor"
+        },
+        {
+          "id": "b",
+          "text": "Object.create"
+        },
+        {
+          "id": "c",
+          "text": "기본 내보내기"
+        },
+        {
+          "id": "d",
+          "text": "call"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다."
+    },
+    {
+      "id": "javascript-s03-q008",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 모듈에서 default로 노출하는 값을 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "함수 합성"
+        },
+        {
+          "id": "b",
+          "text": "기본 내보내기"
+        },
+        {
+          "id": "c",
+          "text": "catch"
+        },
+        {
+          "id": "d",
+          "text": "콜백"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다."
+    },
+    {
+      "id": "javascript-s03-q009",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? try 블록에서 던진 예외를 처리한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "블록 스코프"
+        },
+        {
+          "id": "b",
+          "text": "Object.create"
+        },
+        {
+          "id": "c",
+          "text": "call"
+        },
+        {
+          "id": "d",
+          "text": "catch"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다."
+    },
+    {
+      "id": "javascript-s03-q010",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "다음 설명에 맞는 JavaScript 개념은? 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "클로저"
+        },
+        {
+          "id": "b",
+          "text": "순수 함수"
+        },
+        {
+          "id": "c",
+          "text": "블록 스코프"
+        },
+        {
+          "id": "d",
+          "text": "기본 내보내기"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다."
+    },
+    {
+      "id": "javascript-s03-q011",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "JavaScript에서 ‘블록 스코프’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "중괄호 안의 let 선언이 바깥 변수와 구별된다"
+        },
+        {
+          "id": "b",
+          "text": "한 함수의 반환값을 다음 함수의 입력으로 연결한다"
+        },
+        {
+          "id": "c",
+          "text": "지정한 프로토타입을 가진 객체를 만든다"
+        },
+        {
+          "id": "d",
+          "text": "외부 함수의 실행이 끝나도 그 지역 변수에 접근한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다."
+    },
+    {
+      "id": "javascript-s03-q012",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "JavaScript에서 ‘클로저’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다"
+        },
+        {
+          "id": "b",
+          "text": "지정한 프로토타입을 가진 객체를 만든다"
+        },
+        {
+          "id": "c",
+          "text": "호출 시 this와 인자들을 개별로 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "외부 함수의 실행이 끝나도 그 지역 변수에 접근한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다."
+    },
+    {
+      "id": "javascript-s03-q013",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "JavaScript에서 ‘call’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "호출 시 this와 인자들을 개별로 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "모듈에서 default로 노출하는 값을 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "중괄호 안의 let 선언이 바깥 변수와 구별된다"
+        },
+        {
+          "id": "d",
+          "text": "외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다."
+    },
+    {
+      "id": "javascript-s03-q014",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "JavaScript에서 ‘콜백’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "외부 함수의 실행이 끝나도 그 지역 변수에 접근한다"
+        },
+        {
+          "id": "b",
+          "text": "다른 코드가 호출할 함수를 인자로 건넨다"
+        },
+        {
+          "id": "c",
+          "text": "new로 생성되는 인스턴스의 초기 상태를 설정한다"
+        },
+        {
+          "id": "d",
+          "text": "try 블록에서 던진 예외를 처리한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다."
+    },
+    {
+      "id": "javascript-s03-q015",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "JavaScript에서 ‘함수 합성’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "한 함수의 반환값을 다음 함수의 입력으로 연결한다"
+        },
+        {
+          "id": "b",
+          "text": "new로 생성되는 인스턴스의 초기 상태를 설정한다"
+        },
+        {
+          "id": "c",
+          "text": "모듈에서 default로 노출하는 값을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "호출 시 this와 인자들을 개별로 지정한다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다."
+    },
+    {
+      "id": "javascript-s03-q016",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "JavaScript에서 ‘Object.create’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "지정한 프로토타입을 가진 객체를 만든다"
+        },
+        {
+          "id": "b",
+          "text": "호출 시 this와 인자들을 개별로 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "모듈에서 default로 노출하는 값을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "다른 코드가 호출할 함수를 인자로 건넨다"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다."
+    },
+    {
+      "id": "javascript-s03-q017",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "JavaScript에서 ‘constructor’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "한 함수의 반환값을 다음 함수의 입력으로 연결한다"
+        },
+        {
+          "id": "b",
+          "text": "외부 함수의 실행이 끝나도 그 지역 변수에 접근한다"
+        },
+        {
+          "id": "c",
+          "text": "new로 생성되는 인스턴스의 초기 상태를 설정한다"
+        },
+        {
+          "id": "d",
+          "text": "외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다."
+    },
+    {
+      "id": "javascript-s03-q018",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "JavaScript에서 ‘기본 내보내기’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "new로 생성되는 인스턴스의 초기 상태를 설정한다"
+        },
+        {
+          "id": "b",
+          "text": "모듈에서 default로 노출하는 값을 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다"
+        },
+        {
+          "id": "d",
+          "text": "외부 함수의 실행이 끝나도 그 지역 변수에 접근한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다."
+    },
+    {
+      "id": "javascript-s03-q019",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "JavaScript에서 ‘catch’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "모듈에서 default로 노출하는 값을 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "new로 생성되는 인스턴스의 초기 상태를 설정한다"
+        },
+        {
+          "id": "c",
+          "text": "외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다"
+        },
+        {
+          "id": "d",
+          "text": "try 블록에서 던진 예외를 처리한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다."
+    },
+    {
+      "id": "javascript-s03-q020",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "JavaScript에서 ‘순수 함수’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "중괄호 안의 let 선언이 바깥 변수와 구별된다"
+        },
+        {
+          "id": "b",
+          "text": "try 블록에서 던진 예외를 처리한다"
+        },
+        {
+          "id": "c",
+          "text": "모듈에서 default로 노출하는 값을 지정한다"
+        },
+        {
+          "id": "d",
+          "text": "외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다."
+    },
+    {
+      "id": "javascript-s03-q021",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 18 → 18, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q022",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 10 → 19, 13 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q023",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "70"
+        },
+        {
+          "id": "b",
+          "text": "67"
+        },
+        {
+          "id": "c",
+          "text": "69"
+        },
+        {
+          "id": "d",
+          "text": "68"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 17 → 68, 20 → 80 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q024",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 9 → 19, 12 → 25 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q025",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "53"
+        },
+        {
+          "id": "b",
+          "text": "51"
+        },
+        {
+          "id": "c",
+          "text": "54"
+        },
+        {
+          "id": "d",
+          "text": "52"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 16 → 51, 19 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q026",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 8 → 12, 11 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q027",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q028",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 7 → 5, 10 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q029",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 14일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 14 → 20, 17 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q030",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 6일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "54"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "51"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 6 → 49, 9 → 100 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q031",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 16 → 16, 19 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q032",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 8 → 17, 11 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q033",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "결과가 60일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 15 → 60, 18 → 72 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q034",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "결과가 15일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 7 → 15, 10 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q035",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "결과가 45일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 14 → 45, 17 → 54 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q036",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "결과가 10일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 6 → 10, 9 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q037",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "결과가 26일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 13 → 26, 16 → 32 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q038",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "결과가 3일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 5 → 3, 8 → 6 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q039",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "결과가 18일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 12 → 18, 15 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q040",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "결과가 25일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 4 → 25, 7 → 64 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q041",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 18"
+        },
+        {
+          "id": "b",
+          "text": "17 → 20"
+        },
+        {
+          "id": "c",
+          "text": "16 → 16"
+        },
+        {
+          "id": "d",
+          "text": "15 → 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 14 → 14, 17 → 17 (입력 n → 결과). 올바른 대응은 16 → 16, 15 → 15, 17 → 17, 14 → 14이다."
+    },
+    {
+      "id": "javascript-s03-q042",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 20"
+        },
+        {
+          "id": "b",
+          "text": "6 → 18"
+        },
+        {
+          "id": "c",
+          "text": "8 → 21"
+        },
+        {
+          "id": "d",
+          "text": "7 → 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 6 → 15, 9 → 18 (입력 n → 결과). 올바른 대응은 7 → 16, 9 → 18, 6 → 15, 8 → 17이다."
+    },
+    {
+      "id": "javascript-s03-q043",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 68"
+        },
+        {
+          "id": "b",
+          "text": "14 → 58"
+        },
+        {
+          "id": "c",
+          "text": "13 → 55"
+        },
+        {
+          "id": "d",
+          "text": "15 → 60"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 13 → 52, 16 → 64 (입력 n → 결과). 올바른 대응은 15 → 60, 14 → 56, 13 → 52, 16 → 64이다."
+    },
+    {
+      "id": "javascript-s03-q044",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 11"
+        },
+        {
+          "id": "b",
+          "text": "6 → 17"
+        },
+        {
+          "id": "c",
+          "text": "8 → 19"
+        },
+        {
+          "id": "d",
+          "text": "7 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 5 → 11, 8 → 17 (입력 n → 결과). 올바른 대응은 5 → 11, 8 → 17, 7 → 15, 6 → 13이다."
+    },
+    {
+      "id": "javascript-s03-q045",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 43"
+        },
+        {
+          "id": "b",
+          "text": "14 → 48"
+        },
+        {
+          "id": "c",
+          "text": "15 → 48"
+        },
+        {
+          "id": "d",
+          "text": "13 → 44"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 12 → 39, 15 → 48 (입력 n → 결과). 올바른 대응은 15 → 48, 13 → 42, 14 → 45, 12 → 39이다."
+    },
+    {
+      "id": "javascript-s03-q046",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 12"
+        },
+        {
+          "id": "b",
+          "text": "5 → 9"
+        },
+        {
+          "id": "c",
+          "text": "7 → 14"
+        },
+        {
+          "id": "d",
+          "text": "4 → 12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 4 → 8, 7 → 11 (입력 n → 결과). 올바른 대응은 5 → 9, 6 → 10, 7 → 11, 4 → 8이다."
+    },
+    {
+      "id": "javascript-s03-q047",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 22"
+        },
+        {
+          "id": "b",
+          "text": "13 → 30"
+        },
+        {
+          "id": "c",
+          "text": "12 → 27"
+        },
+        {
+          "id": "d",
+          "text": "14 → 30"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 11 → 22, 14 → 28, 12 → 24, 13 → 26이다."
+    },
+    {
+      "id": "javascript-s03-q048",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 19"
+        },
+        {
+          "id": "b",
+          "text": "21 → 19"
+        },
+        {
+          "id": "c",
+          "text": "18 → 19"
+        },
+        {
+          "id": "d",
+          "text": "20 → 22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 18 → 16, 21 → 19 (입력 n → 결과). 올바른 대응은 21 → 19, 19 → 17, 18 → 16, 20 → 18이다."
+    },
+    {
+      "id": "javascript-s03-q049",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 19"
+        },
+        {
+          "id": "b",
+          "text": "11 → 19"
+        },
+        {
+          "id": "c",
+          "text": "10 → 19"
+        },
+        {
+          "id": "d",
+          "text": "12 → 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 10 → 16, 13 → 19 (입력 n → 결과). 올바른 대응은 13 → 19, 11 → 17, 10 → 16, 12 → 18이다."
+    },
+    {
+      "id": "javascript-s03-q050",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 441"
+        },
+        {
+          "id": "b",
+          "text": "19 → 403"
+        },
+        {
+          "id": "c",
+          "text": "17 → 328"
+        },
+        {
+          "id": "d",
+          "text": "18 → 363"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 17 → 324, 20 → 441 (입력 n → 결과). 올바른 대응은 20 → 441, 18 → 361, 19 → 400, 17 → 324이다."
+    },
+    {
+      "id": "javascript-s03-q051",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 13"
+        },
+        {
+          "id": "b",
+          "text": "15 → 15"
+        },
+        {
+          "id": "c",
+          "text": "14 → 14"
+        },
+        {
+          "id": "d",
+          "text": "13 → 13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 12 → 12, 15 → 15 (입력 n → 결과). 올바른 대응은 12 → 12, 14 → 14, 15 → 15, 13 → 13이다."
+    },
+    {
+      "id": "javascript-s03-q052",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4 → 13"
+        },
+        {
+          "id": "b",
+          "text": "6 → 15"
+        },
+        {
+          "id": "c",
+          "text": "5 → 14"
+        },
+        {
+          "id": "d",
+          "text": "7 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 4 → 13, 7 → 16 (입력 n → 결과). 올바른 대응은 7 → 16, 5 → 14, 4 → 13, 6 → 15이다."
+    },
+    {
+      "id": "javascript-s03-q053",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 57"
+        },
+        {
+          "id": "b",
+          "text": "12 → 48"
+        },
+        {
+          "id": "c",
+          "text": "11 → 44"
+        },
+        {
+          "id": "d",
+          "text": "13 → 52"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 11 → 44, 14 → 56 (입력 n → 결과). 올바른 대응은 14 → 56, 13 → 52, 12 → 48, 11 → 44이다."
+    },
+    {
+      "id": "javascript-s03-q054",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 37"
+        },
+        {
+          "id": "b",
+          "text": "20 → 41"
+        },
+        {
+          "id": "c",
+          "text": "21 → 44"
+        },
+        {
+          "id": "d",
+          "text": "19 → 39"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 18 → 37, 21 → 43 (입력 n → 결과). 올바른 대응은 21 → 43, 20 → 41, 19 → 39, 18 → 37이다."
+    },
+    {
+      "id": "javascript-s03-q055",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 42"
+        },
+        {
+          "id": "b",
+          "text": "10 → 33"
+        },
+        {
+          "id": "c",
+          "text": "12 → 39"
+        },
+        {
+          "id": "d",
+          "text": "11 → 37"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 10 → 33, 13 → 42 (입력 n → 결과). 올바른 대응은 11 → 36, 13 → 42, 12 → 39, 10 → 33이다."
+    },
+    {
+      "id": "javascript-s03-q056",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 22"
+        },
+        {
+          "id": "b",
+          "text": "19 → 23"
+        },
+        {
+          "id": "c",
+          "text": "20 → 24"
+        },
+        {
+          "id": "d",
+          "text": "18 → 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 17 → 21, 20 → 24 (입력 n → 결과). 올바른 대응은 17 → 21, 18 → 22, 19 → 23, 20 → 24이다."
+    },
+    {
+      "id": "javascript-s03-q057",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 19"
+        },
+        {
+          "id": "b",
+          "text": "10 → 20"
+        },
+        {
+          "id": "c",
+          "text": "12 → 24"
+        },
+        {
+          "id": "d",
+          "text": "11 → 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 9 → 18, 12 → 24 (입력 n → 결과). 올바른 대응은 9 → 18, 12 → 24, 11 → 22, 10 → 20이다."
+    },
+    {
+      "id": "javascript-s03-q058",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 15"
+        },
+        {
+          "id": "b",
+          "text": "18 → 16"
+        },
+        {
+          "id": "c",
+          "text": "19 → 18"
+        },
+        {
+          "id": "d",
+          "text": "16 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 16 → 14, 19 → 17 (입력 n → 결과). 올바른 대응은 19 → 17, 16 → 14, 18 → 16, 17 → 15이다."
+    },
+    {
+      "id": "javascript-s03-q059",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 17"
+        },
+        {
+          "id": "b",
+          "text": "10 → 16"
+        },
+        {
+          "id": "c",
+          "text": "9 → 16"
+        },
+        {
+          "id": "d",
+          "text": "8 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 8 → 14, 11 → 17 (입력 n → 결과). 올바른 대응은 9 → 15, 8 → 14, 11 → 17, 10 → 16이다."
+    },
+    {
+      "id": "javascript-s03-q060",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 362"
+        },
+        {
+          "id": "b",
+          "text": "16 → 289"
+        },
+        {
+          "id": "c",
+          "text": "17 → 324"
+        },
+        {
+          "id": "d",
+          "text": "15 → 256"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 15 → 256, 18 → 361 (입력 n → 결과). 올바른 대응은 18 → 361, 16 → 289, 15 → 256, 17 → 324이다."
+    },
+    {
+      "id": "javascript-s03-q061",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "10, 13"
+        },
+        {
+          "id": "c",
+          "text": "9, 14"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 10 → 10, 13 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q062",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "25, 30"
+        },
+        {
+          "id": "b",
+          "text": "27, 29"
+        },
+        {
+          "id": "c",
+          "text": "26, 28"
+        },
+        {
+          "id": "d",
+          "text": "26, 29"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 17 → 26, 20 → 29 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q063",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37, 48"
+        },
+        {
+          "id": "b",
+          "text": "36, 47"
+        },
+        {
+          "id": "c",
+          "text": "36, 48"
+        },
+        {
+          "id": "d",
+          "text": "35, 49"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 9 → 36, 12 → 48 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q064",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33, 38"
+        },
+        {
+          "id": "b",
+          "text": "32, 40"
+        },
+        {
+          "id": "c",
+          "text": "33, 39"
+        },
+        {
+          "id": "d",
+          "text": "34, 39"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 16 → 33, 19 → 39 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q065",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "28, 36"
+        },
+        {
+          "id": "b",
+          "text": "27, 36"
+        },
+        {
+          "id": "c",
+          "text": "26, 37"
+        },
+        {
+          "id": "d",
+          "text": "27, 35"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 8 → 27, 11 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q066",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 23"
+        },
+        {
+          "id": "b",
+          "text": "20, 22"
+        },
+        {
+          "id": "c",
+          "text": "19, 21"
+        },
+        {
+          "id": "d",
+          "text": "19, 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q067",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 21"
+        },
+        {
+          "id": "b",
+          "text": "15, 20"
+        },
+        {
+          "id": "c",
+          "text": "14, 20"
+        },
+        {
+          "id": "d",
+          "text": "14, 19"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q068",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 14"
+        },
+        {
+          "id": "b",
+          "text": "11, 16"
+        },
+        {
+          "id": "c",
+          "text": "13, 15"
+        },
+        {
+          "id": "d",
+          "text": "12, 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 14 → 12, 17 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q069",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "12, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 6 → 12, 9 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q070",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "197, 289"
+        },
+        {
+          "id": "b",
+          "text": "195, 290"
+        },
+        {
+          "id": "c",
+          "text": "196, 289"
+        },
+        {
+          "id": "d",
+          "text": "196, 288"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 13 → 196, 16 → 289 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s03-q071",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 8 → 8, 11 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "javascript-s03-q072",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 15 → 24, 18 → 27 (입력 n → 결과). 27 − 24 = 3."
+    },
+    {
+      "id": "javascript-s03-q073",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 7 → 28, 10 → 40 (입력 n → 결과). 40 − 28 = 12."
+    },
+    {
+      "id": "javascript-s03-q074",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 14 → 29, 17 → 35 (입력 n → 결과). 35 − 29 = 6."
+    },
+    {
+      "id": "javascript-s03-q075",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 6 → 21, 9 → 30 (입력 n → 결과). 30 − 21 = 9."
+    },
+    {
+      "id": "javascript-s03-q076",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 13 → 17, 16 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "javascript-s03-q077",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 5 → 10, 8 → 16 (입력 n → 결과). 16 − 10 = 6."
+    },
+    {
+      "id": "javascript-s03-q078",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 12 → 10, 15 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "javascript-s03-q079",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 4 → 10, 7 → 13 (입력 n → 결과). 13 − 10 = 3."
+    },
+    {
+      "id": "javascript-s03-q080",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n을 11에서 14으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "81"
+        },
+        {
+          "id": "b",
+          "text": "86"
+        },
+        {
+          "id": "c",
+          "text": "84"
+        },
+        {
+          "id": "d",
+          "text": "80"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 11 → 144, 14 → 225 (입력 n → 결과). 225 − 144 = 81."
+    },
+    {
+      "id": "javascript-s03-q081",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 6일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 6 → 6, 9 → 9 (입력 n → 결과). 6 − (5) = 1."
+    },
+    {
+      "id": "javascript-s03-q082",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 13일 때 결과를 24로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 13 → 22, 16 → 25 (입력 n → 결과). 22 − (24) = -2."
+    },
+    {
+      "id": "javascript-s03-q083",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 5일 때 결과를 17로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 5 → 20, 8 → 32 (입력 n → 결과). 20 − (17) = 3."
+    },
+    {
+      "id": "javascript-s03-q084",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 12일 때 결과를 29로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-5"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 12 → 25, 15 → 31 (입력 n → 결과). 25 − (29) = -4."
+    },
+    {
+      "id": "javascript-s03-q085",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 4일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 4 → 15, 7 → 24 (입력 n → 결과). 15 − (10) = 5."
+    },
+    {
+      "id": "javascript-s03-q086",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 11일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 11 → 15, 14 → 18 (입력 n → 결과). 15 − (16) = -1."
+    },
+    {
+      "id": "javascript-s03-q087",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 18일 때 결과를 34로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 18 → 36, 21 → 42 (입력 n → 결과). 36 − (34) = 2."
+    },
+    {
+      "id": "javascript-s03-q088",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 10일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 10 → 8, 13 → 11 (입력 n → 결과). 8 − (11) = -3."
+    },
+    {
+      "id": "javascript-s03-q089",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 17일 때 결과를 19로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 17 → 23, 20 → 26 (입력 n → 결과). 23 − (19) = 4."
+    },
+    {
+      "id": "javascript-s03-q090",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 9일 때 결과를 105로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-6"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 9 → 100, 12 → 169 (입력 n → 결과). 100 − (105) = -5."
+    },
+    {
+      "id": "javascript-s03-q091",
+      "lessonDays": [
+        21
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 4 → 4, 7 → 7 (입력 n → 결과). 4 + 7 = 11."
+    },
+    {
+      "id": "javascript-s03-q092",
+      "lessonDays": [
+        22
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "45"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "43"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 11 → 20, 14 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "javascript-s03-q093",
+      "lessonDays": [
+        23
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "159"
+        },
+        {
+          "id": "b",
+          "text": "156"
+        },
+        {
+          "id": "c",
+          "text": "161"
+        },
+        {
+          "id": "d",
+          "text": "155"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 18 → 72, 21 → 84 (입력 n → 결과). 72 + 84 = 156."
+    },
+    {
+      "id": "javascript-s03-q094",
+      "lessonDays": [
+        24
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "51"
+        },
+        {
+          "id": "b",
+          "text": "49"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 10 → 21, 13 → 27 (입력 n → 결과). 21 + 27 = 48."
+    },
+    {
+      "id": "javascript-s03-q095",
+      "lessonDays": [
+        25
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "120"
+        },
+        {
+          "id": "b",
+          "text": "122"
+        },
+        {
+          "id": "c",
+          "text": "116"
+        },
+        {
+          "id": "d",
+          "text": "117"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 17 → 54, 20 → 63 (입력 n → 결과). 54 + 63 = 117."
+    },
+    {
+      "id": "javascript-s03-q096",
+      "lessonDays": [
+        26
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "34"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 9 → 13, 12 → 16 (입력 n → 결과). 13 + 16 = 29."
+    },
+    {
+      "id": "javascript-s03-q097",
+      "lessonDays": [
+        27
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "70"
+        },
+        {
+          "id": "b",
+          "text": "69"
+        },
+        {
+          "id": "c",
+          "text": "73"
+        },
+        {
+          "id": "d",
+          "text": "71"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 16 → 32, 19 → 38 (입력 n → 결과). 32 + 38 = 70."
+    },
+    {
+      "id": "javascript-s03-q098",
+      "lessonDays": [
+        28
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 8 → 6, 11 → 9 (입력 n → 결과). 6 + 9 = 15."
+    },
+    {
+      "id": "javascript-s03-q099",
+      "lessonDays": [
+        29
+      ],
+      "prompt": "n이 15일 때와 18일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "50"
+        },
+        {
+          "id": "b",
+          "text": "48"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 15 → 21, 18 → 24 (입력 n → 결과). 21 + 24 = 45."
+    },
+    {
+      "id": "javascript-s03-q100",
+      "lessonDays": [
+        30
+      ],
+      "prompt": "n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "184"
+        },
+        {
+          "id": "b",
+          "text": "187"
+        },
+        {
+          "id": "c",
+          "text": "188"
+        },
+        {
+          "id": "d",
+          "text": "185"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 7 → 64, 10 → 121 (입력 n → 결과). 64 + 121 = 185."
+    }
+  ]
+}

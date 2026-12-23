@@ -1,0 +1,164 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(42rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--page-border);
+  border-radius: 1rem;
+  background: var(--surface);
+  color: var(--page-text);
+}
+
+.modal::backdrop {
+  background: rgb(2 6 23 / 70%);
+}
+.modal header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+.modal h2 {
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.body {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.body fieldset {
+  display: grid;
+  gap: 0.5rem;
+  min-width: 0;
+}
+.body legend {
+  margin-bottom: 0.5rem;
+}
+.body label {
+  display: flex;
+  gap: 0.65rem;
+  padding: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.body pre {
+  overflow: auto;
+  max-height: 15rem;
+  padding: 0.75rem;
+  background: var(--surface-soft);
+}
+.body footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.modal button,
+.body a {
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--page-border);
+  border-radius: 0.5rem;
+  background: var(--surface-soft);
+}
+.modal button:disabled {
+  opacity: 0.55;
+}
+.body {
+  grid-template-columns: minmax(0, 1fr);
+  overflow-wrap: anywhere;
+}
+.body .card {
+  position: relative;
+  cursor: pointer;
+  align-items: center;
+  min-height: 48px;
+  border: 1px solid var(--page-border);
+  border-radius: 14px;
+  background: var(--surface-soft);
+  padding: 0.85rem;
+  white-space: pre-wrap;
+}
+.card input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.card b {
+  border-radius: 8px;
+  padding: 0.25rem 0.55rem;
+  background: var(--surface);
+  color: var(--page-text);
+}
+.card small {
+  margin-left: auto;
+  color: var(--page-muted);
+}
+.card:has(:checked),
+.card:hover {
+  border-color: #0284c7;
+  background: color-mix(in srgb, #0284c7 12%, var(--surface));
+}
+.card:has(:checked) {
+  box-shadow: inset 0 0 0 1px #0284c7;
+}
+.card:has(:checked)::after {
+  content: "✓";
+  font-weight: bold;
+}
+.card:has(:focus-visible) {
+  outline: 3px solid #0ea5e9;
+  outline-offset: 2px;
+}
+.card[data-mark="right"] {
+  border-color: #10b981;
+  box-shadow: inset 0 0 0 1px #10b981;
+}
+.card[data-mark="wrong"] {
+  border-color: #f43f5e;
+  box-shadow: inset 0 0 0 1px #f43f5e;
+}
+.card:has(:disabled) {
+  cursor: default;
+}
+.body .wide {
+  grid-column: 1/-1;
+}
+.body .topic {
+  display: grid;
+}
+.topic input,
+.body article,
+.body details {
+  padding: 0.85rem;
+  border-radius: 12px;
+  border: 1px solid var(--page-border);
+  min-width: 0;
+}
+.body article,
+.body details {
+  display: grid;
+  gap: 0.7rem;
+  white-space: pre-wrap;
+}
+.body summary,
+.body button:enabled {
+  cursor: pointer;
+}
+.body footer {
+  justify-content: flex-end;
+}
+.body footer button:last-child {
+  background: #0369a1;
+  color: white;
+}
+.body button:hover:enabled {
+  border-color: #0284c7;
+}
+@media (min-width: 580px) {
+  .body .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

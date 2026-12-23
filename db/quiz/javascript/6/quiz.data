@@ -1,0 +1,2807 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "javascript",
+  "stage": 6,
+  "questions": [
+    {
+      "id": "javascript-s06-q001",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 할 일 협업 대시보드] JavaScript 모듈을 테스트한다. n이 16일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(n + 3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "console.log — 콘솔에 값을 기록한다. 16 → 19, 19 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q002",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 할 일 협업 자동화 도구] JavaScript 모듈을 테스트한다. 결과가 16일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x = n; x += 5; console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "let — 블록 안에 재할당 가능한 변수를 선언한다. 11 → 16, 14 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q003",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 할 일 협업 API 서비스] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Number(String(n) + \"2\"))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 92"
+        },
+        {
+          "id": "b",
+          "text": "6 → 64"
+        },
+        {
+          "id": "c",
+          "text": "8 → 86"
+        },
+        {
+          "id": "d",
+          "text": "7 → 75"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Number — 숫자 문자열을 수로 변환한다. 6 → 62, 9 → 92 (입력 n → 결과). 올바른 대응은 9 → 92, 6 → 62, 7 → 72, 8 → 82이다."
+    },
+    {
+      "id": "javascript-s06-q004",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 할 일 협업 분석 리포트] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(n ** 2 + 1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 290"
+        },
+        {
+          "id": "b",
+          "text": "19 → 362"
+        },
+        {
+          "id": "c",
+          "text": "18 → 326"
+        },
+        {
+          "id": "d",
+          "text": "16 → 257"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "** — 거듭제곱을 계산한다. 16 → 257, 19 → 362 (입력 n → 결과). 올바른 대응은 18 → 325, 16 → 257, 17 → 290, 19 → 362이다."
+    },
+    {
+      "id": "javascript-s06-q005",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 할 일 협업 운영 콘솔] JavaScript 모듈을 테스트한다. n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(\"ab\".repeat(n).length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23, 28"
+        },
+        {
+          "id": "b",
+          "text": "22, 27"
+        },
+        {
+          "id": "c",
+          "text": "22, 28"
+        },
+        {
+          "id": "d",
+          "text": "21, 29"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "repeat — 문자열을 정해진 횟수만큼 반복한다. 11 → 22, 14 → 28 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q006",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 상품 검색 대시보드] JavaScript 모듈을 테스트한다. n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(n % 2 ? n + 2 : n * 2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건 연산자 ?: — 조건에 따라 두 식 중 하나를 평가한다. 6 → 12, 9 → 11 (입력 n → 결과). 11 − 12 = -1."
+    },
+    {
+      "id": "javascript-s06-q007",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 상품 검색 자동화 도구] JavaScript 모듈을 테스트한다. n이 16일 때 결과를 134로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet s = 0; for(let i=1;i<=n;i++) s+=i; console.log(s)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "for — 초기식과 조건식, 증감식으로 반복을 제어한다. 16 → 136, 19 → 190 (입력 n → 결과). 136 − (134) = 2."
+    },
+    {
+      "id": "javascript-s06-q008",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 상품 검색 API 서비스] JavaScript 모듈을 테스트한다. n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(x){return x + 3} console.log(f(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "37"
+        },
+        {
+          "id": "d",
+          "text": "38"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "return — 호출자에게 함수의 결과를 돌려준다. 11 → 17, 14 → 20 (입력 n → 결과). 17 + 20 = 37."
+    },
+    {
+      "id": "javascript-s06-q009",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 상품 검색 분석 리포트] JavaScript 모듈을 테스트한다. n이 12일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x*3; console.log(f(n)-1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "37"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "화살표 함수 — => 기호로 함수를 정의한다. 12 → 35, 15 → 44 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q010",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 상품 검색 운영 콘솔] JavaScript 모듈을 테스트한다. 결과가 10일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Math.floor(n*1.5))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Math.floor — 주어진 값 이하의 가장 큰 정수를 구한다. 7 → 10, 10 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q011",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 대시보드] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 24"
+        },
+        {
+          "id": "b",
+          "text": "17 → 25"
+        },
+        {
+          "id": "c",
+          "text": "19 → 23"
+        },
+        {
+          "id": "d",
+          "text": "20 → 27"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 17 → 21, 20 → 24 (입력 n → 결과). 올바른 대응은 19 → 23, 18 → 22, 20 → 24, 17 → 21이다."
+    },
+    {
+      "id": "javascript-s06-q012",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 자동화 도구] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "13 → 17"
+        },
+        {
+          "id": "c",
+          "text": "12 → 15"
+        },
+        {
+          "id": "d",
+          "text": "14 → 17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 12 → 15, 15 → 18 (입력 n → 결과). 올바른 대응은 13 → 16, 15 → 18, 12 → 15, 14 → 17이다."
+    },
+    {
+      "id": "javascript-s06-q013",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 API 서비스] JavaScript 모듈을 테스트한다. n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42, 59"
+        },
+        {
+          "id": "b",
+          "text": "41, 61"
+        },
+        {
+          "id": "c",
+          "text": "42, 60"
+        },
+        {
+          "id": "d",
+          "text": "43, 60"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 7 → 42, 10 → 60 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q014",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 분석 리포트] JavaScript 모듈을 테스트한다. n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 17 → 34, 20 → 40 (입력 n → 결과). 40 − 34 = 6."
+    },
+    {
+      "id": "javascript-s06-q015",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 운영 콘솔] JavaScript 모듈을 테스트한다. n이 12일 때 결과를 14로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 12 → 19, 15 → 22 (입력 n → 결과). 19 − (14) = 5."
+    },
+    {
+      "id": "javascript-s06-q016",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 예약 관리 대시보드] JavaScript 모듈을 테스트한다. n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 7 → 7, 10 → 10 (입력 n → 결과). 7 + 10 = 17."
+    },
+    {
+      "id": "javascript-s06-q017",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 예약 관리 자동화 도구] JavaScript 모듈을 테스트한다. n이 8일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 8 → 18, 11 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q018",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 예약 관리 API 서비스] JavaScript 모듈을 테스트한다. 결과가 26일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 18 → 26, 21 → 29 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q019",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 예약 관리 분석 리포트] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 17"
+        },
+        {
+          "id": "b",
+          "text": "14 → 20"
+        },
+        {
+          "id": "c",
+          "text": "13 → 18"
+        },
+        {
+          "id": "d",
+          "text": "16 → 20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 13 → 15, 16 → 18 (입력 n → 결과). 올바른 대응은 15 → 17, 16 → 18, 13 → 15, 14 → 16이다."
+    },
+    {
+      "id": "javascript-s06-q020",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 예약 관리 운영 콘솔] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 40"
+        },
+        {
+          "id": "b",
+          "text": "9 → 37"
+        },
+        {
+          "id": "c",
+          "text": "11 → 44"
+        },
+        {
+          "id": "d",
+          "text": "8 → 32"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 8 → 32, 11 → 44 (입력 n → 결과). 올바른 대응은 9 → 36, 10 → 40, 8 → 32, 11 → 44이다."
+    },
+    {
+      "id": "javascript-s06-q021",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 대시보드] JavaScript 모듈을 테스트한다. n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18, 21"
+        },
+        {
+          "id": "b",
+          "text": "18, 20"
+        },
+        {
+          "id": "c",
+          "text": "19, 21"
+        },
+        {
+          "id": "d",
+          "text": "17, 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 18 → 18, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q022",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 자동화 도구] JavaScript 모듈을 테스트한다. n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 13 → 22, 16 → 25 (입력 n → 결과). 25 − 22 = 3."
+    },
+    {
+      "id": "javascript-s06-q023",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 API 서비스] JavaScript 모듈을 테스트한다. n이 8일 때 결과를 29로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 8 → 32, 11 → 44 (입력 n → 결과). 32 − (29) = 3."
+    },
+    {
+      "id": "javascript-s06-q024",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 분석 리포트] JavaScript 모듈을 테스트한다. n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "81"
+        },
+        {
+          "id": "b",
+          "text": "80"
+        },
+        {
+          "id": "c",
+          "text": "83"
+        },
+        {
+          "id": "d",
+          "text": "79"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 18 → 37, 21 → 43 (입력 n → 결과). 37 + 43 = 80."
+    },
+    {
+      "id": "javascript-s06-q025",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 운영 콘솔] JavaScript 모듈을 테스트한다. n이 4일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 4 → 15, 7 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q026",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 날씨 정보 대시보드] JavaScript 모듈을 테스트한다. 결과가 18일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 14 → 18, 17 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q027",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 날씨 정보 자동화 도구] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 24"
+        },
+        {
+          "id": "b",
+          "text": "9 → 21"
+        },
+        {
+          "id": "c",
+          "text": "10 → 22"
+        },
+        {
+          "id": "d",
+          "text": "11 → 26"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 9 → 18, 12 → 24 (입력 n → 결과). 올바른 대응은 12 → 24, 10 → 20, 9 → 18, 11 → 22이다."
+    },
+    {
+      "id": "javascript-s06-q028",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 날씨 정보 API 서비스] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 5"
+        },
+        {
+          "id": "b",
+          "text": "5 → 3"
+        },
+        {
+          "id": "c",
+          "text": "4 → 2"
+        },
+        {
+          "id": "d",
+          "text": "7 → 5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 4 → 2, 7 → 5 (입력 n → 결과). 올바른 대응은 6 → 4, 7 → 5, 4 → 2, 5 → 3이다."
+    },
+    {
+      "id": "javascript-s06-q029",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 날씨 정보 분석 리포트] JavaScript 모듈을 테스트한다. n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 22"
+        },
+        {
+          "id": "b",
+          "text": "21, 23"
+        },
+        {
+          "id": "c",
+          "text": "19, 24"
+        },
+        {
+          "id": "d",
+          "text": "20, 23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 14 → 20, 17 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q030",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 날씨 정보 운영 콘솔] JavaScript 모듈을 테스트한다. n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "69"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "71"
+        },
+        {
+          "id": "d",
+          "text": "70"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 9 → 100, 12 → 169 (입력 n → 결과). 169 − 100 = 69."
+    },
+    {
+      "id": "javascript-s06-q031",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 대시보드] JavaScript 모듈을 테스트한다. n이 4일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 4 → 12, 7 → 21 (입력 n → 결과). 12 − (11) = 1."
+    },
+    {
+      "id": "javascript-s06-q032",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 자동화 도구] JavaScript 모듈을 테스트한다. n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "36"
+        },
+        {
+          "id": "b",
+          "text": "33"
+        },
+        {
+          "id": "c",
+          "text": "34"
+        },
+        {
+          "id": "d",
+          "text": "38"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 14 → 15, 17 → 18 (입력 n → 결과). 15 + 18 = 33."
+    },
+    {
+      "id": "javascript-s06-q033",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 API 서비스] JavaScript 모듈을 테스트한다. n이 15일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 15 → 15, 18 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q034",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 분석 리포트] JavaScript 모듈을 테스트한다. 결과가 14일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "10"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 10 → 14, 13 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q035",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 운영 콘솔] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 19"
+        },
+        {
+          "id": "b",
+          "text": "5 → 14"
+        },
+        {
+          "id": "c",
+          "text": "7 → 16"
+        },
+        {
+          "id": "d",
+          "text": "6 → 12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 5 → 10, 8 → 16 (입력 n → 결과). 올바른 대응은 6 → 12, 7 → 14, 8 → 16, 5 → 10이다."
+    },
+    {
+      "id": "javascript-s06-q036",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 설문 조사 대시보드] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 19"
+        },
+        {
+          "id": "b",
+          "text": "18 → 22"
+        },
+        {
+          "id": "c",
+          "text": "17 → 20"
+        },
+        {
+          "id": "d",
+          "text": "15 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 15 → 18, 18 → 21 (입력 n → 결과). 올바른 대응은 18 → 21, 17 → 20, 16 → 19, 15 → 18이다."
+    },
+    {
+      "id": "javascript-s06-q037",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 설문 조사 자동화 도구] JavaScript 모듈을 테스트한다. n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49, 66"
+        },
+        {
+          "id": "b",
+          "text": "50, 65"
+        },
+        {
+          "id": "c",
+          "text": "50, 64"
+        },
+        {
+          "id": "d",
+          "text": "51, 65"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 10 → 50, 13 → 65 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q038",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 설문 조사 API 서비스] JavaScript 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 5 → 13, 8 → 16 (입력 n → 결과). 16 − 13 = 3."
+    },
+    {
+      "id": "javascript-s06-q039",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 설문 조사 분석 리포트] JavaScript 모듈을 테스트한다. n이 15일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 15 → 22, 18 → 25 (입력 n → 결과). 22 − (18) = 4."
+    },
+    {
+      "id": "javascript-s06-q040",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 설문 조사 운영 콘솔] JavaScript 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "27"
+        },
+        {
+          "id": "c",
+          "text": "26"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 10 → 12, 13 → 15 (입력 n → 결과). 12 + 15 = 27."
+    },
+    {
+      "id": "javascript-s06-q041",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "[프로젝트: 파일 업로드 대시보드] JavaScript 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n;const f=()=>x;{let x=3; console.log(f()+1)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "렉시컬 환경 — 함수를 선언한 위치에 따라 외부 변수를 찾는다. 11 → 12, 14 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q042",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "[프로젝트: 파일 업로드 자동화 도구] JavaScript 모듈을 테스트한다. 결과가 18일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Object.create({x:1});a.x=n*3;console.log(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "속성 가리기 — 같은 이름의 자체 속성이 상속 속성보다 우선한다. 6 → 18, 9 → 27 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q043",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "[프로젝트: 파일 업로드 API 서비스] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=a=>b=>c=>a*b+c;console.log(f(n)(2)(3))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 41"
+        },
+        {
+          "id": "b",
+          "text": "16 → 37"
+        },
+        {
+          "id": "c",
+          "text": "18 → 42"
+        },
+        {
+          "id": "d",
+          "text": "17 → 41"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "커링 — 여러 인자의 함수를 단일 인자 함수들의 연쇄로 바꾼다. 16 → 35, 19 → 41 (입력 n → 결과). 올바른 대응은 19 → 41, 16 → 35, 18 → 39, 17 → 37이다."
+    },
+    {
+      "id": "javascript-s06-q044",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "[프로젝트: 파일 업로드 분석 리포트] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.allSettled([n,Promise.reject(1)]).then(a=>console.log(a[0].value+a.length))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 14"
+        },
+        {
+          "id": "b",
+          "text": "14 → 16"
+        },
+        {
+          "id": "c",
+          "text": "11 → 13"
+        },
+        {
+          "id": "d",
+          "text": "13 → 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Promise.allSettled — 성공과 실패를 모두 상태 객체로 모은다. 11 → 13, 14 → 16 (입력 n → 결과). 올바른 대응은 13 → 15, 11 → 13, 12 → 14, 14 → 16이다."
+    },
+    {
+      "id": "javascript-s06-q045",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "[프로젝트: 파일 업로드 운영 콘솔] JavaScript 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n;queueMicrotask(()=>console.log(x));x*=4",
+      "choices": [
+        {
+          "id": "a",
+          "text": "24, 36"
+        },
+        {
+          "id": "b",
+          "text": "25, 36"
+        },
+        {
+          "id": "c",
+          "text": "24, 35"
+        },
+        {
+          "id": "d",
+          "text": "23, 37"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "queueMicrotask — 현재 동기 작업 이후 실행할 마이크로태스크를 예약한다. 6 → 24, 9 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q046",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "[프로젝트: 알림 센터 대시보드] JavaScript 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// scale.js 에서 export const factor=5;\nimport(\"./scale.js\").then(m=>console.log(n*m.factor))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "동적 import — 실행 시점에 모듈을 비동기로 불러온다. 16 → 80, 19 → 95 (입력 n → 결과). 95 − 80 = 15."
+    },
+    {
+      "id": "javascript-s06-q047",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "[프로젝트: 알림 센터 자동화 도구] JavaScript 모듈을 테스트한다. n이 11일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(x:number|string){return typeof x===\"number\"?x+6:x.length} console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 좁히기 — 조건 분기로 유니언 타입의 가능한 경우를 줄인다. 11 → 17, 14 → 20 (입력 n → 결과). 17 − (15) = 2."
+    },
+    {
+      "id": "javascript-s06-q048",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "[프로젝트: 알림 센터 API 서비스] JavaScript 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=document.createDocumentFragment();for(let i=0;i<n;i++)f.append(document.createElement(\"p\"));console.log(f.childElementCount)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "DocumentFragment — 여러 노드를 문서 밖에서 한 묶음으로 구성한다. 6 → 6, 9 → 9 (입력 n → 결과). 6 + 9 = 15."
+    },
+    {
+      "id": "javascript-s06-q049",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "[프로젝트: 알림 센터 분석 리포트] JavaScript 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst r=new Response(\"ok\".repeat(n));r.clone().text().then(t=>console.log(t.length))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Response.clone — 한 응답의 본문을 별도로 읽을 복제본을 만든다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q050",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "[프로젝트: 알림 센터 운영 콘솔] JavaScript 모듈을 테스트한다. 결과가 20일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet calls=0;const spy=()=>calls++;Array.from({length:n},spy);spy();spy();spy();console.log(calls)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "테스트 스파이 — 호출 횟수와 인자를 기록해 검증한다. 17 → 20, 20 → 23 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q051",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "[프로젝트: 접근성 점검 대시보드] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Buffer.byteLength(\"hello\".repeat(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 77"
+        },
+        {
+          "id": "b",
+          "text": "13 → 68"
+        },
+        {
+          "id": "c",
+          "text": "14 → 70"
+        },
+        {
+          "id": "d",
+          "text": "12 → 64"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Buffer.byteLength — 문자열을 인코딩한 바이트 수를 구한다. 12 → 60, 15 → 75 (입력 n → 결과). 올바른 대응은 14 → 70, 15 → 75, 13 → 65, 12 → 60이다."
+    },
+    {
+      "id": "javascript-s06-q052",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "[프로젝트: 접근성 점검 자동화 도구] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst start=10,end=10+2*n;console.log(end-start)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 16"
+        },
+        {
+          "id": "b",
+          "text": "7 → 14"
+        },
+        {
+          "id": "c",
+          "text": "9 → 18"
+        },
+        {
+          "id": "d",
+          "text": "10 → 21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "performance.now — 고해상도 시계로 경과 시간을 측정한다. 7 → 14, 10 → 20 (입력 n → 결과). 올바른 대응은 10 → 20, 9 → 18, 8 → 16, 7 → 14이다."
+    },
+    {
+      "id": "javascript-s06-q053",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "[프로젝트: 접근성 점검 API 서비스] JavaScript 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(n + 3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "console.log — 콘솔에 값을 기록한다. 5 → 8, 8 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "javascript-s06-q054",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "[프로젝트: 접근성 점검 분석 리포트] JavaScript 모듈을 테스트한다. n이 15일 때 결과를 22로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x = n; x += 5; console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "let — 블록 안에 재할당 가능한 변수를 선언한다. 15 → 20, 18 → 23 (입력 n → 결과). 20 − (22) = -2."
+    },
+    {
+      "id": "javascript-s06-q055",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "[프로젝트: 접근성 점검 운영 콘솔] JavaScript 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Number(String(n) + \"2\"))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "239"
+        },
+        {
+          "id": "b",
+          "text": "234"
+        },
+        {
+          "id": "c",
+          "text": "235"
+        },
+        {
+          "id": "d",
+          "text": "237"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Number — 숫자 문자열을 수로 변환한다. 10 → 102, 13 → 132 (입력 n → 결과). 102 + 132 = 234."
+    },
+    {
+      "id": "javascript-s06-q056",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "[프로젝트: 웹 성능 대시보드] JavaScript 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(n ** 2 + 1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "122"
+        },
+        {
+          "id": "b",
+          "text": "125"
+        },
+        {
+          "id": "c",
+          "text": "123"
+        },
+        {
+          "id": "d",
+          "text": "124"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "** — 거듭제곱을 계산한다. 11 → 122, 14 → 197 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q057",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "[프로젝트: 웹 성능 자동화 도구] JavaScript 모듈을 테스트한다. 결과가 12일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(\"ab\".repeat(n).length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "repeat — 문자열을 정해진 횟수만큼 반복한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q058",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "[프로젝트: 웹 성능 API 서비스] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(n % 2 ? n + 2 : n * 2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 36"
+        },
+        {
+          "id": "b",
+          "text": "19 → 21"
+        },
+        {
+          "id": "c",
+          "text": "17 → 21"
+        },
+        {
+          "id": "d",
+          "text": "18 → 39"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "조건 연산자 ?: — 조건에 따라 두 식 중 하나를 평가한다. 16 → 32, 19 → 21 (입력 n → 결과). 올바른 대응은 19 → 21, 17 → 19, 18 → 36, 16 → 32이다."
+    },
+    {
+      "id": "javascript-s06-q059",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "[프로젝트: 웹 성능 분석 리포트] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet s = 0; for(let i=1;i<=n;i++) s+=i; console.log(s)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 66"
+        },
+        {
+          "id": "b",
+          "text": "12 → 78"
+        },
+        {
+          "id": "c",
+          "text": "14 → 105"
+        },
+        {
+          "id": "d",
+          "text": "13 → 92"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "for — 초기식과 조건식, 증감식으로 반복을 제어한다. 11 → 66, 14 → 105 (입력 n → 결과). 올바른 대응은 13 → 91, 12 → 78, 11 → 66, 14 → 105이다."
+    },
+    {
+      "id": "javascript-s06-q060",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "[프로젝트: 웹 성능 운영 콘솔] JavaScript 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(x){return x + 3} console.log(f(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 14"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "11, 16"
+        },
+        {
+          "id": "d",
+          "text": "12, 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "return — 호출자에게 함수의 결과를 돌려준다. 6 → 12, 9 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q061",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 할 일 협업 대시보드] JavaScript 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x*3; console.log(f(n)-1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "화살표 함수 — => 기호로 함수를 정의한다. 16 → 47, 19 → 56 (입력 n → 결과). 56 − 47 = 9."
+    },
+    {
+      "id": "javascript-s06-q062",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 할 일 협업 자동화 도구] JavaScript 모듈을 테스트한다. n이 11일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Math.floor(n*1.5))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Math.floor — 주어진 값 이하의 가장 큰 정수를 구한다. 11 → 16, 14 → 21 (입력 n → 결과). 16 − (21) = -5."
+    },
+    {
+      "id": "javascript-s06-q063",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 할 일 협업 API 서비스] JavaScript 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([1,n,n+4].at(-1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "23"
+        },
+        {
+          "id": "b",
+          "text": "26"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "at(-1) — 배열의 마지막 원소에 접근한다. 6 → 10, 9 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "javascript-s06-q064",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 할 일 협업 분석 리포트] JavaScript 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet a=[n,n+3,n+5]; console.log(a.splice(1,1)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "splice — 원본 배열의 지정 위치에서 요소를 삭제하거나 교체한다. 7 → 10, 10 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q065",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 할 일 협업 운영 콘솔] JavaScript 모듈을 테스트한다. 결과가 102일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2,3].reduce((a,b)=>a*b,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "reduce — 이전 단계의 누적값과 현재 원소로 다음 누적값을 만든다. 17 → 102, 20 → 120 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q066",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 상품 검색 대시보드] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={x:n,y:n+2}; console.log(Object.keys(a).length*n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 27"
+        },
+        {
+          "id": "b",
+          "text": "13 → 28"
+        },
+        {
+          "id": "c",
+          "text": "15 → 30"
+        },
+        {
+          "id": "d",
+          "text": "14 → 32"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.keys — 객체 자신의 열거 가능한 문자열 키를 배열로 반환한다. 12 → 24, 15 → 30 (입력 n → 결과). 올바른 대응은 15 → 30, 13 → 26, 12 → 24, 14 → 28이다."
+    },
+    {
+      "id": "javascript-s06-q067",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 상품 검색 자동화 도구] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst {x:y}={x:n+7}; console.log(y)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 15"
+        },
+        {
+          "id": "b",
+          "text": "9 → 16"
+        },
+        {
+          "id": "c",
+          "text": "7 → 15"
+        },
+        {
+          "id": "d",
+          "text": "10 → 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "객체 구조 분해 — 속성 이름에 대응하는 지역 변수를 추출한다. 7 → 14, 10 → 17 (입력 n → 결과). 올바른 대응은 7 → 14, 9 → 16, 10 → 17, 8 → 15이다."
+    },
+    {
+      "id": "javascript-s06-q068",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 상품 검색 API 서비스] JavaScript 모듈을 테스트한다. n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(new Set([...Array(n).keys(),0,0]).size)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 21"
+        },
+        {
+          "id": "b",
+          "text": "17, 19"
+        },
+        {
+          "id": "c",
+          "text": "18, 20"
+        },
+        {
+          "id": "d",
+          "text": "17, 20"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Set — 중복되지 않는 값의 집합을 관리한다. 17 → 17, 20 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q069",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 상품 검색 분석 리포트] JavaScript 모듈을 테스트한다. n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Array(n); console.log([...a,0,...a,1].length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "스프레드 문법 — 이터러블 원소를 배열 리터럴 안에 펼친다. 12 → 26, 15 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "javascript-s06-q070",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 상품 검색 운영 콘솔] JavaScript 모듈을 테스트한다. n이 7일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a={}; console.log(a.item?.price ?? n+8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "-3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "옵셔널 체이닝 — 대상이 null 또는 undefined이면 속성 접근을 단락한다. 7 → 15, 10 → 18 (입력 n → 결과). 15 − (18) = -3."
+    },
+    {
+      "id": "javascript-s06-q071",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 대시보드] JavaScript 모듈을 테스트한다. n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,0,n+1].filter(Boolean).length+n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "40"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "filter — 조건을 통과한 원소들로 배열을 만든다. 17 → 19, 20 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "javascript-s06-q072",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 자동화 도구] JavaScript 모듈을 테스트한다. n이 18일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log([n,2].map(x=>x*4)[0])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "71"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "73"
+        },
+        {
+          "id": "d",
+          "text": "77"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "map — 배열의 각 원소를 변환한 결과 배열을 만든다. 18 → 72, 21 → 84 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q073",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 API 서비스] JavaScript 모듈을 테스트한다. 결과가 13일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n; {let x=2; x++} console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "블록 스코프 — 중괄호 안의 let 선언이 바깥 변수와 구별된다. 13 → 13, 16 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q074",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 분석 리포트] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst add=x=>y=>x+y; console.log(add(n)(9))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 23"
+        },
+        {
+          "id": "b",
+          "text": "11 → 23"
+        },
+        {
+          "id": "c",
+          "text": "8 → 19"
+        },
+        {
+          "id": "d",
+          "text": "9 → 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "클로저 — 외부 함수의 실행이 끝나도 그 지역 변수에 접근한다. 8 → 17, 11 → 20 (입력 n → 결과). 올바른 대응은 9 → 18, 8 → 17, 11 → 20, 10 → 19이다."
+    },
+    {
+      "id": "javascript-s06-q075",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 실시간 채팅 운영 콘솔] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(k){return this.x*k} console.log(f.call({x:n},4))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21 → 84"
+        },
+        {
+          "id": "b",
+          "text": "19 → 76"
+        },
+        {
+          "id": "c",
+          "text": "20 → 81"
+        },
+        {
+          "id": "d",
+          "text": "18 → 72"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "call — 호출 시 this와 인자들을 개별로 지정한다. 18 → 72, 21 → 84 (입력 n → 결과). 올바른 대응은 20 → 80, 21 → 84, 19 → 76, 18 → 72이다."
+    },
+    {
+      "id": "javascript-s06-q076",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 예약 관리 대시보드] JavaScript 모듈을 테스트한다. n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst run=f=>f(n)+1; console.log(run(x=>x*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26, 34"
+        },
+        {
+          "id": "b",
+          "text": "28, 33"
+        },
+        {
+          "id": "c",
+          "text": "27, 32"
+        },
+        {
+          "id": "d",
+          "text": "27, 33"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "콜백 — 다른 코드가 호출할 함수를 인자로 건넨다. 13 → 27, 16 → 33 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q077",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 예약 관리 자동화 도구] JavaScript 모듈을 테스트한다. n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=x=>x+1,g=x=>x*3; console.log(g(f(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "함수 합성 — 한 함수의 반환값을 다음 함수의 입력으로 연결한다. 8 → 27, 11 → 36 (입력 n → 결과). 36 − 27 = 9."
+    },
+    {
+      "id": "javascript-s06-q078",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 예약 관리 API 서비스] JavaScript 모듈을 테스트한다. n이 18일 때 결과를 23로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst x=Object.create({v:n}); console.log(x.v+4)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Object.create — 지정한 프로토타입을 가진 객체를 만든다. 18 → 22, 21 → 25 (입력 n → 결과). 22 − (23) = -1."
+    },
+    {
+      "id": "javascript-s06-q079",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 예약 관리 분석 리포트] JavaScript 모듈을 테스트한다. n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nclass A{constructor(x){this.x=2*x}} console.log(new A(n).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "60"
+        },
+        {
+          "id": "b",
+          "text": "58"
+        },
+        {
+          "id": "c",
+          "text": "57"
+        },
+        {
+          "id": "d",
+          "text": "61"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "constructor — new로 생성되는 인스턴스의 초기 상태를 설정한다. 13 → 26, 16 → 32 (입력 n → 결과). 26 + 32 = 58."
+    },
+    {
+      "id": "javascript-s06-q080",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 예약 관리 운영 콘솔] JavaScript 모듈을 테스트한다. n이 14일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// math.js 에서 export default x=>x-2;\nimport f from \"./math.js\"; console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 내보내기 — 모듈에서 default로 노출하는 값을 지정한다. 14 → 12, 17 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q081",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 대시보드] JavaScript 모듈을 테스트한다. 결과가 15일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\ntry{throw n+6}catch(e){console.log(e)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — try 블록에서 던진 예외를 처리한다. 9 → 15, 12 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q082",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 자동화 도구] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst square=x=>x*x; console.log(square(n+1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 38"
+        },
+        {
+          "id": "b",
+          "text": "7 → 64"
+        },
+        {
+          "id": "c",
+          "text": "6 → 52"
+        },
+        {
+          "id": "d",
+          "text": "4 → 29"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "순수 함수 — 외부 상태를 바꾸지 않고 인자만으로 결과를 결정한다. 4 → 25, 7 → 64 (입력 n → 결과). 올바른 대응은 7 → 64, 5 → 36, 6 → 49, 4 → 25이다."
+    },
+    {
+      "id": "javascript-s06-q083",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 API 서비스] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst p=document.createElement(\"p\"); p.textContent=\"abc\".repeat(n); console.log(p.textContent.length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 45"
+        },
+        {
+          "id": "b",
+          "text": "14 → 43"
+        },
+        {
+          "id": "c",
+          "text": "17 → 51"
+        },
+        {
+          "id": "d",
+          "text": "16 → 48"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "textContent — 노드의 텍스트 내용을 읽거나 설정한다. 14 → 42, 17 → 51 (입력 n → 결과). 올바른 대응은 14 → 42, 17 → 51, 16 → 48, 15 → 45이다."
+    },
+    {
+      "id": "javascript-s06-q084",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 분석 리포트] JavaScript 모듈을 테스트한다. n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst b=document.createElement(\"button\");let x=n;b.addEventListener(\"click\",()=>x++);b.click();console.log(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 12"
+        },
+        {
+          "id": "b",
+          "text": "9, 14"
+        },
+        {
+          "id": "c",
+          "text": "11, 13"
+        },
+        {
+          "id": "d",
+          "text": "10, 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "addEventListener — 이벤트를 받을 함수를 등록한다. 9 → 10, 12 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q085",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 브라우저 북마크 운영 콘솔] JavaScript 모듈을 테스트한다. n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=new FormData();for(let i=0;i<n;i++)f.append(\"q\",\"x\");console.log(f.getAll(\"q\").length)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "FormData.getAll — 같은 필드 이름의 모든 값을 얻는다. 4 → 4, 7 → 7 (입력 n → 결과). 7 − 4 = 3."
+    },
+    {
+      "id": "javascript-s06-q086",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 날씨 정보 대시보드] JavaScript 모듈을 테스트한다. n이 14일 때 결과를 22로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst s=JSON.stringify({x:n+4});console.log(JSON.parse(s).x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "JSON.parse — 저장된 JSON 문자열을 값으로 복원한다. 14 → 18, 17 → 21 (입력 n → 결과). 18 − (22) = -4."
+    },
+    {
+      "id": "javascript-s06-q087",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 날씨 정보 자동화 도구] JavaScript 모듈을 테스트한다. n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nnew Response(JSON.stringify([n,2])).json().then(a=>console.log(a[0]*2))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "42"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "45"
+        },
+        {
+          "id": "d",
+          "text": "41"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Response.json 인스턴스 메서드 — 응답 본문을 JSON으로 읽는 Promise를 반환한다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "javascript-s06-q088",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 날씨 정보 API 서비스] JavaScript 모듈을 테스트한다. n이 10일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.resolve(n).then(x=>x+3).then(console.log)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "then — Promise 이행 후 후속 연산을 연결한다. 10 → 13, 13 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q089",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 날씨 정보 분석 리포트] JavaScript 모듈을 테스트한다. 결과가 25일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nasync function f(){return n*5} (async()=>console.log(await f()))()",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "await — async 함수에서 Promise의 처리 결과를 기다린다. 5 → 25, 8 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q090",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 날씨 정보 운영 콘솔] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.all([Promise.resolve(n+8),1]).then(a=>console.log(a[0]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 25"
+        },
+        {
+          "id": "b",
+          "text": "15 → 27"
+        },
+        {
+          "id": "c",
+          "text": "16 → 27"
+        },
+        {
+          "id": "d",
+          "text": "18 → 28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.all — 모든 입력이 이행되면 입력 순서대로 값을 모은다. 15 → 23, 18 → 26 (입력 n → 결과). 올바른 대응은 17 → 25, 18 → 26, 16 → 24, 15 → 23이다."
+    },
+    {
+      "id": "javascript-s06-q091",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 대시보드] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst c=new AbortController();c.abort();console.log(c.signal.aborted?n+7:0)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 19"
+        },
+        {
+          "id": "b",
+          "text": "13 → 20"
+        },
+        {
+          "id": "c",
+          "text": "12 → 19"
+        },
+        {
+          "id": "d",
+          "text": "10 → 17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "AbortController — 연결된 작업에 취소 신호를 보낸다. 10 → 17, 13 → 20 (입력 n → 결과). 올바른 대응은 11 → 18, 10 → 17, 13 → 20, 12 → 19이다."
+    },
+    {
+      "id": "javascript-s06-q092",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 자동화 도구] JavaScript 모듈을 테스트한다. n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconsole.log(Array(n).fill(\"cat\").filter(x=>x.includes(\"a\")).length+2)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8, 10"
+        },
+        {
+          "id": "b",
+          "text": "7, 9"
+        },
+        {
+          "id": "c",
+          "text": "7, 10"
+        },
+        {
+          "id": "d",
+          "text": "6, 11"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "includes — 문자열이 특정 부분 문자열을 포함하는지 검사한다. 5 → 7, 8 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q093",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 API 서비스] JavaScript 모듈을 테스트한다. n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n;const f=()=>x;{let x=3; console.log(f()+1)}",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "렉시컬 환경 — 함수를 선언한 위치에 따라 외부 변수를 찾는다. 15 → 16, 18 → 19 (입력 n → 결과). 19 − 16 = 3."
+    },
+    {
+      "id": "javascript-s06-q094",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 분석 리포트] JavaScript 모듈을 테스트한다. n이 10일 때 결과를 32로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst a=Object.create({x:1});a.x=n*3;console.log(a.x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "속성 가리기 — 같은 이름의 자체 속성이 상속 속성보다 우선한다. 10 → 30, 13 → 39 (입력 n → 결과). 30 − (32) = -2."
+    },
+    {
+      "id": "javascript-s06-q095",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 콘텐츠 추천 운영 콘솔] JavaScript 모듈을 테스트한다. n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=a=>b=>c=>a*b+c;console.log(f(n)(2)(3))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "37"
+        },
+        {
+          "id": "b",
+          "text": "31"
+        },
+        {
+          "id": "c",
+          "text": "32"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "커링 — 여러 인자의 함수를 단일 인자 함수들의 연쇄로 바꾼다. 5 → 13, 8 → 19 (입력 n → 결과). 13 + 19 = 32."
+    },
+    {
+      "id": "javascript-s06-q096",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 설문 조사 대시보드] JavaScript 모듈을 테스트한다. n이 6일 때 결과는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nPromise.allSettled([n,Promise.reject(1)]).then(a=>console.log(a[0].value+a.length))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "13"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Promise.allSettled — 성공과 실패를 모두 상태 객체로 모은다. 6 → 8, 9 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q097",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 설문 조사 자동화 도구] JavaScript 모듈을 테스트한다. 결과가 64일 때 가능한 n은?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nlet x=n;queueMicrotask(()=>console.log(x));x*=4",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "queueMicrotask — 현재 동기 작업 이후 실행할 마이크로태스크를 예약한다. 16 → 64, 19 → 76 (입력 n → 결과)."
+    },
+    {
+      "id": "javascript-s06-q098",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 설문 조사 API 서비스] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\n// scale.js 에서 export const factor=5;\nimport(\"./scale.js\").then(m=>console.log(n*m.factor))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 68"
+        },
+        {
+          "id": "b",
+          "text": "11 → 59"
+        },
+        {
+          "id": "c",
+          "text": "14 → 70"
+        },
+        {
+          "id": "d",
+          "text": "12 → 62"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동적 import — 실행 시점에 모듈을 비동기로 불러온다. 11 → 55, 14 → 70 (입력 n → 결과). 올바른 대응은 14 → 70, 12 → 60, 13 → 65, 11 → 55이다."
+    },
+    {
+      "id": "javascript-s06-q099",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 설문 조사 분석 리포트] JavaScript 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nfunction f(x:number|string){return typeof x===\"number\"?x+6:x.length} console.log(f(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 12"
+        },
+        {
+          "id": "b",
+          "text": "9 → 15"
+        },
+        {
+          "id": "c",
+          "text": "7 → 14"
+        },
+        {
+          "id": "d",
+          "text": "8 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "타입 좁히기 — 조건 분기로 유니언 타입의 가능한 경우를 줄인다. 6 → 12, 9 → 15 (입력 n → 결과). 올바른 대응은 7 → 13, 9 → 15, 6 → 12, 8 → 14이다."
+    },
+    {
+      "id": "javascript-s06-q100",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 설문 조사 운영 콘솔] JavaScript 모듈을 테스트한다. n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// 예제에 필요한 런타임 환경에서 실행한다.\nconst f=document.createDocumentFragment();for(let i=0;i<n;i++)f.append(document.createElement(\"p\"));console.log(f.childElementCount)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16, 18"
+        },
+        {
+          "id": "b",
+          "text": "17, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 19"
+        },
+        {
+          "id": "d",
+          "text": "15, 20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "DocumentFragment — 여러 노드를 문서 밖에서 한 묶음으로 구성한다. 16 → 16, 19 → 19 (입력 n → 결과)."
+    }
+  ]
+}

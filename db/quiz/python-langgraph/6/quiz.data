@@ -1,0 +1,2807 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "python-langgraph",
+  "stage": 6,
+  "questions": [
+    {
+      "id": "python-langgraph-s06-q001",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 16일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nstate={'count':n}\nprint(state['count']+1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "StateGraph — 상태 스키마에 노드와 연결을 등록하는 빌더다. 16 → 17, 19 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q002",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 결과가 24일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nfirst=lambda x:x+1\nsecond=lambda x:x*2\nprint(second(first(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "순차 워크플로 — 앞 단계의 결과를 다음 단계의 입력으로 쓴다. 11 → 24, 14 → 30 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q003",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nclass S(TypedDict):\n    x:int\ns:S={'x':n}\nprint(s['x']*3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 23"
+        },
+        {
+          "id": "b",
+          "text": "9 → 27"
+        },
+        {
+          "id": "c",
+          "text": "6 → 21"
+        },
+        {
+          "id": "d",
+          "text": "8 → 28"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "TypedDict — 딕셔너리의 키별 타입을 선언한다. 6 → 18, 9 → 27 (입력 n → 결과). 올바른 대응은 9 → 27, 7 → 21, 6 → 18, 8 → 24이다."
+    },
+    {
+      "id": "python-langgraph-s06-q004",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ndef node(s): return {'x':s['x']+4}\nprint(node({'x':n})['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 20"
+        },
+        {
+          "id": "b",
+          "text": "19 → 23"
+        },
+        {
+          "id": "c",
+          "text": "18 → 23"
+        },
+        {
+          "id": "d",
+          "text": "17 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "노드 함수 — 상태를 읽고 변경할 키와 값을 돌려준다. 16 → 20, 19 → 23 (입력 n → 결과). 올바른 대응은 18 → 22, 16 → 20, 19 → 23, 17 → 21이다."
+    },
+    {
+      "id": "python-langgraph-s06-q005",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\npath=['START']+['work']*n+['END']\nprint(len(path))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 15"
+        },
+        {
+          "id": "b",
+          "text": "12, 17"
+        },
+        {
+          "id": "c",
+          "text": "14, 16"
+        },
+        {
+          "id": "d",
+          "text": "13, 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "END — 실행 경로의 종점을 나타내는 특수 표식이다. 11 → 13, 14 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q006",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 문서 검토 단일 에이전트] Python LangGraph 모듈을 테스트한다. n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# invoke가 반환한 값\nout={'scores':[n,3]}\nprint(sum(out['scores']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "invoke — 컴파일한 그래프를 동기 실행해 최종 출력을 얻는다. 6 → 9, 9 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q007",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 문서 검토 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 16일 때 결과를 30로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ns={'x':n}\ns.update(x=2*n)\nprint(s['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "1"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "기본 상태 갱신 — 별도 리듀서 없이 같은 키를 순차 갱신하면 마지막 값이 남는다. 16 → 32, 19 → 38 (입력 n → 결과). 32 − (30) = 2."
+    },
+    {
+      "id": "python-langgraph-s06-q008",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 문서 검토 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\npath=list(range(n))\nprint(len(list(zip(path,path[1:]))))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "22"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "엣지 — 노드 사이의 실행 경로를 지정한다. 11 → 10, 14 → 13 (입력 n → 결과). 10 + 13 = 23."
+    },
+    {
+      "id": "python-langgraph-s06-q009",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 문서 검토 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 12일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ndiagram='A --> B\\n'*n+'B --> C'\nprint(diagram.count('-->'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Mermaid — 텍스트로 노드와 화살표를 그린다. 12 → 13, 15 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q010",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 문서 검토 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 결과가 12일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nscores=[n,2,3]\nprint(sum(scores))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "최종 집계 — 모든 처리 결과를 하나의 요약값으로 결합한다. 7 → 12, 10 → 15 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q011",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 리서치 단일 에이전트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nfrom operator import add\nprint(sum(add([n],[2])))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 24"
+        },
+        {
+          "id": "b",
+          "text": "17 → 19"
+        },
+        {
+          "id": "c",
+          "text": "19 → 25"
+        },
+        {
+          "id": "d",
+          "text": "18 → 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Annotated 리듀서 — 상태 키에 기존 값과 갱신 값을 합칠 함수를 지정한다. 17 → 19, 20 → 22 (입력 n → 결과). 올바른 대응은 17 → 19, 20 → 22, 18 → 20, 19 → 21이다."
+    },
+    {
+      "id": "python-langgraph-s06-q012",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 리서치 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ns={'messages':['hi']*n}\nprint(len(s['messages']+['ok']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 16"
+        },
+        {
+          "id": "b",
+          "text": "12 → 14"
+        },
+        {
+          "id": "c",
+          "text": "13 → 14"
+        },
+        {
+          "id": "d",
+          "text": "14 → 15"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "MessagesState — 메시지 목록과 메시지 병합 규칙을 제공한다. 12 → 13, 15 → 16 (입력 n → 결과). 올바른 대응은 12 → 13, 15 → 16, 13 → 14, 14 → 15이다."
+    },
+    {
+      "id": "python-langgraph-s06-q013",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 리서치 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ns={'x':n,'internal':5}\nout={k:s[k] for k in ['x']}\nprint(sum(out.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7, 10"
+        },
+        {
+          "id": "b",
+          "text": "6, 11"
+        },
+        {
+          "id": "c",
+          "text": "7, 9"
+        },
+        {
+          "id": "d",
+          "text": "8, 10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "출력 스키마 — 호출자에게 반환할 상태 필드를 제한한다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q014",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 리서치 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n을 17에서 20으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncontext={'weight':3}\nprint(n*context['weight'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "9"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "런타임 컨텍스트 — 호출별 설정을 그래프 상태와 분리해 전달한다. 17 → 51, 20 → 60 (입력 n → 결과). 60 − 51 = 9."
+    },
+    {
+      "id": "python-langgraph-s06-q015",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 리서치 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 12일 때 결과를 10로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nclass S(BaseModel):\n    x:int\nprint(S(x=str(n)).x+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Pydantic 모델 — 입력 데이터를 필드 타입에 따라 검증하고 변환한다. 12 → 15, 15 → 18 (입력 n → 결과). 15 − (10) = 5."
+    },
+    {
+      "id": "python-langgraph-s06-q016",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 일정 조율 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 7일 때와 10일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ninternal={'offset':4}\nprint(n+internal['offset'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "28"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "비공개 상태 — 외부에 노출하지 않는 내부 중간값을 담는다. 7 → 11, 10 → 14 (입력 n → 결과). 11 + 14 = 25."
+    },
+    {
+      "id": "python-langgraph-s06-q017",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 일정 조율 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 8일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nx=[1,2]\nx=Overwrite(value=[n,n]).value\nprint(sum(x))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Overwrite — 기존 리듀서를 우회해 값을 통째로 교체한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q018",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 일정 조율 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 결과가 19일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def node(x): return x+1\nprint(await node(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "비동기 노드 — await로 다른 비동기 작업의 결과를 기다릴 수 있다. 18 → 19, 21 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q019",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 일정 조율 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nattempts=min(n,8)\nprint(attempts-1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 10"
+        },
+        {
+          "id": "b",
+          "text": "16 → 7"
+        },
+        {
+          "id": "c",
+          "text": "13 → 11"
+        },
+        {
+          "id": "d",
+          "text": "14 → 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "RetryPolicy — 일시적 실패가 발생했을 때 재시도 방법을 정한다. 13 → 7, 16 → 7 (입력 n → 결과). 올바른 대응은 16 → 7, 14 → 7, 15 → 7, 13 → 7이다."
+    },
+    {
+      "id": "python-langgraph-s06-q020",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 일정 조율 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncache={n:n*4}\nprint(cache.get(n,0))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 44"
+        },
+        {
+          "id": "b",
+          "text": "9 → 36"
+        },
+        {
+          "id": "c",
+          "text": "10 → 41"
+        },
+        {
+          "id": "d",
+          "text": "8 → 32"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "캐시 적중 — 저장된 결과를 사용해 동일한 계산을 생략한다. 8 → 32, 11 → 44 (입력 n → 결과). 올바른 대응은 10 → 40, 9 → 36, 8 → 32, 11 → 44이다."
+    },
+    {
+      "id": "python-langgraph-s06-q021",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 단일 에이전트] Python LangGraph 모듈을 테스트한다. n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute='a' if n%2 else 'b'\nprint({'a':n,'b':n+2}[route])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20, 20"
+        },
+        {
+          "id": "b",
+          "text": "21, 21"
+        },
+        {
+          "id": "c",
+          "text": "20, 21"
+        },
+        {
+          "id": "d",
+          "text": "19, 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "조건부 엣지 — 상태를 평가하여 다음 실행 경로를 고른다. 18 → 20, 21 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q022",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ndef route(x)->Literal['a','b']: return 'a' if x>8 else 'b'\nprint(n if route(n)=='a' else 8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Literal — 반환할 수 있는 경로 이름을 타입에 열거한다. 13 → 13, 16 → 16 (입력 n → 결과). 16 − 13 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q023",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 8일 때 결과를 7로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncmd=Command(update={'x':n+2},goto='next')\nprint(cmd.update['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Command — 노드 반환값으로 상태 변경과 이동 대상을 함께 지정한다. 8 → 10, 11 → 13 (입력 n → 결과). 10 − (7) = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q024",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=[Send('work',{'x':i}) for i in range(n)]\nprint(sum(j.arg['x'] for j in jobs))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "362"
+        },
+        {
+          "id": "b",
+          "text": "365"
+        },
+        {
+          "id": "c",
+          "text": "363"
+        },
+        {
+          "id": "d",
+          "text": "368"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Send — 서로 다른 입력으로 대상 노드를 동적으로 실행하도록 요청한다. 18 → 153, 21 → 210 (입력 n → 결과). 153 + 210 = 363."
+    },
+    {
+      "id": "python-langgraph-s06-q025",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 4일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nx=n\nwhile x>2: x-=3\nprint(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "루프 종료 조건 — 더 이상 순환하지 않을 상태를 정의한다. 4 → 1, 7 → 1 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q026",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 장애 대응 단일 에이전트] Python LangGraph 모듈을 테스트한다. 결과가 16일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nlimit=30\nused=n\nprint(limit-used)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "재귀 제한 — 그래프가 실행할 수 있는 슈퍼스텝 수를 제한한다. 14 → 16, 17 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q027",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 장애 대응 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nbranches=[n,n+1]\nprint(max(branches))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 13"
+        },
+        {
+          "id": "b",
+          "text": "9 → 14"
+        },
+        {
+          "id": "c",
+          "text": "12 → 13"
+        },
+        {
+          "id": "d",
+          "text": "11 → 15"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "병렬 브랜치 — 같은 단계에서 독립적인 여러 경로로 작업을 나눈다. 9 → 10, 12 → 13 (입력 n → 결과). 올바른 대응은 12 → 13, 10 → 11, 11 → 12, 9 → 10이다."
+    },
+    {
+      "id": "python-langgraph-s06-q028",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 장애 대응 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[n,2*n]\nprint(sum(updates,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6 → 20"
+        },
+        {
+          "id": "b",
+          "text": "4 → 13"
+        },
+        {
+          "id": "c",
+          "text": "5 → 16"
+        },
+        {
+          "id": "d",
+          "text": "7 → 22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "가산 리듀서 — 여러 갱신을 덧셈으로 누적한다. 4 → 13, 7 → 22 (입력 n → 결과). 올바른 대응은 6 → 19, 5 → 16, 4 → 13, 7 → 22이다."
+    },
+    {
+      "id": "python-langgraph-s06-q029",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 장애 대응 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 동시에 시작한 작업 시간\ndurations=[n,2,n+2]\nprint(max(durations))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 20"
+        },
+        {
+          "id": "b",
+          "text": "17, 19"
+        },
+        {
+          "id": "c",
+          "text": "16, 18"
+        },
+        {
+          "id": "d",
+          "text": "16, 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "동기화 지점 — 필요한 선행 작업이 모두 끝난 후 진행한다. 14 → 16, 17 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q030",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 장애 대응 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems=list(range(n))\nprint(len(items[::2]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "작업 분할 — 입력 목록을 일정 크기의 묶음으로 나눈다. 9 → 5, 12 → 6 (입력 n → 결과). 6 − 5 = 1."
+    },
+    {
+      "id": "python-langgraph-s06-q031",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 계약서 분석 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 4일 때 결과를 2로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 4 → 3, 7 → 6 (입력 n → 결과). 3 − (2) = 1."
+    },
+    {
+      "id": "python-langgraph-s06-q032",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 계약서 분석 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 14일 때와 17일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "65"
+        },
+        {
+          "id": "b",
+          "text": "62"
+        },
+        {
+          "id": "c",
+          "text": "61"
+        },
+        {
+          "id": "d",
+          "text": "67"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 14 → 28, 17 → 34 (입력 n → 결과). 28 + 34 = 62."
+    },
+    {
+      "id": "python-langgraph-s06-q033",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 계약서 분석 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 15일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "30"
+        },
+        {
+          "id": "b",
+          "text": "29"
+        },
+        {
+          "id": "c",
+          "text": "31"
+        },
+        {
+          "id": "d",
+          "text": "35"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q034",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 계약서 분석 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 결과가 27일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 10 → 27, 13 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q035",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 계약서 분석 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 21"
+        },
+        {
+          "id": "b",
+          "text": "8 → 32"
+        },
+        {
+          "id": "c",
+          "text": "6 → 17"
+        },
+        {
+          "id": "d",
+          "text": "5 → 13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 5 → 10, 8 → 28 (입력 n → 결과). 올바른 대응은 7 → 21, 6 → 15, 5 → 10, 8 → 28이다."
+    },
+    {
+      "id": "python-langgraph-s06-q036",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 채용 지원 단일 에이전트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 36"
+        },
+        {
+          "id": "b",
+          "text": "16 → 33"
+        },
+        {
+          "id": "c",
+          "text": "15 → 30"
+        },
+        {
+          "id": "d",
+          "text": "17 → 34"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 15 → 30, 18 → 36 (입력 n → 결과). 올바른 대응은 16 → 32, 15 → 30, 17 → 34, 18 → 36이다."
+    },
+    {
+      "id": "python-langgraph-s06-q037",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 채용 지원 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 12"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "8, 13"
+        },
+        {
+          "id": "d",
+          "text": "9, 11"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 10 → 9, 13 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q038",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 채용 지원 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 5 → 8, 8 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q039",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 채용 지원 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 15일 때 결과를 16로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 15 → 20, 18 → 23 (입력 n → 결과). 20 − (16) = 4."
+    },
+    {
+      "id": "python-langgraph-s06-q040",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 채용 지원 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "49"
+        },
+        {
+          "id": "b",
+          "text": "46"
+        },
+        {
+          "id": "c",
+          "text": "48"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 10 → 20, 13 → 26 (입력 n → 결과). 20 + 26 = 46."
+    },
+    {
+      "id": "python-langgraph-s06-q041",
+      "lessonDays": [
+        141
+      ],
+      "prompt": "[프로젝트: 상품 추천 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 11 → 13, 14 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q042",
+      "lessonDays": [
+        142
+      ],
+      "prompt": "[프로젝트: 상품 추천 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 결과가 12일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q043",
+      "lessonDays": [
+        143
+      ],
+      "prompt": "[프로젝트: 상품 추천 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 23"
+        },
+        {
+          "id": "b",
+          "text": "19 → 22"
+        },
+        {
+          "id": "c",
+          "text": "18 → 23"
+        },
+        {
+          "id": "d",
+          "text": "16 → 23"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 16 → 19, 19 → 22 (입력 n → 결과). 올바른 대응은 19 → 22, 18 → 21, 17 → 20, 16 → 19이다."
+    },
+    {
+      "id": "python-langgraph-s06-q044",
+      "lessonDays": [
+        144
+      ],
+      "prompt": "[프로젝트: 상품 추천 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13 → 157"
+        },
+        {
+          "id": "b",
+          "text": "14 → 182"
+        },
+        {
+          "id": "c",
+          "text": "11 → 110"
+        },
+        {
+          "id": "d",
+          "text": "12 → 132"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 11 → 110, 14 → 182 (입력 n → 결과). 올바른 대응은 13 → 156, 11 → 110, 14 → 182, 12 → 132이다."
+    },
+    {
+      "id": "python-langgraph-s06-q045",
+      "lessonDays": [
+        145
+      ],
+      "prompt": "[프로젝트: 상품 추천 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 27"
+        },
+        {
+          "id": "b",
+          "text": "18, 27"
+        },
+        {
+          "id": "c",
+          "text": "17, 28"
+        },
+        {
+          "id": "d",
+          "text": "18, 26"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 6 → 18, 9 → 27 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q046",
+      "lessonDays": [
+        146
+      ],
+      "prompt": "[프로젝트: 학습 코치 단일 에이전트] Python LangGraph 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "6"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 16 → 16, 19 → 19 (입력 n → 결과). 19 − 16 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q047",
+      "lessonDays": [
+        147
+      ],
+      "prompt": "[프로젝트: 학습 코치 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 11일 때 결과를 53로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 11 → 55, 14 → 91 (입력 n → 결과). 55 − (53) = 2."
+    },
+    {
+      "id": "python-langgraph-s06-q048",
+      "lessonDays": [
+        148
+      ],
+      "prompt": "[프로젝트: 학습 코치 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "0"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 6 → 0, 9 → 0 (입력 n → 결과). 0 + 0 = 0."
+    },
+    {
+      "id": "python-langgraph-s06-q049",
+      "lessonDays": [
+        149
+      ],
+      "prompt": "[프로젝트: 학습 코치 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntools={'double':lambda x:2*x}\nprint(tools['double'](n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ToolNode — 모델이 요청한 도구 호출을 실행한다. 7 → 14, 10 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q050",
+      "lessonDays": [
+        150
+      ],
+      "prompt": "[프로젝트: 학습 코치 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 결과가 21일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchild=lambda s:{'x':s['x']+2}\nprint(child(child({'x':n}))['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "14"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "서브그래프 — 별도로 구성한 그래프를 상위 그래프의 일부로 재사용한다. 17 → 21, 20 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q051",
+      "lessonDays": [
+        151
+      ],
+      "prompt": "[프로젝트: 데이터 품질 단일 에이전트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncases=[True,False,True]*n\nprint(sum(cases))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 33"
+        },
+        {
+          "id": "b",
+          "text": "13 → 30"
+        },
+        {
+          "id": "c",
+          "text": "12 → 24"
+        },
+        {
+          "id": "d",
+          "text": "14 → 30"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "평가 데이터셋 — 실행 결과를 비교할 입력과 기준값을 담는다. 12 → 24, 15 → 30 (입력 n → 결과). 올바른 대응은 12 → 24, 14 → 28, 15 → 30, 13 → 26이다."
+    },
+    {
+      "id": "python-langgraph-s06-q052",
+      "lessonDays": [
+        152
+      ],
+      "prompt": "[프로젝트: 데이터 품질 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=['a','b','c']*n\nprint(len(jobs)-jobs.count('c'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 14"
+        },
+        {
+          "id": "b",
+          "text": "8 → 17"
+        },
+        {
+          "id": "c",
+          "text": "9 → 18"
+        },
+        {
+          "id": "d",
+          "text": "10 → 20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "감독 에이전트 — 여러 전문 에이전트에게 작업을 배정한다. 7 → 14, 10 → 20 (입력 n → 결과). 올바른 대응은 8 → 16, 10 → 20, 9 → 18, 7 → 14이다."
+    },
+    {
+      "id": "python-langgraph-s06-q053",
+      "lessonDays": [
+        153
+      ],
+      "prompt": "[프로젝트: 데이터 품질 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nstate={'count':n}\nprint(state['count']+1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "StateGraph — 상태 스키마에 노드와 연결을 등록하는 빌더다. 5 → 6, 8 → 9 (입력 n → 결과). 9 − 6 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q054",
+      "lessonDays": [
+        154
+      ],
+      "prompt": "[프로젝트: 데이터 품질 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 15일 때 결과를 34로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nfirst=lambda x:x+1\nsecond=lambda x:x*2\nprint(second(first(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "순차 워크플로 — 앞 단계의 결과를 다음 단계의 입력으로 쓴다. 15 → 32, 18 → 38 (입력 n → 결과). 32 − (34) = -2."
+    },
+    {
+      "id": "python-langgraph-s06-q055",
+      "lessonDays": [
+        155
+      ],
+      "prompt": "[프로젝트: 데이터 품질 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nclass S(TypedDict):\n    x:int\ns:S={'x':n}\nprint(s['x']*3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "70"
+        },
+        {
+          "id": "b",
+          "text": "74"
+        },
+        {
+          "id": "c",
+          "text": "68"
+        },
+        {
+          "id": "d",
+          "text": "69"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "TypedDict — 딕셔너리의 키별 타입을 선언한다. 10 → 30, 13 → 39 (입력 n → 결과). 30 + 39 = 69."
+    },
+    {
+      "id": "python-langgraph-s06-q056",
+      "lessonDays": [
+        156
+      ],
+      "prompt": "[프로젝트: 콘텐츠 제작 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 11일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ndef node(s): return {'x':s['x']+4}\nprint(node({'x':n})['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "노드 함수 — 상태를 읽고 변경할 키와 값을 돌려준다. 11 → 15, 14 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q057",
+      "lessonDays": [
+        157
+      ],
+      "prompt": "[프로젝트: 콘텐츠 제작 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 결과가 8일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\npath=['START']+['work']*n+['END']\nprint(len(path))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "15"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "END — 실행 경로의 종점을 나타내는 특수 표식이다. 6 → 8, 9 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q058",
+      "lessonDays": [
+        158
+      ],
+      "prompt": "[프로젝트: 콘텐츠 제작 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# invoke가 반환한 값\nout={'scores':[n,3]}\nprint(sum(out['scores']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 24"
+        },
+        {
+          "id": "b",
+          "text": "18 → 25"
+        },
+        {
+          "id": "c",
+          "text": "17 → 20"
+        },
+        {
+          "id": "d",
+          "text": "16 → 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "invoke — 컴파일한 그래프를 동기 실행해 최종 출력을 얻는다. 16 → 19, 19 → 22 (입력 n → 결과). 올바른 대응은 17 → 20, 19 → 22, 16 → 19, 18 → 21이다."
+    },
+    {
+      "id": "python-langgraph-s06-q059",
+      "lessonDays": [
+        159
+      ],
+      "prompt": "[프로젝트: 콘텐츠 제작 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ns={'x':n}\ns.update(x=2*n)\nprint(s['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 23"
+        },
+        {
+          "id": "b",
+          "text": "13 → 26"
+        },
+        {
+          "id": "c",
+          "text": "12 → 24"
+        },
+        {
+          "id": "d",
+          "text": "14 → 28"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "기본 상태 갱신 — 별도 리듀서 없이 같은 키를 순차 갱신하면 마지막 값이 남는다. 11 → 22, 14 → 28 (입력 n → 결과). 올바른 대응은 11 → 22, 13 → 26, 14 → 28, 12 → 24이다."
+    },
+    {
+      "id": "python-langgraph-s06-q060",
+      "lessonDays": [
+        160
+      ],
+      "prompt": "[프로젝트: 콘텐츠 제작 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n에 6, 9을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\npath=list(range(n))\nprint(len(list(zip(path,path[1:]))))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6, 8"
+        },
+        {
+          "id": "b",
+          "text": "5, 8"
+        },
+        {
+          "id": "c",
+          "text": "5, 7"
+        },
+        {
+          "id": "d",
+          "text": "4, 9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "엣지 — 노드 사이의 실행 경로를 지정한다. 6 → 5, 9 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q061",
+      "lessonDays": [
+        101
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 단일 에이전트] Python LangGraph 모듈을 테스트한다. n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ndiagram='A --> B\\n'*n+'B --> C'\nprint(diagram.count('-->'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Mermaid — 텍스트로 노드와 화살표를 그린다. 16 → 17, 19 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q062",
+      "lessonDays": [
+        102
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 11일 때 결과를 21로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nscores=[n,2,3]\nprint(sum(scores))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-6"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "최종 집계 — 모든 처리 결과를 하나의 요약값으로 결합한다. 11 → 16, 14 → 19 (입력 n → 결과). 16 − (21) = -5."
+    },
+    {
+      "id": "python-langgraph-s06-q063",
+      "lessonDays": [
+        103
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 6일 때와 9일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nfrom operator import add\nprint(sum(add([n],[2])))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "18"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Annotated 리듀서 — 상태 키에 기존 값과 갱신 값을 합칠 함수를 지정한다. 6 → 8, 9 → 11 (입력 n → 결과). 8 + 11 = 19."
+    },
+    {
+      "id": "python-langgraph-s06-q064",
+      "lessonDays": [
+        104
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 7일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ns={'messages':['hi']*n}\nprint(len(s['messages']+['ok']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "MessagesState — 메시지 목록과 메시지 병합 규칙을 제공한다. 7 → 8, 10 → 11 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q065",
+      "lessonDays": [
+        105
+      ],
+      "prompt": "[프로젝트: 고객 문의 분류 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 결과가 17일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ns={'x':n,'internal':5}\nout={k:s[k] for k in ['x']}\nprint(sum(out.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "출력 스키마 — 호출자에게 반환할 상태 필드를 제한한다. 17 → 17, 20 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q066",
+      "lessonDays": [
+        106
+      ],
+      "prompt": "[프로젝트: 문서 검토 단일 에이전트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncontext={'weight':3}\nprint(n*context['weight'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 49"
+        },
+        {
+          "id": "b",
+          "text": "13 → 41"
+        },
+        {
+          "id": "c",
+          "text": "14 → 45"
+        },
+        {
+          "id": "d",
+          "text": "12 → 36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "런타임 컨텍스트 — 호출별 설정을 그래프 상태와 분리해 전달한다. 12 → 36, 15 → 45 (입력 n → 결과). 올바른 대응은 12 → 36, 13 → 39, 14 → 42, 15 → 45이다."
+    },
+    {
+      "id": "python-langgraph-s06-q067",
+      "lessonDays": [
+        107
+      ],
+      "prompt": "[프로젝트: 문서 검토 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nclass S(BaseModel):\n    x:int\nprint(S(x=str(n)).x+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8 → 11"
+        },
+        {
+          "id": "b",
+          "text": "7 → 10"
+        },
+        {
+          "id": "c",
+          "text": "9 → 13"
+        },
+        {
+          "id": "d",
+          "text": "10 → 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Pydantic 모델 — 입력 데이터를 필드 타입에 따라 검증하고 변환한다. 7 → 10, 10 → 13 (입력 n → 결과). 올바른 대응은 9 → 12, 8 → 11, 7 → 10, 10 → 13이다."
+    },
+    {
+      "id": "python-langgraph-s06-q068",
+      "lessonDays": [
+        108
+      ],
+      "prompt": "[프로젝트: 문서 검토 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ninternal={'offset':4}\nprint(n+internal['offset'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22, 24"
+        },
+        {
+          "id": "b",
+          "text": "21, 23"
+        },
+        {
+          "id": "c",
+          "text": "21, 24"
+        },
+        {
+          "id": "d",
+          "text": "20, 25"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "비공개 상태 — 외부에 노출하지 않는 내부 중간값을 담는다. 17 → 21, 20 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q069",
+      "lessonDays": [
+        109
+      ],
+      "prompt": "[프로젝트: 문서 검토 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nx=[1,2]\nx=Overwrite(value=[n,n]).value\nprint(sum(x))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Overwrite — 기존 리듀서를 우회해 값을 통째로 교체한다. 12 → 24, 15 → 30 (입력 n → 결과). 30 − 24 = 6."
+    },
+    {
+      "id": "python-langgraph-s06-q070",
+      "lessonDays": [
+        110
+      ],
+      "prompt": "[프로젝트: 문서 검토 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 7일 때 결과를 11로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def node(x): return x+1\nprint(await node(n))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-3"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "비동기 노드 — await로 다른 비동기 작업의 결과를 기다릴 수 있다. 7 → 8, 10 → 11 (입력 n → 결과). 8 − (11) = -3."
+    },
+    {
+      "id": "python-langgraph-s06-q071",
+      "lessonDays": [
+        111
+      ],
+      "prompt": "[프로젝트: 리서치 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nattempts=min(n,8)\nprint(attempts-1)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "RetryPolicy — 일시적 실패가 발생했을 때 재시도 방법을 정한다. 17 → 7, 20 → 7 (입력 n → 결과). 7 + 7 = 14."
+    },
+    {
+      "id": "python-langgraph-s06-q072",
+      "lessonDays": [
+        112
+      ],
+      "prompt": "[프로젝트: 리서치 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 18일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncache={n:n*4}\nprint(cache.get(n,0))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "73"
+        },
+        {
+          "id": "b",
+          "text": "72"
+        },
+        {
+          "id": "c",
+          "text": "74"
+        },
+        {
+          "id": "d",
+          "text": "75"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "캐시 적중 — 저장된 결과를 사용해 동일한 계산을 생략한다. 18 → 72, 21 → 84 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q073",
+      "lessonDays": [
+        113
+      ],
+      "prompt": "[프로젝트: 리서치 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 결과가 13일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute='a' if n%2 else 'b'\nprint({'a':n,'b':n+2}[route])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "12"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "조건부 엣지 — 상태를 평가하여 다음 실행 경로를 고른다. 13 → 13, 16 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q074",
+      "lessonDays": [
+        114
+      ],
+      "prompt": "[프로젝트: 리서치 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ndef route(x)->Literal['a','b']: return 'a' if x>8 else 'b'\nprint(n if route(n)=='a' else 8)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 14"
+        },
+        {
+          "id": "b",
+          "text": "8 → 10"
+        },
+        {
+          "id": "c",
+          "text": "10 → 14"
+        },
+        {
+          "id": "d",
+          "text": "9 → 9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Literal — 반환할 수 있는 경로 이름을 타입에 열거한다. 8 → 8, 11 → 11 (입력 n → 결과). 올바른 대응은 9 → 9, 8 → 8, 11 → 11, 10 → 10이다."
+    },
+    {
+      "id": "python-langgraph-s06-q075",
+      "lessonDays": [
+        115
+      ],
+      "prompt": "[프로젝트: 리서치 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ncmd=Command(update={'x':n+2},goto='next')\nprint(cmd.update['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 21"
+        },
+        {
+          "id": "b",
+          "text": "18 → 20"
+        },
+        {
+          "id": "c",
+          "text": "21 → 24"
+        },
+        {
+          "id": "d",
+          "text": "20 → 22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Command — 노드 반환값으로 상태 변경과 이동 대상을 함께 지정한다. 18 → 20, 21 → 23 (입력 n → 결과). 올바른 대응은 21 → 23, 20 → 22, 19 → 21, 18 → 20이다."
+    },
+    {
+      "id": "python-langgraph-s06-q076",
+      "lessonDays": [
+        116
+      ],
+      "prompt": "[프로젝트: 일정 조율 단일 에이전트] Python LangGraph 모듈을 테스트한다. n에 13, 16을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\njobs=[Send('work',{'x':i}) for i in range(n)]\nprint(sum(j.arg['x'] for j in jobs))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "78, 120"
+        },
+        {
+          "id": "b",
+          "text": "79, 120"
+        },
+        {
+          "id": "c",
+          "text": "78, 119"
+        },
+        {
+          "id": "d",
+          "text": "77, 121"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Send — 서로 다른 입력으로 대상 노드를 동적으로 실행하도록 요청한다. 13 → 78, 16 → 120 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q077",
+      "lessonDays": [
+        117
+      ],
+      "prompt": "[프로젝트: 일정 조율 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nx=n\nwhile x>2: x-=3\nprint(x)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "0"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "루프 종료 조건 — 더 이상 순환하지 않을 상태를 정의한다. 8 → 2, 11 → 2 (입력 n → 결과). 2 − 2 = 0."
+    },
+    {
+      "id": "python-langgraph-s06-q078",
+      "lessonDays": [
+        118
+      ],
+      "prompt": "[프로젝트: 일정 조율 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 18일 때 결과를 13로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nlimit=30\nused=n\nprint(limit-used)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "-2"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "재귀 제한 — 그래프가 실행할 수 있는 슈퍼스텝 수를 제한한다. 18 → 12, 21 → 9 (입력 n → 결과). 12 − (13) = -1."
+    },
+    {
+      "id": "python-langgraph-s06-q079",
+      "lessonDays": [
+        119
+      ],
+      "prompt": "[프로젝트: 일정 조율 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 13일 때와 16일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nbranches=[n,n+1]\nprint(max(branches))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "34"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "병렬 브랜치 — 같은 단계에서 독립적인 여러 경로로 작업을 나눈다. 13 → 14, 16 → 17 (입력 n → 결과). 14 + 17 = 31."
+    },
+    {
+      "id": "python-langgraph-s06-q080",
+      "lessonDays": [
+        120
+      ],
+      "prompt": "[프로젝트: 일정 조율 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 14일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[n,2*n]\nprint(sum(updates,1))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "48"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "43"
+        },
+        {
+          "id": "d",
+          "text": "45"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "가산 리듀서 — 여러 갱신을 덧셈으로 누적한다. 14 → 43, 17 → 52 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q081",
+      "lessonDays": [
+        121
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 단일 에이전트] Python LangGraph 모듈을 테스트한다. 결과가 11일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 동시에 시작한 작업 시간\ndurations=[n,2,n+2]\nprint(max(durations))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "동기화 지점 — 필요한 선행 작업이 모두 끝난 후 진행한다. 9 → 11, 12 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q082",
+      "lessonDays": [
+        122
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems=list(range(n))\nprint(len(items[::2]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 5"
+        },
+        {
+          "id": "b",
+          "text": "4 → 6"
+        },
+        {
+          "id": "c",
+          "text": "6 → 6"
+        },
+        {
+          "id": "d",
+          "text": "7 → 4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "작업 분할 — 입력 목록을 일정 크기의 묶음으로 나눈다. 4 → 2, 7 → 4 (입력 n → 결과). 올바른 대응은 7 → 4, 5 → 3, 6 → 3, 4 → 2이다."
+    },
+    {
+      "id": "python-langgraph-s06-q083",
+      "lessonDays": [
+        123
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nsnapshots=[{'x':i} for i in range(n)]\nprint(snapshots[-1]['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 16"
+        },
+        {
+          "id": "b",
+          "text": "14 → 13"
+        },
+        {
+          "id": "c",
+          "text": "16 → 16"
+        },
+        {
+          "id": "d",
+          "text": "15 → 14"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "values — 각 단계의 전체 상태 스냅샷을 전달한다. 14 → 13, 17 → 16 (입력 n → 결과). 올바른 대응은 16 → 15, 14 → 13, 15 → 14, 17 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s06-q084",
+      "lessonDays": [
+        124
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nupdates=[{'worker':{'x':2}}]*n\nprint(sum(u['worker']['x'] for u in updates))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19, 24"
+        },
+        {
+          "id": "b",
+          "text": "18, 24"
+        },
+        {
+          "id": "c",
+          "text": "18, 23"
+        },
+        {
+          "id": "d",
+          "text": "17, 25"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "updates — 노드별 상태 변경분을 전달한다. 9 → 18, 12 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q085",
+      "lessonDays": [
+        125
+      ],
+      "prompt": "[프로젝트: 코드 리뷰 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n을 4에서 7으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=[('ok',{})]*n\nprint(len(''.join(t for t,_ in chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "messages — 모델의 메시지 조각과 메타데이터를 스트리밍한다. 4 → 8, 7 → 14 (입력 n → 결과). 14 − 8 = 6."
+    },
+    {
+      "id": "python-langgraph-s06-q086",
+      "lessonDays": [
+        126
+      ],
+      "prompt": "[프로젝트: 장애 대응 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 14일 때 결과를 43로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=[{'progress':i*3} for i in range(n)]\nprint(events[-1]['progress'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-4"
+        },
+        {
+          "id": "b",
+          "text": "-1"
+        },
+        {
+          "id": "c",
+          "text": "-3"
+        },
+        {
+          "id": "d",
+          "text": "-5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "custom — 노드가 직접 작성한 이벤트를 스트리밍한다. 14 → 39, 17 → 48 (입력 n → 결과). 39 − (43) = -4."
+    },
+    {
+      "id": "python-langgraph-s06-q087",
+      "lessonDays": [
+        127
+      ],
+      "prompt": "[프로젝트: 장애 대응 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nasync def events():\n    for i in range(n): yield i\nprint(sum([x async for x in events()]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "101"
+        },
+        {
+          "id": "b",
+          "text": "103"
+        },
+        {
+          "id": "c",
+          "text": "102"
+        },
+        {
+          "id": "d",
+          "text": "104"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "astream — 비동기 반복으로 그래프 출력을 소비한다. 9 → 36, 12 → 66 (입력 n → 결과). 36 + 66 = 102."
+    },
+    {
+      "id": "python-langgraph-s06-q088",
+      "lessonDays": [
+        128
+      ],
+      "prompt": "[프로젝트: 장애 대응 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n이 10일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntrace=['start','result']*n\nprint(len(trace))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "25"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "debug — 작업 시작과 결과 등 상세 실행 정보를 전달한다. 10 → 20, 13 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q089",
+      "lessonDays": [
+        129
+      ],
+      "prompt": "[프로젝트: 장애 대응 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 결과가 4일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nhistory=list(range(n,0,-1))\nprint(history[0]-history[-1])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "15"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "get_state_history — 저장된 상태 이력을 조회한다. 5 → 4, 8 → 7 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q090",
+      "lessonDays": [
+        130
+      ],
+      "prompt": "[프로젝트: 장애 대응 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'pending':n,'done':3}\nprint(sum(values.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 24"
+        },
+        {
+          "id": "b",
+          "text": "15 → 21"
+        },
+        {
+          "id": "c",
+          "text": "16 → 19"
+        },
+        {
+          "id": "d",
+          "text": "18 → 23"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "get_state — 지정한 실행의 상태 스냅샷을 조회한다. 15 → 18, 18 → 21 (입력 n → 결과). 올바른 대응은 16 → 19, 18 → 21, 15 → 18, 17 → 20이다."
+    },
+    {
+      "id": "python-langgraph-s06-q091",
+      "lessonDays": [
+        131
+      ],
+      "prompt": "[프로젝트: 계약서 분석 단일 에이전트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nvalues={'x':n}\npatch={'x':n+5}\nvalues.update(patch)\nprint(values['x'])",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 15"
+        },
+        {
+          "id": "b",
+          "text": "12 → 17"
+        },
+        {
+          "id": "c",
+          "text": "11 → 16"
+        },
+        {
+          "id": "d",
+          "text": "13 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "update_state — 그래프를 실행하지 않고 상태 변경을 기록할 수 있다. 10 → 15, 13 → 18 (입력 n → 결과). 올바른 대응은 13 → 18, 12 → 17, 10 → 15, 11 → 16이다."
+    },
+    {
+      "id": "python-langgraph-s06-q092",
+      "lessonDays": [
+        132
+      ],
+      "prompt": "[프로젝트: 계약서 분석 승인형 워크플로] Python LangGraph 모듈을 테스트한다. n에 5, 8을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nevents=['ok','skip','ok']*n\nprint(events.count('ok'))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10, 15"
+        },
+        {
+          "id": "b",
+          "text": "11, 16"
+        },
+        {
+          "id": "c",
+          "text": "9, 17"
+        },
+        {
+          "id": "d",
+          "text": "10, 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "이벤트 필터링 — 관심 있는 종류의 이벤트만 선택한다. 5 → 10, 8 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q093",
+      "lessonDays": [
+        133
+      ],
+      "prompt": "[프로젝트: 계약서 분석 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\na=[1]*n\nprint(len(a+[2,3]))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "목록 결합 — 기존 항목 뒤에 새 항목들을 이어 붙인다. 15 → 17, 18 → 20 (입력 n → 결과). 20 − 17 = 3."
+    },
+    {
+      "id": "python-langgraph-s06-q094",
+      "lessonDays": [
+        134
+      ],
+      "prompt": "[프로젝트: 계약서 분석 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. n이 10일 때 결과를 12로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nroute=lambda x:'fast' if x<10 else 'slow'\nprint(n*2 if route(n)=='fast' else n)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "라우터 — 분기 기준을 평가해 경로 이름을 반환한다. 10 → 10, 13 → 13 (입력 n → 결과). 10 − (12) = -2."
+    },
+    {
+      "id": "python-langgraph-s06-q095",
+      "lessonDays": [
+        135
+      ],
+      "prompt": "[프로젝트: 계약서 분석 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\ntask=Send('worker',{'k':n})\nprint(task.arg['k']+3)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Send.arg — 개별 작업에 넘긴 입력을 담는다. 5 → 8, 8 → 11 (입력 n → 결과). 8 + 11 = 19."
+    },
+    {
+      "id": "python-langgraph-s06-q096",
+      "lessonDays": [
+        136
+      ],
+      "prompt": "[프로젝트: 채용 지원 단일 에이전트] Python LangGraph 모듈을 테스트한다. n이 6일 때 결과는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nprint(sum(x*2 for x in range(n)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "31"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "30"
+        },
+        {
+          "id": "d",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Map-Reduce — 입력별 변환 결과를 모아 집계한다. 6 → 30, 9 → 72 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q097",
+      "lessonDays": [
+        137
+      ],
+      "prompt": "[프로젝트: 채용 지원 승인형 워크플로] Python LangGraph 모듈을 테스트한다. 결과가 48일 때 가능한 n은?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nchunks=['abc']*n\nprint(len(''.join(chunks)))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "스트림 청크 — 한 번에 전달되는 결과 조각이다. 16 → 48, 19 → 57 (입력 n → 결과)."
+    },
+    {
+      "id": "python-langgraph-s06-q098",
+      "lessonDays": [
+        138
+      ],
+      "prompt": "[프로젝트: 채용 지원 병렬 분석 그래프] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nthreads={'a':[0]*n,'b':[1]}\nprint(len(threads['a']))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 15"
+        },
+        {
+          "id": "b",
+          "text": "11 → 15"
+        },
+        {
+          "id": "c",
+          "text": "14 → 16"
+        },
+        {
+          "id": "d",
+          "text": "13 → 13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "thread_id — 체크포인트를 대화 실행 흐름별로 구분한다. 11 → 11, 14 → 14 (입력 n → 결과). 올바른 대응은 13 → 13, 14 → 14, 12 → 12, 11 → 11이다."
+    },
+    {
+      "id": "python-langgraph-s06-q099",
+      "lessonDays": [
+        139
+      ],
+      "prompt": "[프로젝트: 채용 지원 메모리 기반 어시스턴트] Python LangGraph 모듈을 테스트한다. 입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\nitems={('user',i):i for i in range(n)}\nprint(sum(items.values()))",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 21"
+        },
+        {
+          "id": "b",
+          "text": "9 → 36"
+        },
+        {
+          "id": "c",
+          "text": "8 → 28"
+        },
+        {
+          "id": "d",
+          "text": "6 → 16"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Store — 여러 실행에서 공유할 장기 기억을 보관한다. 6 → 15, 9 → 36 (입력 n → 결과). 올바른 대응은 6 → 15, 9 → 36, 7 → 21, 8 → 28이다."
+    },
+    {
+      "id": "python-langgraph-s06-q100",
+      "lessonDays": [
+        140
+      ],
+      "prompt": "[프로젝트: 채용 지원 멀티 에이전트 시스템] Python LangGraph 모듈을 테스트한다. n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "# 필요한 import와 비동기 실행 문맥은 갖춰져 있다.\n# 재개 시 승인한 수량\napproved=min(n,12)\nprint(n-approved)",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3, 8"
+        },
+        {
+          "id": "b",
+          "text": "4, 6"
+        },
+        {
+          "id": "c",
+          "text": "4, 7"
+        },
+        {
+          "id": "d",
+          "text": "5, 7"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "interrupt — 외부 입력을 기다리기 위해 그래프 실행을 일시 중지한다. 16 → 4, 19 → 7 (입력 n → 결과)."
+    }
+  ]
+}

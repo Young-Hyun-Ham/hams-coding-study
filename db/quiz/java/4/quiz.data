@@ -1,0 +1,2787 @@
+{
+  "schemaVersion": 1,
+  "curriculum": "java",
+  "stage": 4,
+  "questions": [
+    {
+      "id": "java-s04-q001",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 외부 인스턴스의 필드를 직접 참조할 수 있다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "합성"
+        },
+        {
+          "id": "b",
+          "text": "Map.merge"
+        },
+        {
+          "id": "c",
+          "text": "비정적 내부 클래스"
+        },
+        {
+          "id": "d",
+          "text": "record"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다."
+    },
+    {
+      "id": "java-s04-q002",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 컴포넌트에 대응하는 접근자를 자동 생성한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "record"
+        },
+        {
+          "id": "b",
+          "text": "비정적 내부 클래스"
+        },
+        {
+          "id": "c",
+          "text": "제네릭 메서드"
+        },
+        {
+          "id": "d",
+          "text": "합성"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다."
+    },
+    {
+      "id": "java-s04-q003",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 제네릭 타입을 사용할 때 실제 타입을 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Map.merge"
+        },
+        {
+          "id": "b",
+          "text": "HashSet"
+        },
+        {
+          "id": "c",
+          "text": "ArrayDeque.pop"
+        },
+        {
+          "id": "d",
+          "text": "타입 인자"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다."
+    },
+    {
+      "id": "java-s04-q004",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 메서드 자체에 타입 매개변수를 선언한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제네릭 메서드"
+        },
+        {
+          "id": "b",
+          "text": "Map.merge"
+        },
+        {
+          "id": "c",
+          "text": "비정적 내부 클래스"
+        },
+        {
+          "id": "d",
+          "text": "역순 비교자"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다."
+    },
+    {
+      "id": "java-s04-q005",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 다른 객체를 필드로 보유해 기능을 조합한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "record"
+        },
+        {
+          "id": "b",
+          "text": "ArrayDeque.pop"
+        },
+        {
+          "id": "c",
+          "text": "합성"
+        },
+        {
+          "id": "d",
+          "text": "제네릭 메서드"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다."
+    },
+    {
+      "id": "java-s04-q006",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 일치하는 예외의 처리 블록을 지정한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "HashSet"
+        },
+        {
+          "id": "b",
+          "text": "역순 비교자"
+        },
+        {
+          "id": "c",
+          "text": "비정적 내부 클래스"
+        },
+        {
+          "id": "d",
+          "text": "catch"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다."
+    },
+    {
+      "id": "java-s04-q007",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 덱의 첫 원소를 꺼내 제거한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제네릭 메서드"
+        },
+        {
+          "id": "b",
+          "text": "record"
+        },
+        {
+          "id": "c",
+          "text": "역순 비교자"
+        },
+        {
+          "id": "d",
+          "text": "ArrayDeque.pop"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다."
+    },
+    {
+      "id": "java-s04-q008",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 중복 원소를 허용하지 않는 해시 집합이다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "ArrayDeque.pop"
+        },
+        {
+          "id": "b",
+          "text": "HashSet"
+        },
+        {
+          "id": "c",
+          "text": "Map.merge"
+        },
+        {
+          "id": "d",
+          "text": "제네릭 메서드"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다."
+    },
+    {
+      "id": "java-s04-q009",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 기존 값이 있으면 결합 함수를 적용한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "Map.merge"
+        },
+        {
+          "id": "b",
+          "text": "record"
+        },
+        {
+          "id": "c",
+          "text": "ArrayDeque.pop"
+        },
+        {
+          "id": "d",
+          "text": "catch"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다."
+    },
+    {
+      "id": "java-s04-q010",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "다음 설명에 맞는 Java 개념은? 기본 순서가 큰 값을 먼저 배치한다.",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제네릭 메서드"
+        },
+        {
+          "id": "b",
+          "text": "역순 비교자"
+        },
+        {
+          "id": "c",
+          "text": "catch"
+        },
+        {
+          "id": "d",
+          "text": "record"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다."
+    },
+    {
+      "id": "java-s04-q011",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "Java에서 ‘비정적 내부 클래스’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "일치하는 예외의 처리 블록을 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "외부 인스턴스의 필드를 직접 참조할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "다른 객체를 필드로 보유해 기능을 조합한다"
+        },
+        {
+          "id": "d",
+          "text": "덱의 첫 원소를 꺼내 제거한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다."
+    },
+    {
+      "id": "java-s04-q012",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "Java에서 ‘record’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제네릭 타입을 사용할 때 실제 타입을 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "컴포넌트에 대응하는 접근자를 자동 생성한다"
+        },
+        {
+          "id": "c",
+          "text": "메서드 자체에 타입 매개변수를 선언한다"
+        },
+        {
+          "id": "d",
+          "text": "기존 값이 있으면 결합 함수를 적용한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다."
+    },
+    {
+      "id": "java-s04-q013",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "Java에서 ‘타입 인자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "중복 원소를 허용하지 않는 해시 집합이다"
+        },
+        {
+          "id": "b",
+          "text": "제네릭 타입을 사용할 때 실제 타입을 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "다른 객체를 필드로 보유해 기능을 조합한다"
+        },
+        {
+          "id": "d",
+          "text": "덱의 첫 원소를 꺼내 제거한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다."
+    },
+    {
+      "id": "java-s04-q014",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "Java에서 ‘제네릭 메서드’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "제네릭 타입을 사용할 때 실제 타입을 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "외부 인스턴스의 필드를 직접 참조할 수 있다"
+        },
+        {
+          "id": "c",
+          "text": "덱의 첫 원소를 꺼내 제거한다"
+        },
+        {
+          "id": "d",
+          "text": "메서드 자체에 타입 매개변수를 선언한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다."
+    },
+    {
+      "id": "java-s04-q015",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "Java에서 ‘합성’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "외부 인스턴스의 필드를 직접 참조할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "덱의 첫 원소를 꺼내 제거한다"
+        },
+        {
+          "id": "c",
+          "text": "기존 값이 있으면 결합 함수를 적용한다"
+        },
+        {
+          "id": "d",
+          "text": "다른 객체를 필드로 보유해 기능을 조합한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다."
+    },
+    {
+      "id": "java-s04-q016",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "Java에서 ‘catch’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "덱의 첫 원소를 꺼내 제거한다"
+        },
+        {
+          "id": "b",
+          "text": "일치하는 예외의 처리 블록을 지정한다"
+        },
+        {
+          "id": "c",
+          "text": "외부 인스턴스의 필드를 직접 참조할 수 있다"
+        },
+        {
+          "id": "d",
+          "text": "중복 원소를 허용하지 않는 해시 집합이다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다."
+    },
+    {
+      "id": "java-s04-q017",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "Java에서 ‘ArrayDeque.pop’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "컴포넌트에 대응하는 접근자를 자동 생성한다"
+        },
+        {
+          "id": "b",
+          "text": "기존 값이 있으면 결합 함수를 적용한다"
+        },
+        {
+          "id": "c",
+          "text": "다른 객체를 필드로 보유해 기능을 조합한다"
+        },
+        {
+          "id": "d",
+          "text": "덱의 첫 원소를 꺼내 제거한다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다."
+    },
+    {
+      "id": "java-s04-q018",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "Java에서 ‘HashSet’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "기본 순서가 큰 값을 먼저 배치한다"
+        },
+        {
+          "id": "b",
+          "text": "컴포넌트에 대응하는 접근자를 자동 생성한다"
+        },
+        {
+          "id": "c",
+          "text": "메서드 자체에 타입 매개변수를 선언한다"
+        },
+        {
+          "id": "d",
+          "text": "중복 원소를 허용하지 않는 해시 집합이다"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다."
+    },
+    {
+      "id": "java-s04-q019",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "Java에서 ‘Map.merge’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "일치하는 예외의 처리 블록을 지정한다"
+        },
+        {
+          "id": "b",
+          "text": "기존 값이 있으면 결합 함수를 적용한다"
+        },
+        {
+          "id": "c",
+          "text": "컴포넌트에 대응하는 접근자를 자동 생성한다"
+        },
+        {
+          "id": "d",
+          "text": "메서드 자체에 타입 매개변수를 선언한다"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다."
+    },
+    {
+      "id": "java-s04-q020",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "Java에서 ‘역순 비교자’에 대한 설명으로 맞는 것은?",
+      "choices": [
+        {
+          "id": "a",
+          "text": "외부 인스턴스의 필드를 직접 참조할 수 있다"
+        },
+        {
+          "id": "b",
+          "text": "컴포넌트에 대응하는 접근자를 자동 생성한다"
+        },
+        {
+          "id": "c",
+          "text": "기본 순서가 큰 값을 먼저 배치한다"
+        },
+        {
+          "id": "d",
+          "text": "중복 원소를 허용하지 않는 해시 집합이다"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다."
+    },
+    {
+      "id": "java-s04-q021",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 4일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 4 → 6, 7 → 9 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q022",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 11일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33"
+        },
+        {
+          "id": "b",
+          "text": "35"
+        },
+        {
+          "id": "c",
+          "text": "36"
+        },
+        {
+          "id": "d",
+          "text": "32"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 11 → 33, 14 → 42 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q023",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 18일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "26"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "23"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 18 → 23, 21 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q024",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 10일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "19"
+        },
+        {
+          "id": "c",
+          "text": "23"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 10 → 20, 13 → 26 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q025",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 17일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 17 → 18, 20 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q026",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 9일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 9 → 11, 12 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q027",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 16일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "20"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 16 → 19, 19 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q028",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 8일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "19"
+        },
+        {
+          "id": "d",
+          "text": "17"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q029",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 15일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "20"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 15 → 19, 18 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q030",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 7일 때 결과는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "12"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 7 → 7, 10 → 10 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q031",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "결과가 19일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "17"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 17 → 19, 20 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q032",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "결과가 27일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "21"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "13"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 9 → 27, 12 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q033",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "결과가 21일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13"
+        },
+        {
+          "id": "b",
+          "text": "22"
+        },
+        {
+          "id": "c",
+          "text": "16"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 16 → 21, 19 → 24 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q034",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "8"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 8 → 16, 11 → 22 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q035",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "결과가 16일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15"
+        },
+        {
+          "id": "b",
+          "text": "14"
+        },
+        {
+          "id": "c",
+          "text": "18"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 15 → 16, 18 → 19 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q036",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "결과가 9일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7"
+        },
+        {
+          "id": "b",
+          "text": "21"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 7 → 9, 10 → 12 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q037",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 14 → 17, 17 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q038",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "결과가 12일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "22"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 6 → 12, 9 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q039",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "결과가 17일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 13 → 17, 16 → 20 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q040",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "결과가 5일 때 가능한 n은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "14"
+        },
+        {
+          "id": "d",
+          "text": "5"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 5 → 5, 8 → 8 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q041",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "18 → 22"
+        },
+        {
+          "id": "b",
+          "text": "16 → 21"
+        },
+        {
+          "id": "c",
+          "text": "17 → 19"
+        },
+        {
+          "id": "d",
+          "text": "15 → 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 15 → 17, 18 → 20 (입력 n → 결과). 올바른 대응은 17 → 19, 18 → 20, 16 → 18, 15 → 17이다."
+    },
+    {
+      "id": "java-s04-q042",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 21"
+        },
+        {
+          "id": "b",
+          "text": "10 → 32"
+        },
+        {
+          "id": "c",
+          "text": "8 → 27"
+        },
+        {
+          "id": "d",
+          "text": "9 → 31"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 7 → 21, 10 → 30 (입력 n → 결과). 올바른 대응은 7 → 21, 10 → 30, 8 → 24, 9 → 27이다."
+    },
+    {
+      "id": "java-s04-q043",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 22"
+        },
+        {
+          "id": "b",
+          "text": "16 → 21"
+        },
+        {
+          "id": "c",
+          "text": "15 → 24"
+        },
+        {
+          "id": "d",
+          "text": "17 → 24"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 14 → 19, 17 → 22 (입력 n → 결과). 올바른 대응은 16 → 21, 17 → 22, 14 → 19, 15 → 20이다."
+    },
+    {
+      "id": "java-s04-q044",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 18"
+        },
+        {
+          "id": "b",
+          "text": "8 → 18"
+        },
+        {
+          "id": "c",
+          "text": "6 → 15"
+        },
+        {
+          "id": "d",
+          "text": "7 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 6 → 12, 9 → 18 (입력 n → 결과). 올바른 대응은 9 → 18, 8 → 16, 6 → 12, 7 → 14이다."
+    },
+    {
+      "id": "java-s04-q045",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "16 → 17"
+        },
+        {
+          "id": "b",
+          "text": "13 → 17"
+        },
+        {
+          "id": "c",
+          "text": "14 → 19"
+        },
+        {
+          "id": "d",
+          "text": "15 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 13 → 14, 16 → 17 (입력 n → 결과). 올바른 대응은 16 → 17, 15 → 16, 13 → 14, 14 → 15이다."
+    },
+    {
+      "id": "java-s04-q046",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 12"
+        },
+        {
+          "id": "b",
+          "text": "8 → 14"
+        },
+        {
+          "id": "c",
+          "text": "5 → 9"
+        },
+        {
+          "id": "d",
+          "text": "6 → 8"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 5 → 7, 8 → 10 (입력 n → 결과). 올바른 대응은 6 → 8, 5 → 7, 7 → 9, 8 → 10이다."
+    },
+    {
+      "id": "java-s04-q047",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14 → 21"
+        },
+        {
+          "id": "b",
+          "text": "15 → 18"
+        },
+        {
+          "id": "c",
+          "text": "13 → 18"
+        },
+        {
+          "id": "d",
+          "text": "12 → 18"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 12 → 15, 15 → 18 (입력 n → 결과). 올바른 대응은 15 → 18, 13 → 16, 12 → 15, 14 → 17이다."
+    },
+    {
+      "id": "java-s04-q048",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "7 → 16"
+        },
+        {
+          "id": "b",
+          "text": "4 → 8"
+        },
+        {
+          "id": "c",
+          "text": "6 → 16"
+        },
+        {
+          "id": "d",
+          "text": "5 → 13"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 4 → 8, 7 → 14, 5 → 10, 6 → 12이다."
+    },
+    {
+      "id": "java-s04-q049",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11 → 19"
+        },
+        {
+          "id": "b",
+          "text": "12 → 18"
+        },
+        {
+          "id": "c",
+          "text": "14 → 18"
+        },
+        {
+          "id": "d",
+          "text": "13 → 20"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 11 → 15, 14 → 18 (입력 n → 결과). 올바른 대응은 14 → 18, 12 → 16, 13 → 17, 11 → 15이다."
+    },
+    {
+      "id": "java-s04-q050",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 올바른 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 19"
+        },
+        {
+          "id": "b",
+          "text": "18 → 21"
+        },
+        {
+          "id": "c",
+          "text": "21 → 23"
+        },
+        {
+          "id": "d",
+          "text": "20 → 24"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 18 → 18, 21 → 21 (입력 n → 결과). 올바른 대응은 19 → 19, 21 → 21, 18 → 18, 20 → 20이다."
+    },
+    {
+      "id": "java-s04-q051",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 18"
+        },
+        {
+          "id": "b",
+          "text": "14 → 16"
+        },
+        {
+          "id": "c",
+          "text": "13 → 15"
+        },
+        {
+          "id": "d",
+          "text": "16 → 18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 13 → 15, 16 → 18 (입력 n → 결과). 올바른 대응은 15 → 17, 13 → 15, 14 → 16, 16 → 18이다."
+    },
+    {
+      "id": "java-s04-q052",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 15"
+        },
+        {
+          "id": "b",
+          "text": "6 → 18"
+        },
+        {
+          "id": "c",
+          "text": "8 → 24"
+        },
+        {
+          "id": "d",
+          "text": "7 → 22"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 5 → 15, 8 → 24 (입력 n → 결과). 올바른 대응은 7 → 21, 6 → 18, 8 → 24, 5 → 15이다."
+    },
+    {
+      "id": "java-s04-q053",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15 → 20"
+        },
+        {
+          "id": "b",
+          "text": "14 → 19"
+        },
+        {
+          "id": "c",
+          "text": "12 → 17"
+        },
+        {
+          "id": "d",
+          "text": "13 → 19"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 12 → 17, 15 → 20 (입력 n → 결과). 올바른 대응은 13 → 18, 14 → 19, 15 → 20, 12 → 17이다."
+    },
+    {
+      "id": "java-s04-q054",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5 → 11"
+        },
+        {
+          "id": "b",
+          "text": "6 → 12"
+        },
+        {
+          "id": "c",
+          "text": "7 → 14"
+        },
+        {
+          "id": "d",
+          "text": "4 → 8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 4 → 8, 7 → 14 (입력 n → 결과). 올바른 대응은 5 → 10, 6 → 12, 7 → 14, 4 → 8이다."
+    },
+    {
+      "id": "java-s04-q055",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12 → 13"
+        },
+        {
+          "id": "b",
+          "text": "11 → 12"
+        },
+        {
+          "id": "c",
+          "text": "14 → 15"
+        },
+        {
+          "id": "d",
+          "text": "13 → 15"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 11 → 12, 14 → 15 (입력 n → 결과). 올바른 대응은 13 → 14, 12 → 13, 14 → 15, 11 → 12이다."
+    },
+    {
+      "id": "java-s04-q056",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20 → 22"
+        },
+        {
+          "id": "b",
+          "text": "18 → 21"
+        },
+        {
+          "id": "c",
+          "text": "21 → 23"
+        },
+        {
+          "id": "d",
+          "text": "19 → 21"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 18 → 20, 21 → 23 (입력 n → 결과). 올바른 대응은 18 → 20, 20 → 22, 21 → 23, 19 → 21이다."
+    },
+    {
+      "id": "java-s04-q057",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "10 → 13"
+        },
+        {
+          "id": "b",
+          "text": "11 → 15"
+        },
+        {
+          "id": "c",
+          "text": "12 → 15"
+        },
+        {
+          "id": "d",
+          "text": "13 → 16"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 10 → 13, 13 → 16 (입력 n → 결과). 올바른 대응은 11 → 14, 13 → 16, 12 → 15, 10 → 13이다."
+    },
+    {
+      "id": "java-s04-q058",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19 → 38"
+        },
+        {
+          "id": "b",
+          "text": "18 → 36"
+        },
+        {
+          "id": "c",
+          "text": "17 → 35"
+        },
+        {
+          "id": "d",
+          "text": "20 → 40"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 17 → 34, 20 → 40 (입력 n → 결과). 올바른 대응은 17 → 34, 18 → 36, 20 → 40, 19 → 38이다."
+    },
+    {
+      "id": "java-s04-q059",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9 → 13"
+        },
+        {
+          "id": "b",
+          "text": "11 → 16"
+        },
+        {
+          "id": "c",
+          "text": "12 → 16"
+        },
+        {
+          "id": "d",
+          "text": "10 → 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 9 → 13, 12 → 16 (입력 n → 결과). 올바른 대응은 11 → 15, 12 → 16, 10 → 14, 9 → 13이다."
+    },
+    {
+      "id": "java-s04-q060",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "입력 n → 기대 결과 중 수정해야 하는 테스트는?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17 → 17"
+        },
+        {
+          "id": "b",
+          "text": "18 → 18"
+        },
+        {
+          "id": "c",
+          "text": "19 → 19"
+        },
+        {
+          "id": "d",
+          "text": "16 → 17"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 16 → 16, 19 → 19 (입력 n → 결과). 올바른 대응은 16 → 16, 18 → 18, 19 → 19, 17 → 17이다."
+    },
+    {
+      "id": "java-s04-q061",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n에 11, 14을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "12, 17"
+        },
+        {
+          "id": "b",
+          "text": "13, 15"
+        },
+        {
+          "id": "c",
+          "text": "13, 16"
+        },
+        {
+          "id": "d",
+          "text": "14, 16"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 11 → 13, 14 → 16 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q062",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n에 18, 21을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "54, 62"
+        },
+        {
+          "id": "b",
+          "text": "55, 63"
+        },
+        {
+          "id": "c",
+          "text": "54, 63"
+        },
+        {
+          "id": "d",
+          "text": "53, 64"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 18 → 54, 21 → 63 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q063",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n에 10, 13을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "15, 17"
+        },
+        {
+          "id": "b",
+          "text": "16, 18"
+        },
+        {
+          "id": "c",
+          "text": "14, 19"
+        },
+        {
+          "id": "d",
+          "text": "15, 18"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 10 → 15, 13 → 18 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q064",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n에 17, 20을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "33, 41"
+        },
+        {
+          "id": "b",
+          "text": "35, 40"
+        },
+        {
+          "id": "c",
+          "text": "34, 39"
+        },
+        {
+          "id": "d",
+          "text": "34, 40"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 17 → 34, 20 → 40 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q065",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n에 9, 12을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "9, 14"
+        },
+        {
+          "id": "b",
+          "text": "10, 12"
+        },
+        {
+          "id": "c",
+          "text": "10, 13"
+        },
+        {
+          "id": "d",
+          "text": "11, 13"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 9 → 10, 12 → 13 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q066",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n에 16, 19을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "17, 22"
+        },
+        {
+          "id": "b",
+          "text": "18, 20"
+        },
+        {
+          "id": "c",
+          "text": "18, 21"
+        },
+        {
+          "id": "d",
+          "text": "19, 21"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 16 → 18, 19 → 21 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q067",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n에 8, 11을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "11, 14"
+        },
+        {
+          "id": "c",
+          "text": "10, 15"
+        },
+        {
+          "id": "d",
+          "text": "12, 14"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 8 → 11, 11 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q068",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n에 15, 18을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "29, 37"
+        },
+        {
+          "id": "b",
+          "text": "31, 36"
+        },
+        {
+          "id": "c",
+          "text": "30, 35"
+        },
+        {
+          "id": "d",
+          "text": "30, 36"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 15 → 30, 18 → 36 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q069",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n에 7, 10을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "11, 13"
+        },
+        {
+          "id": "b",
+          "text": "12, 14"
+        },
+        {
+          "id": "c",
+          "text": "10, 15"
+        },
+        {
+          "id": "d",
+          "text": "11, 14"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 7 → 11, 10 → 14 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q070",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n에 14, 17을 각각 넣어 실행한 결과를 순서대로 고르면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "13, 18"
+        },
+        {
+          "id": "b",
+          "text": "14, 16"
+        },
+        {
+          "id": "c",
+          "text": "14, 17"
+        },
+        {
+          "id": "d",
+          "text": "15, 17"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 14 → 14, 17 → 17 (입력 n → 결과)."
+    },
+    {
+      "id": "java-s04-q071",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n을 9에서 12으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 9 → 11, 12 → 14 (입력 n → 결과). 14 − 11 = 3."
+    },
+    {
+      "id": "java-s04-q072",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n을 16에서 19으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "14"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "9"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 16 → 48, 19 → 57 (입력 n → 결과). 57 − 48 = 9."
+    },
+    {
+      "id": "java-s04-q073",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n을 8에서 11으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 8 → 13, 11 → 16 (입력 n → 결과). 16 − 13 = 3."
+    },
+    {
+      "id": "java-s04-q074",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n을 15에서 18으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "11"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 15 → 30, 18 → 36 (입력 n → 결과). 36 − 30 = 6."
+    },
+    {
+      "id": "java-s04-q075",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n을 7에서 10으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 7 → 8, 10 → 11 (입력 n → 결과). 11 − 8 = 3."
+    },
+    {
+      "id": "java-s04-q076",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n을 14에서 17으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "3"
+        },
+        {
+          "id": "b",
+          "text": "8"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "6"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 14 → 16, 17 → 19 (입력 n → 결과). 19 − 16 = 3."
+    },
+    {
+      "id": "java-s04-q077",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n을 6에서 9으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 6 → 9, 9 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "java-s04-q078",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n을 13에서 16으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "5"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "7"
+        },
+        {
+          "id": "d",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 13 → 26, 16 → 32 (입력 n → 결과). 32 − 26 = 6."
+    },
+    {
+      "id": "java-s04-q079",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n을 5에서 8으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 5 → 9, 8 → 12 (입력 n → 결과). 12 − 9 = 3."
+    },
+    {
+      "id": "java-s04-q080",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n을 12에서 15으로 바꿀 때 결과의 변화량(변경 후 − 변경 전)은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 12 → 12, 15 → 15 (입력 n → 결과). 15 − 12 = 3."
+    },
+    {
+      "id": "java-s04-q081",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 7일 때 결과를 8로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "1"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "4"
+        },
+        {
+          "id": "d",
+          "text": "2"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 7 → 9, 10 → 12 (입력 n → 결과). 9 − (8) = 1."
+    },
+    {
+      "id": "java-s04-q082",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 14일 때 결과를 44로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-2"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "0"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 14 → 42, 17 → 51 (입력 n → 결과). 42 − (44) = -2."
+    },
+    {
+      "id": "java-s04-q083",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 6일 때 결과를 8로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "3"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "8"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 6 → 11, 9 → 14 (입력 n → 결과). 11 − (8) = 3."
+    },
+    {
+      "id": "java-s04-q084",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 13일 때 결과를 30로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-5"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-4"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 13 → 26, 16 → 32 (입력 n → 결과). 26 − (30) = -4."
+    },
+    {
+      "id": "java-s04-q085",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 5일 때 결과를 1로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "4"
+        },
+        {
+          "id": "c",
+          "text": "5"
+        },
+        {
+          "id": "d",
+          "text": "10"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 5 → 6, 8 → 9 (입력 n → 결과). 6 − (1) = 5."
+    },
+    {
+      "id": "java-s04-q086",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 12일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "0"
+        },
+        {
+          "id": "c",
+          "text": "-1"
+        },
+        {
+          "id": "d",
+          "text": "1"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 12 → 14, 15 → 17 (입력 n → 결과). 14 − (15) = -1."
+    },
+    {
+      "id": "java-s04-q087",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 4일 때 결과를 5로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "1"
+        },
+        {
+          "id": "c",
+          "text": "2"
+        },
+        {
+          "id": "d",
+          "text": "3"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 4 → 7, 7 → 10 (입력 n → 결과). 7 − (5) = 2."
+    },
+    {
+      "id": "java-s04-q088",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 11일 때 결과를 25로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "2"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-2"
+        },
+        {
+          "id": "d",
+          "text": "-1"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 11 → 22, 14 → 28 (입력 n → 결과). 22 − (25) = -3."
+    },
+    {
+      "id": "java-s04-q089",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 18일 때 결과를 18로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "6"
+        },
+        {
+          "id": "b",
+          "text": "5"
+        },
+        {
+          "id": "c",
+          "text": "3"
+        },
+        {
+          "id": "d",
+          "text": "4"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 18 → 22, 21 → 25 (입력 n → 결과). 22 − (18) = 4."
+    },
+    {
+      "id": "java-s04-q090",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 10일 때 결과를 15로 예상했다. 실제 결과에서 예상값을 뺀 값은?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "-6"
+        },
+        {
+          "id": "b",
+          "text": "-3"
+        },
+        {
+          "id": "c",
+          "text": "-5"
+        },
+        {
+          "id": "d",
+          "text": "-2"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 10 → 10, 13 → 13 (입력 n → 결과). 10 − (15) = -5."
+    },
+    {
+      "id": "java-s04-q091",
+      "lessonDays": [
+        31
+      ],
+      "prompt": "n이 5일 때와 8일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{int x=n; class B{int y=x+2;}} A a=new A(); System.out.println(a.new B().y);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "22"
+        },
+        {
+          "id": "b",
+          "text": "16"
+        },
+        {
+          "id": "c",
+          "text": "17"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "비정적 내부 클래스 — 외부 인스턴스의 필드를 직접 참조할 수 있다. 5 → 7, 8 → 10 (입력 n → 결과). 7 + 10 = 17."
+    },
+    {
+      "id": "java-s04-q092",
+      "lessonDays": [
+        32
+      ],
+      "prompt": "n이 12일 때와 15일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord P(int x,int y){} var p=new P(n,3); System.out.println(p.x()*p.y());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "86"
+        },
+        {
+          "id": "b",
+          "text": "81"
+        },
+        {
+          "id": "c",
+          "text": "84"
+        },
+        {
+          "id": "d",
+          "text": "83"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "record — 컴포넌트에 대응하는 접근자를 자동 생성한다. 12 → 36, 15 → 45 (입력 n → 결과). 36 + 45 = 81."
+    },
+    {
+      "id": "java-s04-q093",
+      "lessonDays": [
+        33
+      ],
+      "prompt": "n이 4일 때와 7일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nList<Integer> a=List.of(n,5); System.out.println(a.get(0)+a.get(1));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "20"
+        },
+        {
+          "id": "b",
+          "text": "23"
+        },
+        {
+          "id": "c",
+          "text": "24"
+        },
+        {
+          "id": "d",
+          "text": "21"
+        }
+      ],
+      "correctChoiceId": "d",
+      "explanation": "타입 인자 — 제네릭 타입을 사용할 때 실제 타입을 지정한다. 4 → 9, 7 → 12 (입력 n → 결과). 9 + 12 = 21."
+    },
+    {
+      "id": "java-s04-q094",
+      "lessonDays": [
+        34
+      ],
+      "prompt": "n이 11일 때와 14일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nclass A{<T>T first(List<T> x){return x.get(0);}} System.out.println(new A().first(List.of(n,2))*2);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "53"
+        },
+        {
+          "id": "b",
+          "text": "50"
+        },
+        {
+          "id": "c",
+          "text": "52"
+        },
+        {
+          "id": "d",
+          "text": "51"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "제네릭 메서드 — 메서드 자체에 타입 매개변수를 선언한다. 11 → 22, 14 → 28 (입력 n → 결과). 22 + 28 = 50."
+    },
+    {
+      "id": "java-s04-q095",
+      "lessonDays": [
+        35
+      ],
+      "prompt": "n이 18일 때와 21일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nrecord Price(int x){} record Item(Price p){} System.out.println(new Item(new Price(n)).p().x()+1);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "41"
+        },
+        {
+          "id": "b",
+          "text": "43"
+        },
+        {
+          "id": "c",
+          "text": "46"
+        },
+        {
+          "id": "d",
+          "text": "42"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "합성 — 다른 객체를 필드로 보유해 기능을 조합한다. 18 → 19, 21 → 22 (입력 n → 결과). 19 + 22 = 41."
+    },
+    {
+      "id": "java-s04-q096",
+      "lessonDays": [
+        36
+      ],
+      "prompt": "n이 10일 때와 13일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nint x=n; try{Integer.parseInt(\"x\");}catch(NumberFormatException e){x+=2;} System.out.println(x);",
+      "choices": [
+        {
+          "id": "a",
+          "text": "28"
+        },
+        {
+          "id": "b",
+          "text": "30"
+        },
+        {
+          "id": "c",
+          "text": "27"
+        },
+        {
+          "id": "d",
+          "text": "29"
+        }
+      ],
+      "correctChoiceId": "c",
+      "explanation": "catch — 일치하는 예외의 처리 블록을 지정한다. 10 → 12, 13 → 15 (입력 n → 결과). 12 + 15 = 27."
+    },
+    {
+      "id": "java-s04-q097",
+      "lessonDays": [
+        37
+      ],
+      "prompt": "n이 17일 때와 20일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar q=new ArrayDeque<Integer>(); q.push(n); q.push(3); System.out.println(q.pop()+q.pop());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "44"
+        },
+        {
+          "id": "c",
+          "text": "42"
+        },
+        {
+          "id": "d",
+          "text": "48"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "ArrayDeque.pop — 덱의 첫 원소를 꺼내 제거한다. 17 → 20, 20 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "java-s04-q098",
+      "lessonDays": [
+        38
+      ],
+      "prompt": "n이 9일 때와 12일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar s=new HashSet<>(List.of(n,n,0)); System.out.println(n*s.size());",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "41"
+        },
+        {
+          "id": "d",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "b",
+      "explanation": "HashSet — 중복 원소를 허용하지 않는 해시 집합이다. 9 → 18, 12 → 24 (입력 n → 결과). 18 + 24 = 42."
+    },
+    {
+      "id": "java-s04-q099",
+      "lessonDays": [
+        39
+      ],
+      "prompt": "n이 16일 때와 19일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar m=new HashMap<String,Integer>(); m.put(\"x\",n); System.out.println(m.merge(\"x\",4,Integer::sum));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "43"
+        },
+        {
+          "id": "b",
+          "text": "42"
+        },
+        {
+          "id": "c",
+          "text": "44"
+        },
+        {
+          "id": "d",
+          "text": "46"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "Map.merge — 기존 값이 있으면 결합 함수를 적용한다. 16 → 20, 19 → 23 (입력 n → 결과). 20 + 23 = 43."
+    },
+    {
+      "id": "java-s04-q100",
+      "lessonDays": [
+        40
+      ],
+      "prompt": "n이 8일 때와 11일 때의 결과를 숫자로 더하면?",
+      "code": "// Java 17 이상, 필요한 import와 예외 처리는 생략했다.\nvar a=new ArrayList<>(List.of(n,2)); a.sort(Comparator.reverseOrder()); System.out.println(a.get(0));",
+      "choices": [
+        {
+          "id": "a",
+          "text": "19"
+        },
+        {
+          "id": "b",
+          "text": "24"
+        },
+        {
+          "id": "c",
+          "text": "20"
+        },
+        {
+          "id": "d",
+          "text": "18"
+        }
+      ],
+      "correctChoiceId": "a",
+      "explanation": "역순 비교자 — 기본 순서가 큰 값을 먼저 배치한다. 8 → 8, 11 → 11 (입력 n → 결과). 8 + 11 = 19."
+    }
+  ]
+}
